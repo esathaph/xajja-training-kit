@@ -1,6 +1,6 @@
 # ชุดฝึกเสียงสังเคราะห์ภาษาไทยขนาดเล็ก (Xajja training kit)
 
-> Same files as [the Hugging Face repository](https://huggingface.co/Eggchad/xajja-training-kit). The voice itself: [xajja-tts](https://github.com/esathaph/xajja-tts).
+> Same files as [the Hugging Face repository](https://huggingface.co/Eggchad/xajja-training-kit). The voices: [xajja-tts](https://github.com/esathaph/xajja-tts) (v0.1), [Xajja 1 Kangwan](https://huggingface.co/Eggchad/xajja-1-kangwan), [Xajja 1 Anu](https://huggingface.co/Eggchad/xajja-1-anu).
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -21,8 +21,6 @@
 | v0.1 (ขนาด XXS) | `checkpoints/v01_xxs.pt` | 750,633 | 5,716 คลิป, 4.50 ชั่วโมง |
 | กังวาน (Kangwan) | `checkpoints/kangwan.pt` | 4,871,690 | 4,824 คลิป, 6.95 ชั่วโมง |
 | อณู (Anu) | `checkpoints/anu.pt` | 245,605 | 9,853 คลิป, 11.15 ชั่วโมง |
-
-**`checkpoints/` มี `v01_xxs.pt` ไฟล์เดียว** ส่วน `kangwan.pt` และ `anu.pt` ยังไม่อยู่ในชุดนี้ จะเพิ่มเมื่อเผยแพร่สองเสียงนั้น โค้ดฝึกของทั้งสองเสียงอยู่ครบ ฝึกจากศูนย์ได้
 
 ไฟล์ checkpoint มีน้ำหนักของเสียง, ชั้นที่ใช้เฉพาะตอนฝึก และตัวตัดสิน (critics) ของการฝึกรอบนั้น **ไม่มีสถานะของ optimizer** เมื่อฝึกต่อ optimizer และลำดับข้อมูลจะเริ่มใหม่ จึงไม่เหมือนกับการไม่เคยหยุด เปิดได้ด้วย `torch.load(..., weights_only=True)`
 
@@ -67,7 +65,6 @@ A kit for people who want to train our small Thai text-to-speech voices further,
 ### What is in it
 `code/` the whole chain (Thai front end, teacher synthesis with VoxCPM2, quality check, alignment and features, training, packing, Rust engine), `checkpoints/` weights before packing, to train further,
 `standin/` the public v0.1 package (the stand-in teacher of the self test), `setup.sh`, `selftest.sh`. The table of the voices is above.
-**For now `checkpoints/` holds only `v01_xxs.pt`.** `kangwan.pt` and `anu.pt` will be added when those two voices are released; commands that name them need that. Their training code is complete, so they can be trained from zero.
 The front end (`code/sprint4_tiny/stage0/frontend/thai_frontend`) is a byte-for-byte copy (without one old backup table that nothing reads): its hash is recorded in the checkpoints, and the programs warn or stop when it differs.
 
 Each checkpoint holds the voice, the layers used only in training, and the critics of that run (they matter: the second and third Kangwan trials went on from the critics of the run before).

@@ -1,5 +1,5 @@
 //! Needs a voice file: TINYVOICE_BIN=.../voice_xxs.bin cargo test --release
-use tinyvoice::Voice;
+use tinyvoice::{finish::Finish, Voice};
 fn bytes() -> Vec<u8> { std::fs::read(std::env::var("TINYVOICE_BIN").expect("set TINYVOICE_BIN to a voice file")).unwrap() }
 struct Dice(u32);
 impl Dice {
@@ -73,4 +73,23 @@ fn all(v: &mut Voice) -> Vec<f32> { let mut y = vec![]; while let Some(x) = v.ne
     }
     v.control[0] = f32::NAN;
     assert!(v.start(&p, &t, &s, 1.0).is_err());
+}
+#[test] fn the_finish_does_not_care_about_pieces() {
+    let (mut v, mut d) = (Voice::open(&bytes()).unwrap(), Dice(13));
+    let [p, t, s] = d.ids(60);
+    v.start(&p, &t, &s, 1.0).unwrap();
+    let x = all(&mut v);
+    assert!(Finish::new(&[1.0, 1.0]).is_none() && Finish::new(&[1.0, f64::NAN, 1.0]).is_none() && Finish::new(&[1.0; 9]).is_none());
+    let new = || Finish::new(&[2.0, 0.5, 0.05, 0.9, -1.8, 0.9, -1.79, 0.81]).unwrap();
+    let mut f = new();
+    let one = f.run(&x, true);
+    assert_eq!(one.len(), 2 * (x.len() + 12000));
+    for n in [1, 333, 4096] {
+        let (mut f, mut y) = (new(), vec![]);
+        for b in x.chunks(n) { y.extend(f.run(b, false)) }
+        y.extend(f.run(&[], true));
+        assert!(y == one, "pieces of {n}");
+    }
+    let loud = Finish::new(&[30.0, 3.0, 0.3]).unwrap().run(&x, true);
+    assert!(loud.iter().all(|y| y.abs() <= 0.8913) && loud.iter().any(|y| y.abs() > 0.8) && one.iter().rev().take(200).all(|y| y.abs() < 1e-3));
 }

@@ -8,6 +8,7 @@
 extern crate alloc;
 use alloc::{vec, vec::Vec};
 use core::f64::consts::TAU;
+pub mod finish;
 mod fx;
 mod pack;
 mod simd;
@@ -366,7 +367,7 @@ impl Voice {
             last: Norm::read(r, vd), head: Lin::read(r, vd, 4 * BINS, 1), hiss: noisy.then(|| Lin::read(r, vd, BINS, 1)), small: None, ahead: 3 * lv + 2,
         } };
         let mut chain = fx::Chain::default();
-        (chain.gain, chain.ceiling) = (f(4) as f64, f(5) as f64);
+        (chain.gain, chain.limit.ceiling) = (f(4) as f64, f(5) as f64);
         for (i, v) in chain.filters.iter_mut().flatten().enumerate() { *v = f(6 + i) as f64 }
         chain.taps = (0..7).map(|i| (b[132 + 2 * i] as usize | (b[133 + 2 * i] as usize) << 8, f(16 + i) as f64)).collect();
         Some(Voice { net, fourier: Fourier::new(), chain, quiet: f(0), lowest: f(1) as f64, highest: f(2) as f64, middle: f(3) as f64, s: Speech { done: true, ..Default::default() }, first: 8, piece: 16, dry: false,

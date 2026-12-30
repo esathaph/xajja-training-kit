@@ -2,8 +2,9 @@
 //!
 //! p = mem(n), write the voice file there, v = voice_open(p, n), 0 = damaged. p = mem(3 * n), write phoneme, tone and place of each symbol there one after
 //! another, ok = start(v, p, n, speed). Then k = next(v) samples lie at samples(v), as 32-bit floats, until the next call; 0 = end.
+//! f = finish_new(p, n) with n 64-bit floats at p: the finish of ../src/finish.rs; k = finish_run(f, p, n, end) numbers, left and right in turn, lie at finish_samples(f).
 //! `drop_mem(p, n)` frees a buffer made by `mem`. The allocator is that of tinyfront.
-use crate::Voice;
+use crate::{finish::Finish, Voice};
 use alloc::{boxed::Box, vec, vec::Vec};
 use core::alloc::{GlobalAlloc, Layout};
 use core::arch::wasm32::{memory_grow, memory_size, unreachable};
@@ -110,4 +111,22 @@ pub unsafe extern "C" fn next(v: *mut Speaker) -> usize {
 #[no_mangle]
 pub unsafe extern "C" fn samples(v: *const Speaker) -> *const f32 {
     (*v).1.as_ptr()
+}
+/// null = the settings make no sense
+#[no_mangle]
+pub unsafe extern "C" fn finish_new(p: *const f64, n: usize) -> *mut (Finish, Vec<f32>) {
+    Finish::new(core::slice::from_raw_parts(p, n)).map_or(null_mut(), |f| Box::into_raw(Box::new((f, vec![]))))
+}
+#[no_mangle]
+pub unsafe extern "C" fn finish_run(f: *mut (Finish, Vec<f32>), p: *const f32, n: usize, end: bool) -> usize {
+    (*f).1 = (*f).0.run(core::slice::from_raw_parts(p, n), end);
+    (*f).1.len()
+}
+#[no_mangle]
+pub unsafe extern "C" fn finish_samples(f: *const (Finish, Vec<f32>)) -> *const f32 {
+    (*f).1.as_ptr()
+}
+#[no_mangle]
+pub unsafe extern "C" fn finish_drop(f: *mut (Finish, Vec<f32>)) {
+    drop(Box::from_raw(f));
 }
