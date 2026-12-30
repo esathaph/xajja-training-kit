@@ -1,0 +1,25 @@
+[package]
+name = "tinyvoice-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Speaks phoneme, tone and syllable-position ids with a small Thai voice, piece by piece"
+
+[lib]
+name = "tinyvoice"
+
+[features]
+web = [] # the wasm module that stands alone: src/web.rs
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.web]
+inherits = "release"
+opt-level = "s"
+
+[profile.test]
+opt-level = 2

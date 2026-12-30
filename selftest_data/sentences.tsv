@@ -1,0 +1,17 @@
+id	text	mood	mode	split
+t000001	วันนี้ท้องฟ้าโปร่งและมีลมพัดเบาๆ	neutral	storyteller	train
+t000002	ร้านกาแฟหน้าปากซอยเปิดตั้งแต่เจ็ดโมงเช้า	neutral	assistant	train
+t000003	แมวสีส้มนอนหลับอยู่บนกองหนังสือ	neutral	storyteller	train
+t000004	กรุณาปิดประตูให้สนิทก่อนออกจากห้อง	neutral	assistant	val
+t000005	เราจะออกเดินทางหลังกินข้าวกลางวันเสร็จ	neutral	storyteller	train
+t000006	รถเมล์คันสุดท้ายเพิ่งแล่นผ่านไปเมื่อครู่	sad	storyteller	train
+t000007	ต้นไม้ที่ปลูกไว้เหี่ยวลงทุกวันเลย	sad	assistant	train
+t000008	จดหมายฉบับนั้นไม่เคยถูกส่งถึงใคร	sad	storyteller	val
+t000009	เสียใจด้วยนะ ปีหน้าค่อยลองใหม่	sad	assistant	train
+t000010	ดูสิ รุ้งกินน้ำขึ้นสองตัวเลย	excited	storyteller	train
+t000011	ยินดีด้วย คุณได้รางวัลที่หนึ่ง	excited	assistant	train
+t000012	ทีมของเราทำประตูได้ในนาทีสุดท้าย	excited	storyteller	val
+t000013	พรุ่งนี้จะได้ไปเที่ยวทะเลกันแล้ว	excited	assistant	train
+t000014	หนังสือเล่มใหม่วางอยู่บนโต๊ะทำงาน	neutral	storyteller	train
+t000015	ฝนเริ่มตกตอนที่ตลาดกำลังจะปิด	sad	storyteller	train
+t000016	ลุงข้างบ้านรดน้ำผักทุกเย็น	neutral	assistant	train

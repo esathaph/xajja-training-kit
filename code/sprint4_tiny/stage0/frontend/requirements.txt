@@ -1,0 +1,6 @@
+# CPU only, no torch needed. Versions the tests were run with (Python 3.12).
+pythainlp==5.4.1
+tltk==1.15            # MIT; only for the cross-check (check=True)
+fastthaig2p @ git+https://github.com/awslabs/FastThaiG2P@e739b07101fe4bd62ed2efb48361b7680bc3d330   # Apache-2.0 code; see PORT_NOTES.md on the dictionary's licence
+numpy                 # judge_api.py imports it
+pytest

@@ -1,0 +1,29 @@
+// const v = await voice_open(voiceBytes[, engineBytes]); v.start(phoneme_ids, tone_ids, syl_pos, speed); v.next() -> Float32Array (24 kHz, yours to keep) or null.
+// The engine is engine.wasm.gz beside this file, unless its bytes are given.
+export const standIn = false;
+const near = async () => {
+  const url = new URL("engine.wasm.gz", import.meta.url);
+  if (url.protocol === "file:") return (await import("node:fs")).readFileSync(url);
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`engine.wasm.gz: ${r.status}`);
+  return new Uint8Array(await r.arrayBuffer());
+};
+export async function voice_open(bytes, wasm) {
+  wasm ??= await near();
+  if (wasm[0] === 0x1f) wasm = await new Response(new Blob([wasm]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+  const x = (await WebAssembly.instantiate(wasm)).instance.exports;
+  const lend = (b, use) => { const p = x.mem(b.length) >>> 0; new Uint8Array(x.memory.buffer).set(b, p); const r = use(p); x.drop_mem(p, b.length); return r; };
+  const v = lend(bytes, (p) => x.voice_open(p, bytes.length));
+  if (!v) throw new Error("voice.bin is damaged");
+  return {
+    start(phonemes, tones, places, speed = 1) {
+      const n = phonemes.length, ids = Uint8Array.from({ length: 3 * n }, (_, i) => [phonemes, tones, places][i % 3][(i / 3) | 0]);
+      if (!lend(ids, (p) => x.start(v, p, n, speed))) throw new Error("cannot speak this: unknown symbol, over 1024 symbols, or a speed outside 0.25 to 4");
+    },
+    next() {
+      const n = x.next(v);
+      return n ? new Float32Array(x.memory.buffer, x.samples(v) >>> 0, n).slice() : null;
+    },
+    memory: () => x.memory.buffer.byteLength,
+  };
+}

@@ -1,0 +1,4 @@
+# for a voice trained on speech processed with 4_soft_train: only what is left to do when it is played
+room      = -17 1.0
+level     = -20
+ceiling   = -1

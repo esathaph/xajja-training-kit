@@ -1,0 +1,2555 @@
+# Wrong entries of the FastThaiG2P dictionary, made by ../build_fixes.py (rules there); override_lexicon.tsv beats this file. agent_unchecked.
+# word	drop (read its parts) | read	pronunciation	reason	the dictionary says
+กกธูป	drop		wikt: กก+ธูป, th.wiktionary rev 5760135	กก-ถูบ
+กช	read	kot2	wikt: th.wiktionary rev 2188715	กอ-ชอ
+กฎุมพี	read	ka2.dum1.pʰiː1	wikt: th.wiktionary rev 5629177	กะ-ตุ่ม-พี
+กฐินัตถารกรรม	read	ka2.tʰi2.nat4.tʰaː5.ra4.kam1	wikt: th.wiktionary rev 1775104	กะ-ทิ-นัด-ถาน-ระ-กำ
+กณิกนันต์	read	ka2.nik4.nan1	wikt: th.wiktionary rev 1639933	กะ-นิก-กะ-นัน
+กถามรรค	drop		wikt: กถา+มรรค, th.wiktionary rev 5449169	กะ-ทา-มัก
+กถามรรคเทศนา	read	ka2.tʰaː5.mak4.kʰa4.tʰeːt3.sa2.naː5	wikt: th.wiktionary rev 1335776	กะ-ทา-มัก-เท้ด-สะ-นา
+กถิกาจารย์	read	ka2.tʰi2.kaː1.tɕaːn1	wikt: th.wiktionary rev 5760150	กะ-ทิ-กา-จาน
+กมลาศ	read	ka2.ma4.laːt3	wikt: th.wiktionary rev 1879287	กะ-หฺมะ-หฺลาด
+กมลาสน์	read	ka2.ma4.laːt3	wikt: th.wiktionary rev 5769706	กะ-หฺมะ-หฺลาด
+กมัณฑลุ	read	ka2.man1.tʰa4.lu4	wikt: th.wiktionary rev 5769707	กะ-มัน-ถะ-หฺลุ
+กมเลศ	read	ka2.ma4.leːt3	wikt: th.wiktionary rev 5760175	กะ-หฺมะ-เหฺลด
+กรก	read	ka2.rok2	wikt: th.wiktionary rev 5769709	กะ-รก
+กรกช	read	kɔː1.ra4.kot2	hand: RID	กะ-ระ-กด
+กรณีเร่งด่วน	drop		tltk: กรณี+เร่งด่วน	กะ-ระ-นี-เร่ง-ด่วน
+กรมการในทำเนียบ	drop		tltk: กรม+การ+ใน+ทำเนียบ	กฺรม-กาน-ไน-ทำ-เนี้ยบ
+กรมพลศึกษา	drop		tltk: กรม+พลศึกษา	กฺรม-พน-ละ-สึก-สา
+กรมยุโรป	drop		tltk: กรม+ยุโรป	กฺรม-ยุ-โหฺรบ
+กรมไปรษณีย์โทรเลข	drop		tltk: กรม+ไปรษณีย์โทรเลข	กฺรม-ไปฺร-สะ-นี-โท-ระ-เหฺลก
+กรรกฎ	drop		wikt: กรร+กฎ, th.wiktionary rev 1336705	กัน-กะ-กด
+กรรซ้นน	read	kan1.san4	wikt: th.wiktionary rev 5629183	กัน-ซ้น
+กรรฐา	read	kan1.tʰaː5	wikt: th.wiktionary rev 1336706	กัน-ทา
+กรรตุ	read	kat2	wikt: th.wiktionary rev 5771262	กัน-ตุ
+กรรตุวาจก	read	kat2.tu2.waː1.tɕok2	wikt: th.wiktionary rev 5771255	กัน-ตุ-วา-จก
+กรรบาสิกพัสตร์	read	kap2.baː1.si2.ka2.pʰat4	wikt: th.wiktionary rev 5760262	กัน-บา-สิก-คะ-พัด
+กรรมกรณ์	read	kam1.ma4.kɔːn1	wikt: th.wiktionary rev 5760263	กำ-มะ(สามัญ)-กอน
+กรรมการิณี	read	kam1.ma4.kaː1.ri4.niː1	letters: tone of มะ(สามัญ)	กำ-มะ(สามัญ)-กา-ริ-นี
+กรรมขัย	read	kam1.ma4.kʰaj5	letters: tone of มะ(สามัญ)	กำ-มะ(สามัญ)-ไข
+กรรมคติ	read	kam1.ma4.kʰa4.ti2	letters: tone of มะ(สามัญ)	กำ-มะ(สามัญ)-คะ-ติ
+กรรมชรูป	read	kam1.ma4.tɕʰa4.ruːp3	wikt: th.wiktionary rev 5728896	กำ-มะ(สามัญ)-ชะ-หฺรูบ
+กรรมชวาต	read	kam1.ma4.tɕʰa4.waːt3	wikt: th.wiktionary rev 1879338	กำ-มะ(สามัญ)-ชะ-หฺวาด
+กรรมบถ	read	kam1.ma4.bot2	wikt: th.wiktionary rev 1336784	กำ-มะ(สามัญ)-บด
+กรรมพันธุ์	read	kam1.ma4.pʰan1	wikt: th.wiktionary rev 5760267	กำ-มะ(สามัญ)-พัน
+กรรมพิธี	read	kam1.ma4.pʰi4.tʰiː1	letters: tone of มะ(สามัญ)	กำ-มะ(สามัญ)-พิ-ที
+กรรมวาจาจารย์	read	kam1.ma4.waː1.tɕaː1.tɕaːn1	wikt: th.wiktionary rev 4733855	กำ-มะ(สามัญ)-วา-จา-จาน
+กรรมวิบาก	read	kam1.ma4.wi4.baːk2	wikt: th.wiktionary rev 5760268	กำ-มะ(สามัญ)-วิ-บาก
+กรรมศาลา	read	kam1.ma4.saː5.laː1	wikt: th.wiktionary rev 5760270	กำ-มะ(สามัญ)-สา-ลา
+กรรมัชวาต	read	kam1.mat4.tɕʰa4.waːt3	wikt: th.wiktionary rev 1879339	กำ-มัด-ชะ-หฺวาด
+กรรษก	read	kat2.sok2	wikt: th.wiktionary rev 5769732	กัน-สะ-สก
+กรรแทรก	drop		tltk: กรร+แทรก	กัน-แท้ก
+กรวิก	read	kɔː1.ra4.wik4	hand: RID	กฺระ-วิก
+กรสานต์	read	kɔːn1.ra4.saːn5	letters: tone of ซาน	กอน-ระ-ซาน
+กระจอกชวา	drop		tltk: กระจอก+ชวา	กฺระ-จ็อก-ชะ(สามัญ)-วา
+กระจองหง่อง	drop		tltk: กระ+จองหง่อง	กฺระ-จอง-ง่อง
+กระจองอแง	read	kra2.tɕɔː1.ŋɔː1.ŋɛː1	wikt: th.wiktionary rev 5449214	กฺระ-จอง-อะ-แง
+กระจ๋องหง่อง	drop		tltk: กระ+จ๋อง+หง่อง	กฺระ-จ๋อง-ง่อง
+กระฉง	drop		tltk: กระ+ฉง	กฺระ-ชง
+กระถางธูป	drop		tltk: กระถาง+ธูป	กฺระ-ถาง-ถูบ
+กระทิกกระทวย	read	kra2.tʰik4.kra2.tʰuaj1	letters: tone of ถิก	กฺระ-ถิก-กฺระ-ทวย
+กระนก	read	kra2.nok2	wikt: th.wiktionary rev 2024315	กฺระ-นก
+กระบวนฝรั่ง	drop		tltk: กระบวน+ฝรั่ง	กฺระ-บวน-ฝะ-รั่ง
+กระบองเพชร	read	kra2.bɔːŋ1.pʰeːt3	wikt: th.wiktionary rev 5760367	กฺระ-บอง-เพ็ด
+กระบู้กระบี้	drop		tltk: กระ+บู้+กระ+บี้	กฺระ-บู๊-กฺระ-บี๊
+กระผลีกระผลาม	read	kra2.pʰliː5.kra2.pʰlaːm5	wikt: th.wiktionary rev 5449427	กฺระ-ผะ-หฺลี-กฺระ-ผะ-หฺลาม
+กระพอก	drop		tltk: กระ+พอก	กฺระ-ผอก
+กระพอกวัว	drop		tltk: กระ+พอก+วัว	กฺระ-ผอก-วัว
+กระพาก	drop		tltk: กระ+พาก	กฺระ-ผาก
+กระฟัดกระเฟียด	read	kra2.fat4.kra2.fiat3	wikt: th.wiktionary rev 1337574	กฺระ-ฝัด-กฺระ-เฟียด
+กระมอบ	drop		tltk: กระ+มอบ	กฺระ-หฺมอบ
+กระยิก	drop		tltk: กระ+ยิก	กฺระ-หฺยิก
+กระยึกกระยือ	read	kra2.jɯk4.kra2.jɯː1	wikt: th.wiktionary rev 5449487	กฺระ-หฺยึก-กฺระ-ยือ
+กระยืดกระยาด	drop		wikt: กระ+ยืด+กระ+ยาด, th.wiktionary rev 1337606	กฺระ-ยืด-กฺระ-หฺยาด
+กระลอก	drop		tltk: กระ+ลอก	กฺระ-หฺลอก
+กระลับกระลอก	drop		tltk: กระลับ+กระ+ลอก	กฺระ-ลับ-กฺระ-หฺลอก
+กระลับกระเลือก	read	kra2.lap2.kra2.lɯak2	wikt: th.wiktionary rev 5449546	กฺระ-ลับ-กฺระ-เลือก
+กระลี	read	ka2.liː1	wikt: th.wiktionary rev 5769742	กฺระ-ลี
+กระวัด	read	kra2.wat2	wikt: th.wiktionary rev 1524102	กฺระ-วัด
+กระเกริ่น	drop		wikt: กระ+เกริ่น, th.wiktionary rev 1518668	กฺระ-กฺริ่น
+กระเกรี้ยว	drop		tltk: กระ+เกรี้ยว	กฺระ-เกฺรี๊ยว
+กระเง้ากระงอด	drop		wikt: กระ+เง้า+กระ+งอด, th.wiktionary rev 1337758	กฺระ-เง้า-กฺระ-หฺงอด
+กระเซอะกระเซอ	drop		tltk: กระ+เซอะ+กระเซอ	กฺระ-เสอะ-กฺระ-เซอ
+กระเบื้องซีเมนต์ใยหิน	drop		tltk: กระเบื้อง+ซีเมนต์+ใยหิน	กฺระ-เบื้อง-ซี-เม็น-ไหฺย-หิน
+กระเพลิศ	read	kra2.pʰlɤːt3	letters: tone of เผฺลิด	กฺระ-เผฺลิด
+กระเษม	read	kra2.seːm5	wikt: th.wiktionary rev 1337924	กฺระ-เซม
+กระเษมสานต์	read	kra2.seːm5.saːn5	letters: tone of เซม	กฺระ-เซม-สาน
+กระแทกกระทั้น	drop		tltk: กระแทก+กระทั้น	กฺระ-แท้ก-กฺระ-ทั้น
+กระแทกเสียง	drop		tltk: กระแทก+เสียง	กฺระ-แท้ก-เสียง
+กระแทกแดกดัน	drop		tltk: กระแทก+แดกดัน	กฺระ-แท้ก-แดก-ดัน
+กรัณฑ์	read	ka2.ran1	wikt: th.wiktionary rev 5769741	กฺรัน
+กรัณย์	read	ka2.ran1	wikt: th.wiktionary rev 1879313	กฺรัน
+กราดเกรี้ยว	drop		wikt: กราด+เกรี้ยว, th.wiktionary rev 5760384	กฺราด-เกฺรี๊ยว
+กราบบังคมทูลพระกรุณา	drop		tltk: กราบบังคมทูล+พระ+กรุณา	กฺราบ-บัง-คม-ทูน-พฺระ-กะ-หฺรุ-นา
+กราฟิตี	read	kraː1.fi4.tiː1	letters: tone of ฟิ(สามัญ)	กฺรา-ฟิ(สามัญ)-ตี
+กราฟิตี้	read	kraː1.fi4.tiː4	letters: tone of ฟิ(สามัญ)	กฺรา-ฟิ(สามัญ)-ตี๊
+กราวรูด	drop		wikt: กราว+รูด, th.wiktionary rev 1518781	กฺราว-หฺรูด
+กริณี	read	ka2.ri4.niː1	wikt: th.wiktionary rev 1879309	กฺริ-นี
+กริน	read	ka2.rin1	wikt: th.wiktionary rev 5769746	กฺริน
+กรินี	read	ka2.ri4.niː1	wikt: th.wiktionary rev 1879322	กฺริ-นี
+กรีฑาประเภทลู่	drop		tltk: กรีฑา+ประเภท+ลู่	กฺรี-ทา-ปฺระ-เพด-หฺลู่
+กรีษ	read	ka2.riːt2	wikt: th.wiktionary rev 5769750	กฺรีด
+กรีส	read	ka2.riːt2	wikt: th.wiktionary rev 1639167	กฺรีส
+กรุ้งกริ่ง	read	kruŋ3.kriŋ2	wikt: th.wiktionary rev 5449527	กฺรุ๊ง-กฺริ่ง
+กรุ้มกริ่ม	read	krum2.krim2	wikt: th.wiktionary rev 5449529	กฺรุ๊ม-กฺริ่ม
+กฤดาญชลี	read	kri2.daːn1.tɕʰa4.liː1	wikt: th.wiktionary rev 5770385	กฺริ-ดา-ชน-ลี
+กลศ	read	klot2	wikt: th.wiktionary rev 5769758	กน-หฺลด
+กลอกลูกตา	drop		tltk: กลอก+ลูกตา	กฺลอก-หฺลูก-ตา
+กลันทก์	read	ka2.lan1.tʰa4	wikt: th.wiktionary rev 5769759	กฺลัน-ทก
+กลั้วเกลี้ย	drop		tltk: กลั้ว+เกลี้ย	กฺลั้ว-เกฺลี๊ย
+กลาป	read	ka2.laːp2	wikt: th.wiktionary rev 4614196	กฺลาบ
+กลิ้งกลางดง	drop		tltk: กลิ้ง+กลาง+ดง	กฺลิ๊ง-กฺลาง-ดง
+กลิ้ม	read	klim3	wikt: th.wiktionary rev 1879463	กฺลิ๊ม
+กลี	read	ka2.liː1	wikt: th.wiktionary rev 5769761	กฺลี
+กลียุคศักราช	drop		wikt: กลียุค+ศักราช, th.wiktionary rev 5760555	กะ-ลี-ยุก-สัก-กะ-ราด
+กลุ้มรุม	drop		wikt: กลุ้ม+รุม, th.wiktionary rev 1338510	กฺลุ๊ม-รุม
+กลุ้มอกกลุ้มใจ	drop		tltk: กลุ้ม+อก+กลุ้มใจ	กฺลุ๊ม-อก-กฺลุ๊ม-ไจ
+กลูน	read	ka2.luːn1	wikt: th.wiktionary rev 4733225	กฺลูน
+กลเหย	read	ka2.la4.hɤːj5	wikt: th.wiktionary rev 1351113	กน-เหย
+กล่าวเกลี้ยง	drop		tltk: กล่าว+เกลี้ยง	กฺล่าว-เกฺลี๊ยง
+กล้องปริทรรศน์	read	klɔŋ3.pa2.ri4.tʰat4	wikt: th.wiktionary rev 2187005	กฺล้อง-ปะ-ริด-ทัด
+กล้องสำรวจ	drop		tltk: กล้อง+สำรวจ	กฺล้อง-สำ-ร้วด
+กวิน	read	ka2.win1	wikt: th.wiktionary rev 1879517	กฺวะ-วิน
+กวีกระวาด	drop		tltk: กวี+กระวาด	กะ-วี-กฺระ-หฺวาด
+กว่าชิ่น	drop		tltk: กว่า+ชิ่น	กฺว่า-ฉิ่น
+กษัตรา	read	ka2.sat2.traː1	wikt: th.wiktionary rev 1338736	กฺระ-สัด-ตฺรา
+กษัตริยชาติ	read	ka2.sat2.tri2.ja4.tɕʰaːt3	letters: tone of ตฺริ(สามัญ)	กะ-สัด-ตฺริ(สามัญ)-ยะ-ชาด
+กษัตริยา	read	ka2.sat2.ri4.jaː1	letters: tone of ริ(สามัญ)	กะ-สัด-ริ(สามัญ)-ยา
+กษัตรีศูร	read	ka2.sat2.triː1.suːn5	letters: tone of ซูน	กะ-สัด-ตฺรี-ซูน
+กษีรธารา	drop		tltk: กษีร+ธารา	กะ-ซี-ระ-ทา-รา
+กษีรรส	drop		tltk: กษีร+รส	กะ-ซี-ระ-รด
+กหังปายา	read	ka2.haŋ5.paː1.jaː1	letters: tone of ฮัง	กะ-ฮัง-ปา-ยา
+กหาปณะ	read	ka2.haː5.pa2.na2	letters: tone of ฮา	กะ-ฮา-ปะ-หฺนะ
+กองเกียรติยศ	drop		tltk: กอง+เกียรติยศ	กอง-เกียด-ติ-หฺยด
+กะกร้าว	drop		tltk: กะ+กร้าว	กะ-กฺร๊าว
+กะกลิ้ง	drop		tltk: กะ+กลิ้ง	กะ-กฺลิ๊ง
+กะชึ่กกะชั่ก	read	ka2.tɕʰɯk3.ka2.tɕʰak3	wikt: th.wiktionary rev 5449554	กะ-ฉึก-กะ-ฉัก
+กะซวก	read	ka2.suak3	wikt: th.wiktionary rev 1631237	กะ-ซ้วก
+กะทกรก	drop		wikt: กะ+ทก+รก, th.wiktionary rev 2188762	กะ-ทก-กะ-รก
+กะพรวดกะพราด	drop		tltk: กะ+พรวด+กะ+พราด	กะ-พฺร้วด-กะ-พฺราด
+กะรัตหลวง	drop		tltk: กะรัต+หลวง	กะ-รัด-หฺลวง
+กะลิอ่อง	drop		tltk: กะ+ลิ+อ่อง	กะ-ลิ-อ้อง
+กะสมอ	drop		tltk: กะ+สมอ	กะ-สะ-มอ
+กะหนอกะแหน	read	ka2.nɔː5.ka2.nɛː5	hand: class	กะ-นอ-กะ-แหฺนน
+กะหลาป๋า	drop		wikt: กะ+หลา+ป๋า, th.wiktionary rev 1639182	กะ-หฺล่า-ป๋า
+กะเรี่ยกะราด	drop		wikt: กะ+เรี่ย+กะ+ราด, th.wiktionary rev 5449567	กะ-เรี่ย-กะ-หฺราด
+กะโปโล	drop		wikt: กะ+โปโล, th.wiktionary rev 2020166	กะ-โป่-โล
+กะโล่	drop		wikt: กะ+โล่, th.wiktionary rev 1774982	กะ-โหฺล่
+กะโล่ยาชัน	drop		tltk: กะ+โล่+ยา+ชัน	กะ-โหฺล่-ยา-ชัน
+กัณฐชะ	read	kan1.tʰa2.tɕʰa4	letters: tone of ทะ	กัน-ทะ-ชะ
+กัณฐัศ	read	kan1.tʰat2	letters: tone of ทัด	กัน-ทัด
+กัณฐัศว์	read	kan1.tʰat2	letters: tone of ทัด	กัน-ทัด
+กัณหธรรม	read	kan1.ha2.tʰam1	letters: tone of ฮะ(จัตวา)	กัน-ฮะ(จัตวา)-ทำ
+กัณหปักษ์	read	kan1.ha2.pak2	wikt: th.wiktionary rev 5760608	กัน-ฮะ(จัตวา)-ปัก
+กัตติกมาส	read	kat2.ti2.ka2.maːt3	wikt: th.wiktionary rev 2022828	กัด-ติ-กะ-หฺมาด
+กันภัยมหิดล	drop		tltk: กัน+ภัย+มหิดล	กัน-ไพ-มะ-ฮิ(จัตวา)-ดน
+กันเกรา	read	kan1.kraw1	wikt: th.wiktionary rev 1891217	กัน-กฺรา
+กัปปิยการก	drop		tltk: กัป+ปิย+การก	กับ-ปิ-หฺยะ-กา-รก
+กัปปิยภัณฑ์	drop		tltk: กัป+ปิย+ภัณฑ์	กับ-ปิ-หฺยะ-พัน
+กัปปิยะ	drop		wikt: กัป+ปิยะ, th.wiktionary rev 5760779	กับ-ปิ-หฺยะ
+กัปปิยโวหาร	drop		tltk: กัป+ปิย+โวหาร	กับ-ปิ-หฺยะ-โว-หาน
+กัมมัชวาต	read	kam1.mat4.tɕʰa4.waːt3	wikt: th.wiktionary rev 2046439	กำ-มัด-ฉะ-หฺวาด
+กัมลาศ	read	kam1.ma4.laːt3	wikt: th.wiktionary rev 5029708	กำ-หฺลาด
+กัยวิกัย	read	kaj1.ja4.wi4.kaj1	wikt: th.wiktionary rev 4734089	ไก-วิ-ไก
+กัลชาญ	read	kan1.la4.tɕʰaːn1	wikt: th.wiktionary rev 2020389	กัน-ชาน
+กัลปนา	read	kan1.la4.pa2.naː1	wikt: th.wiktionary rev 5769784	กัน-ปะ-นา
+กัลปิต	read	kan1.la4.pit2	wikt: th.wiktionary rev 5769788	กัน-ปะ-ปิด
+กัลยาเยี่ยมห้อง	drop		wikt: กัลยา+เยี่ยม+ห้อง, th.wiktionary rev 5761165	กัน-หฺละ-ยา-เยี่ยม-ฮ่อง
+กัลออม	read	kan1.la4.ʔɔːm1	wikt: th.wiktionary rev 5030678	กัน-ออม
+กัลเม็ด	read	kan1.la4.met4	wikt: th.wiktionary rev 1879512	กัน-เม็ด
+กัลโหย	read	kan1.hoːj5	wikt: th.wiktionary rev 1518877	กัน-หอย
+กัษณ	read	kat2.sa2.na2	wikt: th.wiktionary rev 1518878	กัด-สน
+กั้นแบ่ง	drop		tltk: กั้น+แบ่ง	กั้น-แบ้ง
+กากคติ	read	kaː1.ka2.kʰa4.ti2	wikt: th.wiktionary rev 5761166	กาก-คะ-ติ
+กากณึก	read	kaː1.ka2.nɯk2	wikt: th.wiktionary rev 1339431	กาก-กะ-หฺนึก
+กากภาษา	read	kaː1.ka2.pʰaː1.saː5	wikt: th.wiktionary rev 5769804	กาก-พา-สา
+กาซะลอง	drop		tltk: กา+ซะ+ลอง	กา-สะ-ลอง
+กาซะลองคำ	drop		wikt: กา+ซะ+ลอง+คำ, th.wiktionary rev 1895080	กา-สะ-ลอง-คำ
+กานท	drop		wikt: กา+นท, th.wiktionary rev 1879659	กาน
+กานน	read	kaː1.non1	wikt: th.wiktionary rev 5769814	กาน-นน
+กาฟักไข่	drop		wikt: กา+ฟักไข่, th.wiktionary rev 5761186	กา-ฝัก-ไค่
+กามกิจ	read	kaːm1.ma4.kit2	wikt: th.wiktionary rev 5761187	กาม-กิด
+กามคุณ	read	kaːm1.ma4.kʰun1	wikt: th.wiktionary rev 4733864	กาม-คุน
+กามฉันท์	read	kaːm1.ma4.tɕʰan5	wikt: th.wiktionary rev 4733865	กาม-ฉัน
+กามตัณหา	read	kaːm1.ma4.tan1.haː5	wikt: th.wiktionary rev 5761188	กาม-ตัน-หา
+กามวิตถาร	drop		wikt: กาม+วิตถาร, th.wiktionary rev 5761193	กาม-วิด-ทาน
+กามินี	read	kaː1.mi4.niː1	wikt: th.wiktionary rev 1639211	กา-มิ(สามัญ)-นี
+การกลั่นทำลาย	drop		tltk: การ+กลั่น+ทำลาย	กาน-กฺลั้น-ทำ-ลาย
+การกลั่นน้ำมัน	drop		tltk: การ+กลั่น+น้ำมัน	กาน-กฺลั้น-น้ำ-มัน
+การก่อกำเนิด	drop		tltk: การ+ก่อ+กำเนิด	กาน-ก่อ-กำ-เนิด
+การดื่มน้ำผึ้งพระจันทร์	drop		tltk: การ+ดื่ม+น้ำผึ้งพระจันทร์	กาน-ดื่ม-น้ำ-พึ้ง-พฺระ-จัน
+การทำขวัญนาค	drop		tltk: การ+ทำขวัญ+นาค	กาน-ทำ-ขฺวัน-น้าก
+การบูรป่า	drop		wikt: การบูร+ป่า, th.wiktionary rev 1343302	กาน-บูน-ป่า
+การปล้นสะดม	drop		wikt: การ+ปล้นสะดม, th.wiktionary rev 5763043	กาน-ปฺล๊น-สะ-ดม
+การรวบอำนาจ	drop		wikt: การ+รวบอำนาจ, th.wiktionary rev 5763627	กาน-ร้วบ-อำ-นาด
+การศึกษาเฉพาะกรณี	drop		tltk: การศึกษา+เฉพาะ+กรณี	กาน-สึก-สา-ฉะ-เพาะ-กะ-ระ-นี
+การสมัครงาน	drop		tltk: การ+สมัคร+งาน	กาน-สะ-มัก-งาน
+การอยู่ไฟ	drop		wikt: การ+อยู่+ไฟ, th.wiktionary rev 5764562	กาน-อะ-หฺยู่-ไฟ
+การะบุหนิง	drop		wikt: กา+ระบุ+หนิง, th.wiktionary rev 1760253	กา-หฺระ-บุ-หฺนิง
+การเปรียญ	read	kaːn1.pa2.rian1	wikt: th.wiktionary rev 2764212	กาน-เปฺรียน
+การเปลี่ยนศักราช	drop		tltk: การ+เปลี่ยน+ศักราช	กาน-เปฺลี่ยน-สัก-กะ-ราด
+การเอ่ยถึง	drop		tltk: การ+เอ่ย+ถึง	กาน-เอ้ย-ถึง
+การแข่งม้า	drop		tltk: การ+แข่ง+ม้า	กาน-แค่ง-ม้า
+การแข่งรถ	drop		tltk: การ+แข่ง+รถ	กาน-แค่ง-รด
+การแต่งเพลง	drop		tltk: การ+แต่ง+เพลง	กาน-แต้ง-เพฺลง
+การแต่งเรื่อง	drop		tltk: การ+แต่ง+เรื่อง	กาน-แต้ง-เรื่อง
+การแบ่งเวลา	drop		tltk: การ+แบ่ง+เวลา	กาน-แบ้ง-เว-ลา
+การแผ่รังสี	drop		tltk: การ+แผ่รังสี	กาน-แพ่-รัง-สี
+กาลกรรณี	read	kaː1.la4.kan1.niː1	wikt: th.wiktionary rev 5769828	กาน-กัน-นี
+กาลกิริยา	read	kaː1.la4.ki2.ri4.jaː1	wikt: th.wiktionary rev 1518962	กาน-กิ-ริ-ยา
+กาลพฤกษ์	read	kaːl1.la4.pʰrɯk4	wikt: th.wiktionary rev 1657835	กาน-พฺรึก
+กาศิกพัสตร์	read	kaː1.si2.ka2.pʰat4	wikt: th.wiktionary rev 5769831	กา-สิก-กะ-ผัด
+กาสร	drop		wikt: กา+สร, th.wiktionary rev 5769832	กา-ซอน
+กาฬาวกหัตถี	read	kaː1.laː1.wa4.ka2.hat2.tʰiː5	wikt: th.wiktionary rev 1605836	กา-ลา-วก-หัด-ถี
+กาโมทย	read	kaː1.moːt3	wikt: th.wiktionary rev 5761195	กา-โหฺมด
+กำซาบ	read	kam1.saːp3	wikt: th.wiktionary rev 5733537	กำ-สาบ
+กำถั่ว	drop		tltk: กำ+ถั่ว	กำ-ทั่ว
+กำพราก	drop		tltk: กำ+พราก	กำ-ผฺราก
+กำเริบเสิบสาน	read	kam1.rɤːp3.sɤːp2.saːn5	wikt: th.wiktionary rev 1349930	กำ-เริบ-สะ-เสิบ-สาน
+กำแพงเขย่ง	drop		tltk: กำแพง+เขย่ง	กำ-แพง-ขะ-แย่ง
+กิดาหยัน	read	ki2.daː1.jan5	wikt: th.wiktionary rev 1760162	กิ-ดา-ยัน
+กินูน	read	ki2.nuːn1	letters: tone of กิ(สามัญ)	กิ(สามัญ)-นูน
+กินเกลี้ยง	drop		tltk: กิน+เกลี้ยง	กิน-เกฺลี๊ยง
+กิโลเฮิรตซ์	drop		tltk: กิโล+เฮิรตซ์	กิ-โล-เฮิด
+กุมภีล์	read	kum1.pʰiː1	wikt: th.wiktionary rev 1880411	กุม-พีน
+กุศราช	read	kut2.sa2.raːt2	wikt: th.wiktionary rev 1647285	กุ-สะ-ราด
+กุศลกรรม	read	ku2.son5.la4.kam1	wikt: th.wiktionary rev 5775916	กุ-สน-กำ
+กุศโลบาย	read	ku2.sa2.loː1.baːj1	wikt: th.wiktionary rev 1350462	กุ-โส-โล-บาย
+กเลวระ	read	ka2.leː1.wa4.ra4	wikt: th.wiktionary rev 1896342	กะ-เลว-ระ
+กเฬวราก	read	ka2.leː1.wa4.raːk3	wikt: th.wiktionary rev 4918387	กะ-เล-วะ-หฺราก
+ก็อซซิป	read	kɔt2.sip4	letters: tone of สิบ	ก็อด-สิบ
+ก่อกำเนิด	drop		tltk: ก่อ+กำเนิด	ก่อ-กำ-เนิด
+ก่อนคริสต์ศักราช	drop		tltk: ก่อน+คริสต์ศักราช	ก่อน-คฺริด-สัก-ก่า-ราด
+ก้นกุฏิ	read	kon3.kut2.ti2	wikt: th.wiktionary rev 5760155	ก้น-กุ-ติ
+ก้นแมลงสาบ	drop		wikt: ก้น+แมลงสาบ, th.wiktionary rev 1285224	ก้น-มะ(สามัญ)-เลง-สาบ
+ก๊าซชีวภาพ	drop		wikt: ก๊าซ+ชีวภาพ, th.wiktionary rev 5761179	ก๊าด-ชี-วะ-พ้าบ
+ขนงเนื้อ	drop		tltk: ขนง+เนื้อ	ขะ-นง-เนื้อ
+ขนด	read	kʰa2.not2	wikt: th.wiktionary rev 1880714	ขะ-นด
+ขนน	read	kʰa2.non5	wikt: th.wiktionary rev 5629213	ขะ-นน
+ขนอง	read	kʰa2.nɔːŋ5	hand: RID	ขะ-นอง
+ขนิษฐา	read	kʰa2.nit4.tʰaː5	wikt: th.wiktionary rev 1351029	ขะ-หฺนิด-ถา
+ขยายขี้เท่อ	drop		wikt: ขยาย+ขี้เท่อ, th.wiktionary rev 1494559	ขะ-หฺยาย-คี่-เถ่อ
+ขรรคะ	read	kʰak2.kʰa4	wikt: th.wiktionary rev 4615618	ขัน-คะ
+ขลวน	read	kʰluan5	wikt: th.wiktionary rev 1640179	ขะ-หฺลวน
+ขลุกขลุ่ย	drop		wikt: ขลุก+ขลุ่ย, th.wiktionary rev 1519285	ขะ-หฺลุก-ขะ-หฺลุ่ย
+ขลุบ	read	kʰlup2	wikt: th.wiktionary rev 5715825	ขะ-หฺลุบ
+ขลุมประเจียด	drop		wikt: ขลุม+ประเจียด, th.wiktionary rev 1492404	ขะ-หฺลุม-ปฺระ-เจียด
+ขล้อ	read	kʰlɔː3	letters: tone of คฺล้อ	คฺล้อ
+ขล้อเงาะ	drop		tltk: ขล้อ+เงาะ	คฺล้อ-เงาะ
+ขล้อเทียน	drop		tltk: ขล้อ+เทียน	คฺล้อ-เทียน
+ขวดกัลเม็ด	drop		wikt: ขวด+กัลเม็ด, th.wiktionary rev 1351283	ขวด-กัน-เม็ด
+ขวั้น	read	kʰwan3	letters: tone of คฺวั้น	คฺวั้น
+ขวานผ่าซาก	drop		wikt: ขวาน+ผ่า+ซาก, th.wiktionary rev 1352072	ขฺวาน-ผ่า-สาก
+ขว้างกา	drop		wikt: ขว้าง+กา, th.wiktionary rev 5715826	คฺว้าง-กา
+ขว้างค้อน	drop		wikt: ขว้าง+ค้อน, th.wiktionary rev 1898683	คฺว้าง-ค้อน
+ขว้างจักร	drop		wikt: ขว้าง+จักร, th.wiktionary rev 1537839	คฺว้าง-จัก
+ขว้างถา	drop		tltk: ขว้าง+ถา	คฺว้าง-ถา
+ขว้างปา	drop		tltk: ขว้าง+ปา	คฺว้าง-ปา
+ขษณะ	read	kʰa2.sa2.na2	wikt: th.wiktionary rev 5769906	ขะ-นะ
+ขษีณาศรพ	read	kʰa2.siː5.naː1.sop2	wikt: th.wiktionary rev 5769909	ขะ-สี-หฺนาด-สบ
+ของ้อ	read	kʰɔː5.ŋɔː4	wikt: th.wiktionary rev 1894607	ค้อ-ง้อ
+ของ้าว	read	kʰɔː5.ŋaːw4	wikt: th.wiktionary rev 5715827	ค้อ-ง้าว
+ขะมุกขะมอม	read	kʰa2.muk4.kʰa2.mɔːm1	wikt: th.wiktionary rev 1757417	ขะ-หฺมุก-ขะ-มอม
+ขัณฑสีมา	read	kʰan5.tʰa4.siː5.maː1	letters: tone of ถะ	ขัน-ถะ-สี-มา
+ขัดยอก	drop		tltk: ขัด+ยอก	ขัด-หฺยอก
+ขัดสมาธิ	read	kʰat2.sa2.maːt2	wikt: th.wiktionary rev 1760426	ขัด-สะ-มา-ทิ
+ขัดสีฉวีวรรณ	drop		tltk: ขัด+สี+ฉวี+วรรณ	ขัด-สี-ฉะ-วี-วัน
+ขัดเขมร	drop		tltk: ขัด+เขมร	ขัด-ขะ-มอน
+ขันสมอ	drop		tltk: ขัน+สมอ	ขัน-สะ-มอ
+ขับไม้บัณเฑาะว์	drop		tltk: ขับไม้+บัณเฑาะว์	ขับ-ไม้-บัน-เทาะ
+ขานนาค	drop		tltk: ขาน+นาค	ขาน-น้าก
+ขาวีน	drop		tltk: ขา+วีน	คา-วีน
+ขาไพ่	drop		tltk: ขา+ไพ่	ขา-ไผ่
+ขิปสัทโท	read	kʰi2.pa2.sat2.tʰoː1	wikt: th.wiktionary rev 1754318	ขิบ-ปะ-สัด-โท
+ขีณาสพ	read	kʰiː5.naː1.sop2	wikt: th.wiktionary rev 1899919	ขี-หฺนาด-สบ
+ขี้ติ้ว	drop		tltk: ขี้+ติ้ว	คี่-ติ๊ว
+ขี้แมลงวัน	drop		wikt: ขี้+แมลงวัน, th.wiktionary rev 1351900	คี่-มะ(สามัญ)-แลง-วัน
+ขุทกนิกาย	read	kʰut2.tʰa4.ka2.ni4.kaːj1	wikt: th.wiktionary rev 1648061	คุด-ตะ-กะ-นิ-กาย
+ข่มขวัญ	drop		wikt: ข่ม+ขวัญ, th.wiktionary rev 1519248	ช่ม-ขฺวัน
+ข่าวยกเมฆ	drop		wikt: ข่าว+ยกเมฆ, th.wiktionary rev 1492449	ข่าว-ยก-เหฺมก
+ข้อพิพาทแรงงาน	drop		tltk: ข้อพิพาท+แรงงาน	ค่อ-พิ-พ้าด-แรง-งาน
+ข้อมูลรูปภาพ	drop		tltk: ข้อมูล+รูปภาพ	ค่อ-มูน-รูบ-พ้าบ
+ข้าราชการชั้นผู้น้อย	drop		tltk: ข้าราชการ+ชั้นผู้น้อย	ค่า-ราด-ชะ(สามัญ)-กาน-ชั้น-พู่-น้อย
+ข้าวต้มน้ำวุ้น	drop		tltk: ข้าวต้ม+น้ำ+วุ้น	ค่าว-ต้ม-น้ำ-วุ่น
+คชเสนี	read	kʰot4.tɕʰa4.seː5.niː1	letters: tone of เซ	คด-ชะ-เซ-นี
+คณะกรมการจังหวัด	drop		wikt: คณะ+กรมการจังหวัด, th.wiktionary rev 2765113	คะ-นะ-กฺรม-มะ(สามัญ)-กาน-จัง-หฺวัด
+คณะฑูต	read	kʰa4.na4.tʰuːt3	letters: tone of ถูด	คะ-นะ-ถูด
+คณะทูตานุฑูต	read	kʰa4.na4.tʰuː1.taː1.nu4.tʰuːt3	letters: tone of ถูด	คะ-นะ-ทู-ตา-นุ-ถูด
+คดกริช	drop		tltk: คด+กริช	ขด-กฺริด
+คดีอนาถา	drop		tltk: คดี+อนาถา	คะ-ดี-อะ-หฺนา-ถา
+คดีอุกฉกรรจ์	drop		letters: คดี+อุกฉกรรจ์	คะ-ดี-อุก-กะ-ชัน
+ครรภ	read	kʰap4	wikt: th.wiktionary rev 5769944	คัน
+ครรภมณฑล	read	kʰap4.pʰa4.mon1.tʰon1	wikt: th.wiktionary rev 1352747	คัน-พะ-มน-ทน
+คริสตกาล	read	kʰrit4.ta2.kaːn1	wikt: th.wiktionary rev 2019943	คฺริด-สะ-ตะ-กาน
+ครุภัณฑ์	drop		wikt: ครุ+ภัณฑ์, th.wiktionary rev 4733872	คฺรุ-พัน
+ครุวนา	drop		wikt: ครุ+วนา, th.wiktionary rev 4893649	คฺรุ-วะ-นา
+ครุวาร	drop		wikt: ครุ+วาร, th.wiktionary rev 5769951	คฺรุ-วาน
+คฤธระ	read	kʰrɯ4.tʰra4	wikt: th.wiktionary rev 5769952	คะ-ริด-ถฺระ-ระ
+คฤโฆษ	read	kʰa4.rɯ4.kʰoːt3	wikt: th.wiktionary rev 1519509	คะ-รึ-โกด
+คลอเคลีย	drop		wikt: คลอ+เคลีย, th.wiktionary rev 1567942	คฺลอ-คฺลี-ยะ
+คลังสรรพาวุธ	drop		tltk: คลัง+สรรพาวุธ	คฺลัง-สัน-พา-วุด
+คลังแสงสรรพาวุธ	drop		tltk: คลังแสง+สรรพาวุธ	คฺลัง-แสง-สัน-พา-วุด
+คลาสรูม	drop		tltk: คลาส+รูม	คฺลาส(สามัญ)-รูม
+คลาสสิค	read	kʰlaːs4.sik2	letters: tone of ซิก	คฺล้าส-ซิก
+ความกรุณาปรานี	drop		tltk: ความ+กรุณา+ปรานี	คฺวาม-กะ-หฺรุ-นา-ปฺรา-นี
+ความคิดรวบยอด	drop		tltk: ความคิด+รวบยอด	คฺวาม-คิด-ร้วบ-ยอด
+ความรวดร้าว	drop		tltk: ความ+รวดร้าว	คฺวาม-ร้วด-ร้าว
+ความระส่ำระสาย	drop		tltk: ความ+ระส่ำระสาย	คฺวาม-ระ-ซ่ำ-ระ-สาย
+ความระแวดระวัง	drop		tltk: ความ+ระแวดระวัง	คฺวาม-ระ-แว้ด-ระ-วัง
+ความรู้สึกเขื่อง	drop		tltk: ความรู้สึก+เขื่อง	คฺวาม-รู้-สึก-เคื่อง
+ความเจริญงอกงาม	drop		tltk: ความ+เจริญ+งอกงาม	คฺวาม-จะ-เริน-หฺงอก-งาม
+ความเมตตาสงสาร	drop		tltk: ความ+เมตตา+สงสาร	คฺวาม-เหฺมด-ตา-สง-สาน
+ความไขว้เขว	read	kʰwaːm1.kʰwaj3.kʰweː5	wikt: th.wiktionary rev 5764948	คฺวาม-ไคฺว้-เขฺว
+คอร์ติโซน	drop		tltk: คอร์+ติ+โซน	คอ-ติ๊-โซน
+คักฮก	drop		tltk: คัก+ฮก	คัก-หก
+คังไคยหัตถี	read	kʰaŋ1.kʰaj1.ja4.hat2.tʰiː5	wikt: th.wiktionary rev 1605838	คัง-ไค-หัด-ถี
+คัจฉะ	read	kʰat4.tɕʰa2	letters: tone of ชะ	คัด-ชะ
+คันชีพ	drop		tltk: คัน+ชีพ	คัน-ชี้บ
+คันถรจนาจารย์	read	kʰan1.tʰa2.ra4.tɕa2.naː1.tɕaːn1	letters: tone of ทะ	คัน-ทะ-ระ-จะ-นา-จาน
+คาบศิลา	drop		tltk: คาบ+ศิลา	คาบ-สิ-หฺลา
+คามณี	drop		tltk: คา+มณี	คา-มะ(สามัญ)-นี
+คามณีย์	read	kʰaː1.ma4.niː1	letters: tone of มะ(สามัญ)	คา-มะ(สามัญ)-นี
+คาร์ดินัล	read	kʰaː1.di2.nan1	letters: tone of ดิ(สามัญ)	คา-ดิ(สามัญ)-นัน
+คาร์สัน	drop		tltk: คาร์+สัน	คา-ซัน
+คำกล่าวโทษ	drop		tltk: คำ+กล่าวโทษ	คำ-กฺล่าว-โถด
+คำลักษณะนาม	drop		tltk: คำ+ลักษณะ+นาม	คำ-ลัก-สะ-นะ-นาม
+คำสบประมาท	drop		tltk: คำ+สบประมาท	คำ-สบ-ปฺระ-มาด
+คำสั่งทางปกครอง	drop		tltk: คำสั่ง+ทาง+ปกครอง	คำ-ซั่ง-ทาง-ปก-คฺรอง
+คำสั่งมาโคร	read	kʰam1.saŋ2.maː1.kʰroː1	letters: tone of ซั่ง	คำ-ซั่ง-มา-โคฺร
+คิริบาตี	drop		tltk: คิริ+บา+ตี	คิ(สามัญ)-ริ(สามัญ)-บา-ตี
+คิลาน	read	kʰi4.laːn1	letters: tone of คิ(สามัญ)	คิ(สามัญ)-ลาน
+คิลานปัจจัย	drop		tltk: คิลาน+ปัจจัย	คิ(สามัญ)-ลาน-ปัด-ไจ
+คิลานะ	read	kʰi4.laː1.na4	letters: tone of คิ(สามัญ)	คิ(สามัญ)-ลา-นะ
+คิลานเภสัช	drop		letters: คิลาน+เภสัช	คิ(สามัญ)-ลาน-เพ-สัด
+คิโยชิโกะ	read	kʰi4.joː1.tɕʰi4.ko2	letters: tone of คิ(สามัญ), ชิ(สามัญ)	คิ(สามัญ)-โย-ชิ(สามัญ)-โกะ
+คืนชีพ	drop		tltk: คืน+ชีพ	คืน-ชี้บ
+คืนยังรุ่ง	drop		tltk: คืน+ยัง+รุ่ง	คืน-ยัง-หฺรุ่ง
+คุดทะราด	drop		wikt: คุด+ทะ+ราด, th.wiktionary rev 1501991	คุด-ทะ-ร้าด
+คุดทะราดเหยียบกรวด	drop		tltk: คุด+ทะ+ราด+เหยียบ+กรวด	คุด-ทะ-ร้าด-เหฺยียบ-กฺรวด
+คุลิก่า	drop		wikt: คุ+ลิ+ก่า, th.wiktionary rev 1774987	คุ-หฺลิ-ก่า
+ค่างวด	drop		tltk: ค่า+งวด	ค่า-ง้วด
+ฆานประสาท	read	kʰaː1.na4.pra2.saːt2	wikt: th.wiktionary rev 4918515	คาน-ปฺระ-สาด
+จดหมายอิเล็กทรอนิกส์	drop		tltk: จดหมาย+อิเล็กทรอนิกส์	จด-หฺมาย-อิ-เล็ก-ทฺรอ-นิก
+จตุกาลธาตุ	drop		tltk: จตุ+กาล+ธาตุ	จะ-ตุ-กาน-ถาด
+จตุรเวท	drop		tltk: จตุร+เวท	จะ-ตุ-ระ-เว้ด
+จตุโลกบาล	drop		tltk: จตุ+โลกบาล	จะ-ตุ-โหฺลก-กะ-บาน
+จมรี	read	tɕa2.ma4.riː1	letters: tone of มะ(สามัญ)	จะ-มะ(สามัญ)-รี
+จรกลู่	read	tɕɔː1.ra4.kluː2	wikt: th.wiktionary rev 4750129	จอน-กฺลู่
+จรรม	read	tɕam1	wikt: th.wiktionary rev 5770000	จัน
+จรรมการ	read	tɕam1.ma4.kaːn1	wikt: th.wiktionary rev 1360721	จัน-มะ-กาน
+จรรมขัณฑ์	read	tɕam1.ma4.kʰan5	wikt: th.wiktionary rev 1519789	จัน-มะ-ขัน
+จระเข้คับคลอง	drop		tltk: จระเข้+คับ+คลอง	จ่อ-ระ-เค่-คับ-คฺลอง
+จระเข้หางยาว	drop		tltk: จระเข้+หางยาว	จ่อ-ระ-เค่-หาง-ยาว
+จริยวัตร	read	tɕa2.ri4.ja4.wat4	hand: class	จะ-ริ(สามัญ)-ยะ-หฺวัด
+จริยศึกษา	read	tɕa2.ri4.ja4.sɯk2.saː5	wikt: th.wiktionary rev 1775489	จะ-ริ(สามัญ)-ยะ-สึก-สา
+จริยาปิฎก	drop		tltk: จริยา+ปิฎก	จะ-ริ(สามัญ)-ยา-ปิ-ดก
+จริยาวัตร	drop		tltk: จริยา+วัตร	จะ-ริ(สามัญ)-ยา-หฺวัด
+จอหงวน	read	tɕɔː1.ŋuan5	wikt: th.wiktionary rev 1903672	จอ-งวน
+จักแหล่น	read	tɕak2.ka2.lɛːn2	wikt: th.wiktionary rev 1881441	จัก-แหฺล่น
+จัตุโลกบาล	drop		tltk: จัตุ+โลกบาล	จัด-ตุ-โหฺลก-กะ-บาน
+จันจว้า	read	tɕan1.tɕwaː3	wikt: th.wiktionary rev 2032762	จัน-ชั้ว
+จันทรกลา	read	tɕan1.tʰra4.ka2.laː1	hand: as จันทรคติ, th.wiktionary (ทฺระ)	จัน-ทะ-ระ-กะ-ลา
+จันทรกานต์	read	tɕan1.tʰra4.kaːn1	hand: as จันทรคติ	จัน-ทะ-ระ-กาน
+จันทรคติ	read	tɕan1.tʰra4.kʰa4.ti2	wikt: th.wiktionary rev 1519831	จัน-ทะ-ระ-คะ-ติ
+จันทรภิม	read	tɕan1.tʰra4.pʰim1	hand: as จันทรคติ	จัน-ทะ-ระ-พิม
+จันทรมณฑล	read	tɕan1.tʰra4.mon1.tʰon1	hand: as จันทรคติ	จัน-ทะ-ระ-มน-ทน
+จันทรวงศ์	read	tɕan1.tʰra4.woŋ1	hand: as จันทรคติ	จัน-ทะ-ระ-วง
+จันทรวาร	read	tɕan1.tʰra4.waːn1	wikt: th.wiktionary rev 5770021	จัน-ทะ-ระ-วาน
+จันทรา	read	tɕan1.tʰraː1	wikt: th.wiktionary rev 5770022	จัน-ทะ-รา
+จันทรเกษม	read	tɕan1.ka2.seːm5	wikt: th.wiktionary rev 3404118	จัน-ทะ-ระ-กะ-เสม
+จันทรเม็ด	read	tɕan1.tʰra4.met4	hand: as จันทรคติ	จัน-ทะ-ระ-เม็ด
+จันทรเศขร	read	tɕan1.tʰra4.seː5.kʰɔːn5	hand: as จันทรคติ	จัน-ทะ-ระ-เส-ขอน
+จับดำถลำแดง	drop		wikt: จับ+ดำ+ถลำ+แดง, th.wiktionary rev 1495080	จับ-ดำ-ถะ-ลำ-แดง
+จั๊กแหล่น	read	tɕak4.ka2.lɛːn2	wikt: th.wiktionary rev 5033908	จั๊ก-แหฺล่น
+จากพราก	read	tɕaːk2.ka2.pʰraːk3	wikt: th.wiktionary rev 3502078	จาก-พฺราก
+จาตุกรณีย์	drop		letters: จาตุ+กรณีย์	จา-ตุ-กะ-ระ(สามัญ)-นี
+จาตุมหาราช	drop		tltk: จาตุ+มหาราช	จา-ตุ-มะ(สามัญ)-หา-ราด
+จาตุมหาราชิก	read	tɕaː1.tu2.ma4.haː5.raː1.tɕʰik4	letters: tone of มะ(สามัญ)	จา-ตุ-มะ(สามัญ)-หา-รา-ชิก
+จาตุรนต์รัศมี	drop		tltk: จาตุรนต์+รัศมี	จา-ตุ-รน-รัด-สะ-มี
+จาตุรราชการ	read	tɕaː1.tu2.ra4.raːt3.tɕʰa4.kaːn1	letters: tone of ชะ(สามัญ)	จา-ตุ-ระ-ราด-ชะ(สามัญ)-กาน
+จารีตนครบาล	drop		tltk: จารีต+นครบาล	จา-หฺรีด-นะ-คอน-บาน
+จิตรกรรม	read	tɕit2.tra2.kam1	wikt: th.wiktionary rev 5770038	จิด-ตะ-กำ
+จีพีเอส	drop		tltk: จี+พี+เอส	จี-พี-เอส(สามัญ)
+จีวรภาชก	drop		tltk: จีวร+ภา+ชก	จี-วอน-พา-จก
+จีฮัด	read	tɕiː1.hat4	letters: tone of หัด	จี-หัด
+จีเอสพี	drop		tltk: จี+เอส+พี	จี-เอส(สามัญ)-พี
+จีเอสเอ็ม	drop		tltk: จี+เอส+เอ็ม	จี-เอส(สามัญ)-เอ็ม
+จุฑามาศ	drop		wikt: จุฑา+มาศ, th.wiktionary rev 1361578	จุ-ทา-หฺมาด
+จุดวาบไฟ	drop		tltk: จุด+วาบ+ไฟ	จุด-หฺวาบ-ไฟ
+จุทสมสุรทิน	read	tɕut2.sa2.ma4.su2.ra4.tʰin1	letters: tone of ซุ(สามัญ)	จุด-สะ-มะ-ซุ(สามัญ)-ระ-ทิน
+จูบิลี่	drop		tltk: จู+บิ+ลี่	จู-บิ-หฺลี่
+จู่ลู่	drop		tltk: จู่+ลู่	จู่-หฺลู่
+จ้อกวอก	drop		tltk: จ้อก+วอก	จ้อก-ว็อก
+ฉกามาพจร	read	tɕʰa2.kaː1.maː1.pʰa4.tɕɔːn1	wikt: th.wiktionary rev 5412429	ฉะ-กา-มา-พด-จอน
+ฉงาย	read	tɕʰa2.ŋaːj5	wikt: th.wiktionary rev 5647612	ฉะ-งาย
+ฉมัน	read	tɕʰa2.man5	wikt: th.wiktionary rev 5034116	ฉะ-มัน
+ฉลวย	read	tɕʰa2.luaj5	wikt: th.wiktionary rev 1505805	ฉะ-ลวย
+ฉลวยฉลาด	drop		tltk: ฉลวย+ฉลาด	ฉะ-ลวย-ฉะ-หฺลาด
+ฉลองพระกรน้อย	drop		tltk: ฉลอง+พระกรน้อย	ฉะ-ลอง-พฺระ-กอน-น้อย
+ฉลองพระบาท	drop		wikt: ฉลอง+พระ+บาท, th.wiktionary rev 1361894	ฉะ-ลอง-พฺระ-บาด
+ฉลองพระศอ	drop		tltk: ฉลอง+พระ+ศอ	ฉะ-ลอง-พฺระ-สอ
+ฉลองพระหัตถ์	drop		tltk: ฉลอง+พระ+หัตถ์	ฉะ-ลอง-พฺระ-หัด
+ฉลองพระองค์	drop		wikt: ฉลอง+พระองค์, th.wiktionary rev 1361899	ฉะ-ลอง-พฺระ-อง
+ฉลองศรัทธา	drop		tltk: ฉลอง+ศรัทธา	ฉะ-ลอง-สัด-ทา
+ฉลององค์	drop		wikt: ฉลอง+องค์, th.wiktionary rev 1361906	ฉะ-ลอง-อง
+ฉลองได	drop		wikt: ฉลอง+ได, th.wiktionary rev 1361910	ฉะ-ลอง-ได
+ฉลอม	read	tɕʰa2.lɔːm5	wikt: th.wiktionary rev 2188884	ฉะ-ลอม
+ฉลอมท้ายญวน	drop		tltk: ฉลอม+ท้าย+ญวน	ฉะ-ลอม-ท้าย-ยวน
+ฉลาย	read	tɕʰa2.laːj5	wikt: th.wiktionary rev 1353639	ฉะ-ลาย
+ฉะฉี่	drop		wikt: ฉะ+ฉี่, th.wiktionary rev 2025315	ฉะ-ชี่
+ฉะฉ่ำ	drop		wikt: ฉะ+ฉ่ำ, th.wiktionary rev 2025309	ฉะ-ช่ำ
+ฉากญี่ปุ่น	drop		tltk: ฉาก+ญี่ปุ่น	ฉาก-หฺยี่-ปุ่น
+ชคดี	read	tɕʰa4.kʰa4.diː1	wikt: th.wiktionary rev 1643918	ชก-กะ-ดี
+ชคัตตรัย	read	tɕʰa4.kʰat4.traj1	wikt: th.wiktionary rev 1362171	ชะ-กัด-ไต
+ชญาดา	read	tɕʰa4.jaː1.daː1	letters: tone of ชะ(สามัญ)	ชะ(สามัญ)-ยา-ดา
+ชฎาพอก	drop		wikt: ชฎา+พอก, th.wiktionary rev 1916478	ชะ-ดา-ผอก
+ชฎาห้ายอด	drop		tltk: ชฎา+ห้า+ยอด	ชะ-ดา-ฮ่า-หฺยอด
+ชมพูนท	drop		tltk: ชมพู+นท	ชม-พู-นน
+ชลาสินธุ์	read	tɕʰa4.laː1.sin5	letters: tone of ซิน	ชะ-ลา-ซิน
+ชะงอก	drop		tltk: ชะ+งอก	ชะ-หฺงอก
+ชะงาบ	drop		tltk: ชะ+งาบ	ชะ-หฺงาบ
+ชะวาก	drop		wikt: ชะ+วาก, th.wiktionary rev 1757403	ชะ-หฺวาก
+ชะวากทะเล	drop		wikt: ชะ+วาก+ทะเล, th.wiktionary rev 1362478	ชะ-หฺวาก-ทะ-เล
+ชะวาด	drop		tltk: ชะ+วาด	ชะ-หฺวาด
+ชะอ้อน	drop		tltk: ชะ+อ้อน	ชะ-อ๊อน
+ชะเวิกชะวาก	drop		tltk: ชะ+เวิก+ชะ+วาก	ชะ-เวิก-ชะ-หฺวาก
+ชักสื่อ	drop		tltk: ชัก+สื่อ	ชัก-ซื่อ
+ชั้นวรรณะ	drop		tltk: ชั้น+วรรณะ	ชั้น-วั้น-นะ
+ชาติมาลา	read	tɕʰaː1.ti2.maː1.laː1	wikt: th.wiktionary rev 5760338	ชาด-มา-ลา
+ชิงชนะเลิศ	drop		tltk: ชิง+ชนะเลิศ	ชิง-ชะ-นะ-เหฺลิด
+ชีต้น	drop		tltk: ชี+ต้น	ชี-ต๊น
+ชีฝรั่ง	drop		tltk: ชี+ฝรั่ง	ชี-ฝะ-รั่ง
+ชุณหปักษ์	read	tɕʰun1.ha2.pak2	wikt: th.wiktionary rev 1898800	ชุน-นะ-ปัก
+ชุบสรง	drop		tltk: ชุบ+สรง	ชุบ-ซง
+ช็อปปิ้ง	drop		tltk: ช็อป+ปิ้ง	ช็อบ-ปิ๊ง
+ช้องนางคลี่	drop		tltk: ช้องนาง+คลี่	ช้อง-นาง-ขฺลี่
+ซับซาบ	read	sap4.saːp3	letters: tone of สาบ	ซับ-สาบ
+ซิโปรฟลอกซาซิน	read	si4.proː1.flɔːk3.saː1.sin1	letters: tone of ฝฺลอก	ซิ-โปฺร-ฝฺลอก-ซา-ซิน
+ซีกเดียว	drop		tltk: ซีก+เดียว	ซี้ก-เดียว
+ซีดเผือด	drop		wikt: ซีด+เผือด, th.wiktionary rev 1520155	ซี้ด-เผือด
+ซึนามิ	read	sɯ4.naː1.mi4	letters: tone of ซึ(สามัญ)	ซึ(สามัญ)-นา-มิ
+ซึบาสะ	read	sɯ4.baː1.sa2	letters: tone of ซึ(สามัญ)	ซึ(สามัญ)-บา-สะ
+ซูบ	read	suːp3	wikt: th.wiktionary rev 2020615	ซู้บ
+ซูบซีด	drop		tltk: ซูบ+ซีด	ซู้บ-ซี้ด
+ซูบผอม	drop		tltk: ซูบ+ผอม	ซู้บ-ผอม
+ซูฮก	drop		tltk: ซู+ฮก	ซู-หก
+ซูเปอร์สตาร์	drop		tltk: ซูเปอร์+สตาร์	ซู-เป้อ-สะ-ตา
+ซ้อมพยาน	drop		tltk: ซ้อม+พยาน	ซ้อม-พะ(สามัญ)-ยาน
+ดนยา	read	da2.na4.jaː1	wikt: th.wiktionary rev 5770531	ดน-ยา
+ดรธาน	read	dɔː1.ra4.tʰaːn1	wikt: th.wiktionary rev 4933465	ดะ-ระ-ทาน
+ดรรชนีหักเห	drop		tltk: ดรรชนี+หักเห	ดัน-ชะ-นี-หัก-เห
+ดวงประทีป	drop		tltk: ดวง+ประทีป	ดวง-ปฺระ-ถีบ
+ดอกผลธรรมดา	drop		tltk: ดอก+ผล+ธรรมดา	ดอก-ผน-ทำ-มะ(สามัญ)-ดา
+ดอลลาร์สิงคโปร์	drop		letters: ดอลลาร์+สิงคโปร์	ด็อน-ลา-ซิง-คะ-โป
+ดักษก	read	dak2.sok2	wikt: th.wiktionary rev 5770540	ดัก-สะ-กก
+ดังสนั่น	drop		tltk: ดัง+สนั่น	ดัง-สะ-นั่น
+ดากลั้นเยี่ยว	drop		tltk: ดา+กลั้น+เยี่ยว	ดาก-ลั้น-เยี่ยว
+ดาราภาพยนตร์	drop		tltk: ดารา+ภาพยนตร์	ดา-รา-พ้าบ-ป๊ะ-ยน
+ดาร์จิลิ่ง	read	daː1.tɕi2.liŋ3	letters: tone of จิ(สามัญ)	ดา-จิ(สามัญ)-ลิ่ง
+ดาลุ	drop		tltk: ดา+ลุ	ดา-หฺลุ
+ดาวบริวาร	drop		wikt: ดาว+บริวาร, th.wiktionary rev 1502188	ดาว-บอ-ริ(สามัญ)-วาน
+ดาษเดียร	read	daːt2.sa2.dian1	wikt: th.wiktionary rev 1354327	ดาด-เดียน
+ดำฤษณา	read	dam1.rit2.sa2.naː5	wikt: th.wiktionary rev 5770588	ดำ-ริด-สะ-นา
+ดินาร์	read	di2.naː1	letters: tone of ดิ(สามัญ)	ดิ(สามัญ)-นา
+ดินเปรี้ยว	drop		tltk: ดิน+เปรี้ยว	ดิน-เปฺรี๊ยว
+ดิเรกคุณาภรณ์	read	di2.reːk2.kʰu4.naː1.pʰɔːn1	letters: tone of คุ(สามัญ)	ดิ-เหฺรก-คุ(สามัญ)-นา-พอน
+ดีดฝ้าย	drop		tltk: ดีด+ฝ้าย	ดีด-ฟ้าย
+ดีนาคราช	drop		tltk: ดี+นาคราช	ดี-นา-คา-ราด
+ดื่มน้ำผึ้งพระจันทร์	drop		tltk: ดื่ม+น้ำผึ้งพระจันทร์	ดื่ม-น้ำ-พึ้ง-พฺระ-จัน
+ดุริย	read	du2.ri4.ja4	letters: tone of ริ(สามัญ)	ดุ-ริ(สามัญ)-ยะ
+ดุริยางค์จำเรียง	drop		tltk: ดุริยางค์+จำเรียง	ดุ-ริ(สามัญ)-ยาง-จำ-เรียง
+ดุษิต	read	du2.sit2	wikt: th.wiktionary rev 5770557	ดุด-สิด
+ดุสิตรีสอร์ท	drop		tltk: ดุสิต+รีสอร์ท	ดุด-สิด-รี-ซอด
+ดุเหว่า	read	du2.waw2	wikt: th.wiktionary rev 4615616	ดุ-หฺว่า
+ดูดอมดูดาย	drop		tltk: ดู+ดอม+ดูดาย	ดูด-อม-ดู-ดาย
+ตกล่องปล่องชิ้น	drop		tltk: ตก+ล่อง+ปล่อง+ชิ้น	ตก-ล่อง-ปฺล้อง-ชิ้น
+ตกฮวบ	drop		tltk: ตก+ฮวบ	ตก-ฮ้วบ
+ตบะแตก	read	ta2.ba2.tɛːk2	wikt: th.wiktionary rev 5686412	ตะ-ปะ-แตก
+ตรินิแดด	drop		tltk: ตริ+นิ+แดด	ตฺริ(สามัญ)-นิ-แดด
+ตรียมก	drop		tltk: ตรี+ยมก	ตฺรี-ยะ-หฺมก
+ตรีสมอ	drop		tltk: ตรี+สมอ	ตฺรี-สะ-มอ
+ตรีเกสรมาศ	drop		tltk: ตรี+เกสร+มาศ	ตฺรี-เก-ซอน-มาด
+ตรีโลกนาถ	drop		tltk: ตรี+โลกนาถ	ตฺรี-โลก-กะ-หฺนาด
+ตฤษณา	read	trit2.sa2.naː5	wikt: th.wiktionary rev 5770586	ตฺริด-สะ-นา
+ตะกร้อสวมปากสุนัข	drop		tltk: ตะกร้อ+สวม+ปาก+สุนัข	ตะ-กฺร๊อ-สวม-ปาก-สุ-หฺนัก
+ตะขบฝรั่ง	drop		tltk: ตะขบ+ฝรั่ง	ตะ-ขบ-ฝะ-รั่ง
+ตะคั้นตะคอก	drop		tltk: ตะ+คั้น+ตะคอก	ตะ-คั้น-ตะ-ขอก
+ตะคาก	read	ta2.kʰaːk3	letters: tone of ขาก	ตะ-ขาก
+ตะไคร้หางนาค	drop		tltk: ตะไคร้+หาง+นาค	ตะ-ไคฺร้-หาง-น้าก
+ตัณฑุละ	read	tan1.du2.la4	wikt: th.wiktionary rev 5770584	ตัน-ทุ-ละ
+ตาจระเข้	drop		tltk: ตา+จระเข้	ตา-จ่อ-ระ-เค่
+ตามด	drop		tltk: ตา+มด	ตาม-ดด
+ตายอดตายอยาก	read	taːj1.ʔot2.taːj1.jaːk2	wikt: th.wiktionary rev 1366132	ตาย-อด-ตาย-อะ-หฺยาก
+ตาลุ	drop		tltk: ตา+ลุ	ตา-หฺลุ
+ตาเต็ง	drop		tltk: ตา+เต็ง	ตา-เต่ง
+ตำหรับ	drop		wikt: ตำ+หรับ, th.wiktionary rev 5629022	ตำ-รับ
+ติตติร	read	tit2.ti2.ra4	letters: tone of ระ(สามัญ)	ติด-ติ-ระ(สามัญ)
+ติตถ	read	tit2.tʰo2	letters: tone of โทะ	ติด-โทะ
+ตีรถังกร	read	tiː1.ra4.tʰaŋ5.kɔːn1	letters: tone of ทัง	ตี-ระ-ทัง-กอน
+ตีระ	drop		tltk: ตี+ระ	ตี-หฺระ
+ตีลูกซึม	drop		tltk: ตี+ลูก+ซึม	ตี-หฺลูก-ซึม
+ตีลูกเซ่อ	drop		tltk: ตี+ลูก+เซ่อ	ตี-หฺลูก-เซ่อ
+ตื้นลึกหนาบาง	drop		tltk: ตื้น+ลึก+หนา+บาง	ตื๊น-ลึก-หฺนา-บาง
+ตุริยางค์	read	tu2.ri4.jaːŋ1	letters: tone of ริ(สามัญ)	ตุ-ริ(สามัญ)-ยาง
+ตุลสิ	drop		wikt: ตุล+สิ, th.wiktionary rev 5770595	ตุ-หฺละ-สิ
+ตูลิ่นฮื้อ	drop		tltk: ตู+ลิ่นฮื้อ	ตู-ลิ่น-ฮื่อ
+ต้องธรณีสาร	drop		tltk: ต้อง+ธรณีสาร	ต้อง-เทาะ-ระ-นี-สาน
+ถกเขมร	drop		tltk: ถก+เขมร	ถก-ขะ-มอน
+ถมึงทึง	read	tʰa2.mɯŋ5.tʰɯŋ1	wikt: th.wiktionary rev 5449617	ถะ-มึง-ทึง
+ถล่มทลาย	drop		tltk: ถล่ม+ทลาย	ถะ-ล่ม-ถะ-ลาย
+ถวายเนตร	drop		tltk: ถวาย+เนตร	ถะ-หฺวาย-เหฺนด
+ถะถั่น	read	tʰa2.tʰan2	letters: tone of ทั่น	ถะ-ทั่น
+ถะมัดถะแมง	drop		wikt: ถะ+มัด+ถะ+แมง, th.wiktionary rev 5449234	ถะ-หฺมัด-ถะ-แมง
+ถั่งถ้อย	drop		tltk: ถั่ง+ถ้อย	ทั่ง-ท่อย
+ถั่งโถม	drop		tltk: ถั่ง+โถม	ทั่ง-โถม
+ถั่น	read	tʰan2	letters: tone of ทั่น	ทั่น
+ถั่วขาว	drop		tltk: ถั่ว+ขาว	ทั่ว-ขาว
+ถั่วค้าง	drop		tltk: ถั่ว+ค้าง	ทั่ว-ค้าง
+ถั่วทอง	drop		tltk: ถั่ว+ทอง	ทั่ว-ทอง
+ถั่วนา	drop		tltk: ถั่ว+นา	ทั่ว-นา
+ถั่วน้อย	drop		tltk: ถั่ว+น้อย	ทั่ว-น้อย
+ถั่วฝักพร้า	drop		tltk: ถั่ว+ฝักพร้า	ทั่ว-ฝัก-พฺร้า
+ถั่วพร้า	drop		tltk: ถั่ว+พร้า	ทั่ว-พฺร้า
+ถั่วยี่สง	drop		tltk: ถั่ว+ยี่สง	ทั่ว-ยี่-สง
+ถั่วลันเตา	drop		tltk: ถั่ว+ลันเตา	ทั่ว-ลัน-เตา
+ถั่วแปบ	drop		tltk: ถั่ว+แปบ	ทั่ว-แปบ
+ถั่วแปบช้าง	drop		tltk: ถั่ว+แปบ+ช้าง	ทั่ว-แปบ-ช้าง
+ถั่วแม่ตาย	drop		tltk: ถั่ว+แม่ตาย	ทั่ว-แม่-ตาย
+ถั่วแระ	drop		tltk: ถั่ว+แระ	ทั่ว-แระ
+ถุงสำเร็จ	drop		tltk: ถุง+สำเร็จ	ถุง-สำ-เร่ด
+ถุลละ	drop		tltk: ถุล+ละ	ทุ้น-ละ
+ถูปารหบุคคล	read	tʰuː5.paː1.ra4.ha2.buk2.kʰon1	wikt: th.wiktionary rev 1644761	ทู-ปา-ระ-หะ-บุก-คน
+ถ่านโค้ก	drop		tltk: ถ่าน+โค้ก	ถ่าน-โคก
+ทกล้า	read	tʰa4.klaː3	wikt: th.wiktionary rev 1367092	ทก-กฺล้า
+ทงคัตสึ	read	tʰoŋ1.kʰat4.sɯ2	letters: tone of ซึ	ทง-คัด-ซึ
+ทงัน	read	tʰa4.ŋan1	letters: tone of ทะ(สามัญ)	ทะ(สามัญ)-งัน
+ทดเลข	drop		tltk: ทด+เลข	ทด-เหฺลก
+ทนทุกข์ทรมาณ	drop		letters: ทนทุกข์+ทรมาณ	ทน-ทุก-ทอ-ระ(สามัญ)-มาน
+ทนม	read	tʰa4.nom1	letters: tone of ทะ(สามัญ)	ทะ(สามัญ)-นม
+ทนายเรือน	drop		tltk: ทนาย+เรือน	ทะ(สามัญ)-นาย-เรือน
+ทนายเลือก	drop		tltk: ทนาย+เลือก	ทะ(สามัญ)-นาย-เลือก
+ทมก	read	tʰa4.mok4	letters: tone of ทะ(สามัญ)	ทะ(สามัญ)-มก
+ทมบ	read	tʰa4.mop4	letters: tone of ทะ(สามัญ)	ทะ(สามัญ)-มบ
+ทมอ	read	tʰa4.mɔː1	letters: tone of ทะ(สามัญ)	ทะ(สามัญ)-มอ
+ทมะ	read	tʰa4.ma4	letters: tone of ทะ(สามัญ)	ทะ(สามัญ)-มะ
+ทยา	read	tʰa4.jaː1	letters: tone of ทะ(สามัญ)	ทะ(สามัญ)-ยา
+ทยาลุ	drop		tltk: ทยา+ลุ	ทะ(สามัญ)-ยา-ลุ
+ทยาลุก	drop		tltk: ทยา+ลุก	ทะ(สามัญ)-ยา-ลุก
+ทรกรรม	read	tʰɔː1.ra4.kam1	wikt: th.wiktionary rev 5769682	ทอ-ระ(สามัญ)-กำ
+ทรงกับทรุด	drop		tltk: ทรง+กับ+ทรุด	ซง-กับ-สุด
+ทรงบาดาล	drop		tltk: ทรง+บาดาล	ซง-บ่า-ดาน
+ทรงเจ้า	drop		wikt: ทรง+เจ้า, th.wiktionary rev 1367213	ซง-เช่า
+ทรชาติ	read	tʰɔː1.ra4.tɕʰaːt3	wikt: th.wiktionary rev 5769683	ทอ-ระ(สามัญ)-ชาด
+ทรทึง	read	tʰɔː1.ra4.tʰɯŋ1	letters: tone of ระ(สามัญ)	ทอ-ระ(สามัญ)-ทึง
+ทรธึก	read	tʰɔː1.ra4.tʰɯk4	letters: tone of ระ(สามัญ)	ทอ-ระ(สามัญ)-ทึก
+ทรนาว	read	tʰɔː1.ra4.naːw1	hand: as ทรชน	ทอ-ระ(สามัญ)-นาว
+ทรพล	read	tʰɔː1.ra4.pʰon1	hand: as ทรชน	ทอ-ระ(สามัญ)-พน
+ทรพา	read	tʰɔː1.ra4.pʰaː1	hand: as ทรชน	ทอ-ระ(สามัญ)-พา
+ทรภิกษ์	read	tʰɔː1.ra4.pʰik4	letters: tone of ระ(สามัญ)	ทอ-ระ(สามัญ)-พิก
+ทรมาณ	read	tʰɔː1.ra4.maːn1	letters: tone of ระ(สามัญ)	ทอ-ระ(สามัญ)-มาน
+ทรมาทรกรรม	read	tʰɔː1.ra4.maː1.tʰɔː1.ra4.kam1	hand: as ทรชน	ทอ-ระ(สามัญ)-มา-ทอ-ระ(สามัญ)-กำ
+ทรมานทรกรรม	drop		tltk: ทรมาน+ทรกรรม	ทอ-ระ(สามัญ)-มาน-ทอ-ระ(สามัญ)-กำ
+ทรมุก	read	tʰɔː1.ra4.muk4	hand: as ทรชน	ทอ-ระ(สามัญ)-มุก
+ทรยุค	read	tʰɔː1.ra4.juk4	wikt: th.wiktionary rev 5769684	ทอ-ระ(สามัญ)-ยุก
+ทระนง	read	tʰɔː1.ra4.noŋ1	wikt: th.wiktionary rev 2699404	ทฺระ-นง
+ทรานสคริปต์	read	tʰraːn1.sa2.kʰrip4	letters: tone of ขฺริบ	ทฺราน-สะ-ขฺริบ
+ทรามสงวน	drop		tltk: ทราม+สงวน	ซาม-สะ-งวน
+ทรามสวาท	drop		tltk: ทราม+สวาท	ซาม-สะ-วาด
+ทวาทศี	read	tʰa4.waː1.tʰot4.siː5	letters: tone of ซี	ทะ-วา-ทด-ซี
+ทวิตียะ	drop		tltk: ทวิ+ตี+ยะ	ทะ-วิ-ตี-หฺยะ
+ทวิบาท	drop		wikt: ทวิ+บาท, th.wiktionary rev 5770635	ทะ-วิ-บ้าด
+ทวีปยุโรป	drop		tltk: ทวีป+ยุโรป	ทะ-วีบ-ยุ-โหฺรบ
+ทศา	read	tʰa4.saː5	letters: tone of ซา	ทะ-ซา
+ทศางค์	read	tʰa4.saːŋ5	letters: tone of ซาง	ทะ-ซาง
+ทสา	read	tʰa4.saː5	letters: tone of ซา	ทะ-ซา
+ทอดสนิท	drop		tltk: ทอด+สนิท	ทอด-สะ-นิด
+ทอดสมอ	drop		tltk: ทอด+สมอ	ทอด-สะ-มอ
+ทะยานอยาก	drop		wikt: ทะยาน+อยาก, th.wiktionary rev 1355285	ทะ-ยาน-อะ-หฺยาก
+ทะลึ่งพรวด	drop		tltk: ทะลึ่ง+พรวด	ทะ-ลึ่ง-พฺร้วด
+ทะเลไหล่ทวีป	drop		tltk: ทะเล+ไหล่ทวีป	ทะ-เล-ไล่-ทะ-วี้บ
+ทักขิณา	read	tʰak4.kʰi2.naː1	letters: tone of คิ	ทัก-คิ-นา
+ทักขิณาบถ	drop		tltk: ทักขิณา+บถ	ทัก-คิ-นา-บด
+ทักขิณาวัฏ	drop		tltk: ทักขิณา+วัฏ	ทัก-คิ-นา-วัด
+ทักขิโณทก	read	tʰak4.kʰi2.noː1.tʰok4	letters: tone of คิ	ทัก-คิ-โน-ทก
+ทักษิณา	read	tʰak4.si2.naː1	letters: tone of ซิ	ทัก-ซิ-นา
+ทักษิณาจาร	drop		tltk: ทักษิณา+จาร	ทัก-ซิ-นา-จาน
+ทัณฑะ	read	tʰan1.da2	wikt: th.wiktionary rev 5770651	ทัน-ทะ
+ทันตแพทยสภา	drop		tltk: ทันต+แพทยสภา	ทัน-ตะ-แพด-ตะ-ยะ-สะ-พา
+ทัฬหี	read	tʰan1.hiː1	wikt: th.wiktionary rev 3431067	ทัน-หี
+ทาบรัศมี	drop		tltk: ทาบ+รัศมี	ทาบ-รัด-สะ-มี
+ทำนองเสนาะ	drop		tltk: ทำนอง+เสนาะ	ทำ-นอง-สะ-เนาะ
+ทำเนียบนาม	drop		tltk: ทำเนียบ+นาม	ทำ-เนี้ยบ-นาม
+ทำโดยพลการ	drop		tltk: ทำ+โดยพลการ	ทำ-โดย-พน-ละ-กาน
+ทิพยญาณ	drop		tltk: ทิพย+ญาณ	ทิบ-พะ-ยา-ยาน
+ทิศอีสาน	drop		tltk: ทิศ+อีสาน	ทิด-อี๋-สาน
+ทิศาปาโมกข์	drop		tltk: ทิศา+ปาโมกข์	ทิ-สา-ปา-โหฺมก
+ทิ้งขว้าง	drop		tltk: ทิ้ง+ขว้าง	ทิ้ง-คฺว้าง
+ทิ้งสมอ	drop		tltk: ทิ้ง+สมอ	ทิ้ง-สะ-มอ
+ที่ต่ำที่สูง	drop		tltk: ที่+ต่ำ+ที่+สูง	ที่-ต้ำ-ที่-สูง
+ทุกขนิโรธ	read	tʰuk4.kʰa2.ni4.roːt3	hand: RID	ทุก-คะ-นิ-โรด
+ทุกขนิโรธคามินีปฏิปทา	read	tʰuk4.kʰa4.ni4.roːt3.kʰaː1.mi4.niː1.pa2.ti2.pa2.tʰaː1	letters: tone of มิ(สามัญ)	ทุก-คะ-นิ-โรด-คา-มิ(สามัญ)-นี-ปะ-ติ-ปะ-ทา
+ทุกขารมณ์	read	tʰuk4.kʰaː5.rom1	wikt: th.wiktionary rev 5631025	ทุก-คา-รม
+ทุคตะ	read	tʰuk4.kʰa4.ta2	wikt: th.wiktionary rev 1643513	ทุก-กะ-ตะ
+ทุงงะ	read	tʰuŋ1.ŋa4	letters: tone of หฺงะ	ทุง-หฺงะ
+ทุจจิณณะ	read	tʰut4.tɕin1.na4	wikt: th.wiktionary rev 5769661	ทุด-จิน-หฺนะ
+ทุติยภูมิ	read	tʰu4.ti2.ja4.pʰuːm1	wikt: th.wiktionary rev 5631026	ทุด-ติ-หฺยะ-พู-มิ
+ทุราธวา	read	tʰu4.raː1.tʰa4.waː1	letters: tone of ถะ	ทุ-รา-ถะ-วา
+ทุสสีล	read	tʰut4.siːn5	letters: tone of ซีน	ทุด-ซีน
+ทูเลียม	drop		tltk: ทู+เลียม	ทู-เลี่ยม
+ท่อพลาสติก	read	tʰɔː3.pʰlaːt3.tik2	letters: tone of ผฺลาด	ท่อ-ผฺลาด-ติก
+ท้องเล็น	drop		tltk: ท้อง+เล็น	ท้อง-เล้น
+ธงจระเข้	drop		wikt: ธง+จระเข้, th.wiktionary rev 1562414	ทง-จ่อ-ระ-เค่
+ธงชัยเฉลิมพล	drop		tltk: ธงชัย+เฉลิม+พล	ทง-ไช-ฉะ-เลิม-พน
+ธงนางเงือก	drop		wikt: ธง+นาง+เงือก, th.wiktionary rev 1562415	ทง-นาง-เหฺงือก
+ธรณีศวร	read	tʰɔː1.ra4.niː1.suan5	letters: tone of ซวน	ทอ-ระ-นี-ซวน
+ธรณีสังกะธาตุ	drop		tltk: ธรณี+สัง+กะ+ธาตุ	ทอ-ระ-นี-สัง-กะ-ถาด
+ธรรมสามิสร	read	tʰam1.ma4.saː5.mit4.sɔːn5	letters: tone of ซอน	ทำ-มะ-สา-มิด-ซอน
+ธาตรี	read	tʰaː1.triː1	wikt: th.wiktionary rev 5770711	ทาด-ตฺรี
+ธาตุครรภ	drop		tltk: ธาตุ+ครรภ	ทาด-คัน
+ธุหร่ำ	read	tʰu4.ram1	wikt: th.wiktionary rev 1899612	ทุ-ร่ำ
+ธูปบาตร	drop		letters: ธูป+บาตร	ถูบ-บาด
+ธูปฤาษี	drop		tltk: ธูป+ฤาษี	ถูบ-รือ-สี
+ธูปแพเทียนแพ	drop		tltk: ธูป+แพ+เทียน+แพ	ถูบ-แพ-เทียน-แพ
+ธูปไม้ระกำ	drop		tltk: ธูป+ไม้+ระกำ	ถูบ-ไม้-ระ-กำ
+นกเอี้ยง	drop		tltk: นก+เอี้ยง	นก-เอี๊ยง
+นข	read	na4.kʰa2	letters: tone of คะ	นะ-คะ
+นขทารณ์	read	na4.kʰa2.tʰaːn1	wikt: th.wiktionary rev 5770726	นะ-คะ-ทาน
+นขะ	read	na4.kʰa2	wikt: th.wiktionary rev 5770727	นะ-คะ
+นขเลขา	drop		tltk: นข+เลขา	นะ-คะ-เล-ขา
+นพศูล	read	nop4.pʰa4.suːn5	wikt: th.wiktionary rev 1635035	นบ-พะ-ซูน
+นภศูล	read	nop4.pʰa4.suːn5	letters: tone of ซูน	นบ-พะ-ซูน
+นฤตยศาลา	drop		tltk: นฤตย+ศาลา	นะ-ริด-ตะ-ยะ-สะ-ลา
+นฤนาท	drop		tltk: นฤ+นาท	นะ-ริ-นาด(สามัญ)
+นฤบาล	drop		wikt: นฤ+บาล, th.wiktionary rev 5770768	นะ-ริ-บาน
+นฤปะ	drop		wikt: นฤ+ปะ, th.wiktionary rev 5770769	นะ-รุ-ปะ
+นฤเทพ	drop		wikt: นฤ+เทพ, th.wiktionary rev 5770764	นะ-ริ-เทบ
+นฤโฆษ	read	na4.rɯ4.kʰoːt3	wikt: th.wiktionary rev 5770767	นะ-ริ-โคด
+นลาฏ	read	na4.laːt3	wikt: th.wiktionary rev 5770772	นะ-หฺลาด
+นฬป	read	na4.lop4	wikt: th.wiktionary rev 1640822	นะ-ละ-ปบ
+นอนแผ่	drop		tltk: นอน+แผ่	นอน-แพ่
+นอมินี	read	nɔː1.mi4.niː1	letters: tone of มิ(สามัญ)	นอ-มิ(สามัญ)-นี
+นักกายภาพบำบัด	drop		tltk: นัก+กายภาพบำบัด	นัก-กา-ยะ(สามัญ)-พาบ-บำ-บัด
+นักคอมพิวเตอร์	drop		tltk: นัก+คอมพิวเตอร์	นัก-คอม-พิว-เตอ
+นักจิตเวชศาสตร์	drop		tltk: นัก+จิตเวชศาสตร์	นัก-จิด-ตะ-เวด-ฉะ-สาด
+นักษัตรปาฐก	drop		letters: นักษัตร+ปาฐก	นัก-สัด-ปา-ทก
+นักษัตรเนมี	read	nak4.sat2.tra2.neː1.miː1	wikt: th.wiktionary rev 5770779	นัก-สัด-เน-มี
+นัยนามพุ	read	naj1.ja4.naːm1.pʰu4	wikt: th.wiktionary rev 4614551	ไน-นา-มะ-พุ
+นากสวาด	drop		tltk: นาก+สวาด	น้าก-สะ-หฺวาด
+นาคบริพัตร	drop		tltk: นาค+บริพัตร	น้าก-บอ-ริ(สามัญ)-พัด
+นาคบริพันธ์	drop		tltk: นาค+บริพันธ์	น้าก-บอ-ริ(สามัญ)-พัน
+นาคบาศ	read	naːk3.kʰa4.baːt2	hand: RID	น้าก-บาด
+นาคปัก	drop		tltk: นาค+ปัก	น้าก-ปัก
+นาคพันธ์	drop		tltk: นาค+พันธ์	น้าก-พัน
+นาครวย	drop		tltk: นาค+รวย	น้าก-รวย
+นาคลดา	drop		tltk: นาค+ลดา	น้าก-ละ-ดา
+นาควิถี	drop		tltk: นาค+วิถี	น้าก-วิ-ถี
+นาคสะดุ้ง	drop		tltk: นาค+สะดุ้ง	น้าก-สะ-ดุ้ง
+นาคเกี่ยว	drop		tltk: นาค+เกี่ยว	น้าก-เกี่ยว
+นาคเกี่ยวพระสุเมรุ	drop		tltk: นาค+เกี่ยว+พระ+สุเมรุ	น้าก-เกี่ยว-พฺระ-สุ-เมน
+นาคเกี้ยวกระหวัด	drop		tltk: นาค+เกี้ยว+กระหวัด	น้าก-เกี้ยว-กฺระ-หฺวัด
+นาคเบือน	drop		tltk: นาค+เบือน	น้าก-เบือน
+นาฏดนตรี	read	naː1.ta2.don1.triː1	wikt: th.wiktionary rev 1369183	นาด-ดน-ตฺรี
+นานาทัศนะ	drop		tltk: นานา+ทัศนะ	นา-นา-ทัด-สะ-หฺนะ
+นามสมญา	read	naːm1.som5.jaː1	wikt: th.wiktionary rev 1898830	นาม-สม-ยะ(สามัญ)-นา
+นามานุกรม	drop		wikt: นา+มา+นุ+กรม, th.wiktionary rev 1893970	นา-มา-นุก-กฺรม
+นามไธย	read	naːm1.ma4.tʰaj1	wikt: th.wiktionary rev 1639940	นาม-ไท
+นารีสูร	read	naː1.riː1.suːn5	letters: tone of ซูน	นา-รี-ซูน
+นาศ	read	naːt3	wikt: th.wiktionary rev 3287143	น้าด
+นาเนก	read	naː1.neːk3	wikt: th.wiktionary rev 4893638	นา-เน้ก
+นาโนมิเตอร์	drop		tltk: นาโน+มิเตอร์	นา-โน-มิ-เตอ
+นำลิ่ว	drop		tltk: นำ+ลิ่ว	นำ-หฺลิ่ว
+นำสมัย	drop		tltk: นำ+สมัย	นำ-สะ-ไม
+นิทรารมณ์	read	nit4.tʰraː1.rom1	wikt: th.wiktionary rev 1902848	นิ-ทฺรา-รม
+นิทาฆะ	read	ni4.tʰaː1.kʰa4	letters: tone of ขะ	นิ-ทา-ขะ
+นินาท	drop		tltk: นิ+นาท	นิ-น้าด
+นิปริยาย	drop		tltk: นิ+ปริยาย	นิ-ปฺริด-ยา-ยา
+นิรมาณกาย	read	ni4.ra4.maːn1.na4.kaːj1	hand: RID	นิ-ระ-มาน-นา-กาย
+นิราพาธ	drop		tltk: นิรา+พาธ	นิ-รา-พ้าด
+นิรโรค	drop		tltk: นิร+โรค	นิ-ระ-โร้ก
+นิวาต	drop		tltk: นิ+วาต	นิ-หฺวาด
+นิษกรม	read	nit4.sa2.krom1	wikt: th.wiktionary rev 1645517	นิ-สัก-กฺรม
+นิสภ	read	ni4.sop2	letters: tone of ซบ	นิ-ซบ
+นิเทศศาสตรบัณฑิต	drop		letters: นิเทศ+ศาสตร+บัณฑิต	นิ-เทด-สะ-ถฺระ-บัน-ดิด
+นิเทศศาสตรมหาบัณฑิต	drop		letters: นิเทศ+ศาสตร+มหาบัณฑิต	นิ-เทด-สะ-ถฺระ-มะ-หา-บัน-ดิด
+นิโครธ	read	ni4.kʰroːt3	wikt: th.wiktionary rev 4757605	นิ-โคฺร้ด
+นิโรธ	drop		tltk: นิ+โรธ	นิ-โร้ด
+นิโรธสมาบัติ	drop		tltk: นิ+โรธ+สมาบัติ	นิ-โร้ด-สะ-มา-บัด
+นิ่งอึ้ง	drop		tltk: นิ่ง+อึ้ง	นิ่ง-อึ๊ง
+นุชเนตร	drop		tltk: นุช+เนตร	นุด-เหฺนด
+นเรศูร	read	na4.reː1.suːn5	letters: tone of ซูน	นะ-เร-ซูน
+นโรดม	read	na4.roː1.dom1	wikt: th.wiktionary rev 5770761	นะ-โหฺรด-ดม
+นโรดมสีหนุ	drop		tltk: นโรดม+สี+หนุ	นะ-โหฺรด-ดม-สี-หะ-หฺนุ
+น่าพิศวง	drop		hand: น่า+พิศวง	น่า-พิด-สะ-วง
+น้ำนมราชสีห์	drop		tltk: น้ำนม+ราชสีห์	น้ำ-นม-ราด-ฉะ-สี
+น้ำมันถั่ว	drop		tltk: น้ำมัน+ถั่ว	น้ำ-มัน-ทั่ว
+น้ำอบฝรั่ง	drop		tltk: น้ำอบ+ฝรั่ง	น้ำ-อบ-ฝะ-รั่ง
+น้ำเชี่ยวอย่าขวางเรือ	drop		wikt: น้ำ+เชี่ยว+อย่า+ขวาง+เรือ, th.wiktionary rev 1355950	น้ำ-เชี่ยว-อะ-หฺย่า-ขฺวาง-เรือ
+บดีศร	drop		tltk: บดี+ศร	บอ-ดี-ซอน
+บทสังขยา	drop		tltk: บท+สังขยา	บด-สัง-ขะ-ยา
+บมิ	read	bɔː1.mi4	wikt: th.wiktionary rev 1882422	บะ-หฺมิ
+บรมธาตุ	read	bɔː1.rom1.ma4.tʰaːt3	hand: as บรมราชา	เบาะ-รม-มะ-ทาด
+บรมบพิตร	read	bɔː1.rom1.ma4.bɔː1.pʰit4	hand: RID	เบาะ-รม-มะ-บอ-พิด
+บรมวงศ์	read	bɔː1.rom1.ma4.woŋ1	hand: as บรมราชา	เบาะ-รม-มะ-วง
+บรมสุข	read	bɔː1.rom1.ma4.suk2	hand: as บรมราชา	เบาะ-รม-มะ-สุก
+บรมอัฐิ	read	bɔː1.rom1.ma4.ʔat2.tʰi2	hand: as บรมราชา	เบาะ-รม-มะ-อัด-ถิ
+บรรจถรณ์	read	ban1.tɕa2.tʰɔːn5	wikt: th.wiktionary rev 1643363	บัน-จะ-ทอน
+บรรถร	read	ban1.tʰɔːn5	letters: tone of ทอน	บัน-ทอน
+บรรษัทภิบาล	read	ban1.sat2.pʰi4.baːn1	letters: tone of ซัด	บัน-ซัด-พิ-บาน
+บรัศว์	read	ba2.rat2	wikt: th.wiktionary rev 5684191	บฺรัด
+บริขารโจล	drop		tltk: บริขาร+โจล	บอ-ริ-คาน-โจน
+บวชนาค	drop		tltk: บวช+นาค	บวด-น้าก
+บอกวัตร	drop		tltk: บอก+วัตร	บอก-หฺวัด
+บังกลาเทศ	read	baŋ1.ka2.laː1.tʰeːt3	wikt: th.wiktionary rev 5690073	บัง-กฺลา-เทด
+บังสูรย์	drop		wikt: บัง+สูรย์, th.wiktionary rev 1517763	บัง-ซูน
+บังแทรก	drop		wikt: บัง+แทรก, th.wiktionary rev 1517764	บัง-แสก
+บัณฑุ	read	ban1.du2	wikt: th.wiktionary rev 4614003	บัน-ทุ
+บัณฑุกัมพล	drop		tltk: บัณฑุ+กัมพล	บัน-ทุ-กำ-พน
+บัณฑุกัมพลศิลาอาสน์	drop		tltk: บัณฑุ+กัมพล+ศิลา+อาสน์	บัน-ทุ-กำ-พน-สิ-ลา-อาด
+บัณฑุนาค	drop		tltk: บัณฑุ+นาค	บัน-ทุ-น้าก
+บัณฑุโรค	drop		tltk: บัณฑุ+โรค	บัน-ทุ-โร้ก
+บัณเฑาะก์	read	ban1.dɔ2	wikt: th.wiktionary rev 1645357	บัน-เทาะ
+บัณเฑาะว์	read	ban1.dɔ2	wikt: th.wiktionary rev 1645359	บัน-เทาะ
+บัดแมล่ง	read	bat2.ma4.laŋ3	letters: tone of มะ(สามัญ)	บัด-มะ(สามัญ)-ลั่ง
+บัตรพลี	drop		letters: บัตร+พลี	บัด-พะ(สามัญ)-ลี
+บัตรอิเล็กทรอนิกส์	drop		tltk: บัตร+อิเล็กทรอนิกส์	บัด-อิ-เล็ก-ทฺรอ-นิก
+บันทึกเทป	drop		tltk: บันทึก+เทป	บัน-ทึก-เทบ
+บันเทิงกาสร	drop		tltk: บันเทิง+กา+สร	บัน-เทิง-กา-ซอน
+บัลลาด	drop		tltk: บัล+ลาด	บัน-หฺลาด
+บาทบงสุ์	read	baːt2.tʰa4.boŋ1	hand: RID	บา-ทบ-บง
+บาทบริจาริกา	drop		tltk: บาท+บริจาริกา	บ้าด-บอ-ริ-จา-ริ-กา
+บาทบูรณ์	drop		tltk: บาท+บูรณ์	บ้าด-บูน
+บาทมุทรา	drop		tltk: บาท+มุทรา	บ้าด-มุด-ทฺรา
+บาทมูล	drop		tltk: บาท+มูล	บ้าด-มูน
+บาทมูลิกากร	read	baːt2.tʰa4.muː1.li4.kaː1.kɔːn1	wikt: th.wiktionary rev 1605540	บ้าด-มู-ลิ-กา-กอน
+บาทยุคล	drop		tltk: บาท+ยุคล	บ้าด-ยุ-คน
+บาทรัช	drop		tltk: บาท+รัช	บ้าด-รัด
+บาทสกุณี	drop		tltk: บาท+สกุณี	บ้าด-สะ-กุ-นี
+บาทาธึก	read	baː1.tʰaː1.tʰɯk4	letters: tone of ถึก	บา-ทา-ถึก
+บานชื่น	drop		tltk: บาน+ชื่น	บาน-ฉื่น
+บานแพนก	drop		tltk: บาน+แพนก	บาน-ผะ-แหฺนก
+บำเพ็ญพรต	drop		tltk: บำเพ็ญ+พรต	บำ-เพ็น-ผฺรด
+บิกินี	drop		tltk: บิ+กินี	บิ-กิ-นี่
+บิกูปะระมาหนา	drop		wikt: บิกู+ปะ+ระ+มา+หนา, th.wiktionary rev 1650307	บิ-กู-ปะ-ระ-หฺมา-หฺนา
+บิสาโคดิล	read	bi2.saː5.kʰoː1.din1	letters: tone of ซา	บิ-ซา-โค-ดิน
+บีตา	drop		tltk: บี+ตา	บี-ต้า
+บีบขมับ	drop		tltk: บีบ+ขมับ	บีบ-ขะ-มับ
+บี้แบน	drop		tltk: บี้+แบน	บี๊-แบน
+บุคคลวัต	read	buk2.kʰon1.la4.wat4	wikt: th.wiktionary rev 5631142	บุก-คน-วัด
+บุญมาวาสนาส่ง	drop		tltk: บุญ+มา+วาสนา+ส่ง	บุน-มา-หฺวาด-สะ-นา-ส่ง
+บุญวาสนา	drop		tltk: บุญ+วาสนา	บุน-หฺวาด-สะ-นา
+บุถุชน	read	bu2.tʰu2.tɕʰon1	letters: tone of ทุ	บุ-ทุ-ชน
+บุปผชาติ	drop		tltk: บุปผ+ชาติ	บุบ-พะ-ช้าด
+บุปผวิกัติ	read	bup2.pʰa2.wi4.kat2	letters: tone of พะ	บุบ-พะ-วิ-กัด
+บุปผาชน	drop		tltk: บุปผา+ชน	บุบ-พา-ชน
+บุริมสิทธิ	read	bu2.rim1.ma4.sit2	wikt: th.wiktionary rev 1371042	บุ-ริม-สิด-ทิ
+บุหงารำไป	drop		wikt: บุหงา+รำ+ไป, th.wiktionary rev 1371066	บุ-งา-รำ-ไป
+บุหงาลำเจียก	drop		tltk: บุหงา+ลำเจียก	บุ-งา-ลำ-เจียก
+บุหรง	read	bu2.roŋ5	wikt: th.wiktionary rev 2763976	บุ-รง
+บูชิต	read	buː1.tɕʰit4	letters: tone of ฉิด	บู-ฉิด
+บู้	read	buː3	wikt: th.wiktionary rev 1882407	บู๊
+บู้บี้	drop		wikt: บู้+บี้, th.wiktionary rev 1882513	บู๊-บี๊
+ปกรณัม	read	pa2.ka2.ra4.nam1	wikt: th.wiktionary rev 1521012	ปก-กะ-ระ-นำ
+ปกิณกะ	read	pa2.kin1.na4.ka2	wikt: th.wiktionary rev 5715834	ปะ-กิ่น-นะ-กะ
+ปฏิกิริยาตอบโต้	drop		tltk: ปฏิกิริยา+ตอบโต้	ปะ-ติ-กิ-ริ(สามัญ)-ยา-ตอบ-โต้
+ปฏิกิริยาลูกโซ่	drop		tltk: ปฏิกิริยา+ลูกโซ่	ปะ-ติ-กิ-ริ(สามัญ)-ยา-ลูก-โซ่
+ปฏิกิริยาสะท้อน	drop		tltk: ปฏิกิริยา+สะท้อน	ปะ-ติ-กิ-ริ(สามัญ)-ยา-สะ-ท้อน
+ปฏิกิริยาเรือนกระจก	drop		tltk: ปฏิกิริยา+เรือนกระจก	ปะ-ติ-กิ-ริ(สามัญ)-ยา-เรือน-กฺระ-จก
+ปฏิญญาสากลว่าด้วยสิทธิมนุษยชน	drop		tltk: ปฏิญญา+สากล+ว่า+ด้วย+สิทธิมนุษยชน	ปะ-ติ่น-ยา-สา-กน-ว่า-ด้วย-สิด-ทิ-มะ-นุด-สะ-ยะ-ชน
+ปฏิวาต	drop		tltk: ปฏิ+วาต	ปะ-ติ-หฺวาด
+ปฏิวาท	drop		tltk: ปฏิ+วาท	ปะ-ติ-ว้าด
+ปฏิสวะ	drop		tltk: ปฏิ+สวะ	ปะ-ติ-สะ-วะ
+ปฐมสุรทิน	read	pa2.tʰom5.ma4.su2.ra4.tʰin1	wikt: th.wiktionary rev 1577691	ปะ-ถม-สุ-ระ-ทิน
+ปติวัตร	drop		tltk: ปติ+วัตร	ปะ-ติ-หฺวัด
+ปถมัง	read	pa2.tʰa2.maŋ5	wikt: th.wiktionary rev 1511113	ปะ-ถะ-มัง
+ปทีป	read	pa2.tʰiːp3	letters: tone of ถีบ	ปะ-ถีบ
+ปทุมวนาราม	drop		tltk: ปทุม+วนาราม	ปะ-ทุ้ม-วะ-นา-ราม
+ปทุมวารี	drop		tltk: ปทุม+วารี	ปะ-ทุ้ม-วา-รี
+ปรด	read	prot2	wikt: th.wiktionary rev 1882634	ปะ-รด
+ประกาศก	drop		tltk: ประ+กา+ศก	ปฺระ-ก่า-สก
+ประกีรณกะ	read	pra2.kiː1.ra4.na4.ka2	wikt: th.wiktionary rev 5715835	ปฺระ-กี-รน-หฺนะ-กะ
+ประคบประหงม	read	pra2.kʰop4.pra2.ŋom5	letters: tone of ขบ	ปฺระ-ขบ-ปฺระ-หฺงม
+ประชาคมยุโรป	drop		tltk: ประชาคม+ยุโรป	ปฺระ-ชา-คม-ยุ-โหฺรบ
+ประณีตบรรจง	drop		tltk: ประณีต+บรรจง	ปฺระ-หฺนีด-บัน-จง
+ประดิชญา	read	pra2.dit2.jaː1	wikt: th.wiktionary rev 1646113	ปฺระ-ดิด-ชะ(สามัญ)-ยา
+ประพาต	drop		tltk: ประ+พาต	ปฺระ-ผาด
+ประพาสต้น	drop		tltk: ประพาส+ต้น	ปฺระ-ผาด-ต้น
+ประพาสมหรณพ	drop		tltk: ประพาส+มหรณพ	ปฺระ-ผาด-มะ-หอ-ระ-นบ
+ประภาษ	drop		tltk: ประ+ภาษ	ปฺระ-ผาด
+ประลัยวาต	drop		tltk: ประลัย+วาต	ปฺระ-ไล-หฺวาด
+ประวาต	drop		tltk: ประ+วาต	ปฺระ-หฺวาด
+ประวาลปัทม์	drop		tltk: ประวาล+ปัทม์	ปฺระ-วาน-ปั๊ด
+ประสัยหาการ	read	pra2.saj5.haː5.kaːn1	letters: tone of ฮา	ปฺระ-ไส-ฮา-กาน
+ประสัยหาวหาร	read	pra2.saj5.haː5.wa4.haːn5	letters: tone of ฮา, วะ(สามัญ)	ปฺระ-ไส-ฮา-วะ(สามัญ)-หาน
+ประสานงา	drop		wikt: ประสาน+งา, th.wiktionary rev 5760466	ปฺระ-ซาน-งา
+ประสานเนรมิต	drop		tltk: ประสาน+เนรมิต	ปฺระ-ซาน-เน-ระ-มิด
+ประสิทธิผล	read	pra2.sit2.tʰi4.pʰol5	wikt: th.wiktionary rev 4936145	ปฺระ-สิด-ทิ-ผน
+ประหล่ำ	read	pra2.lam2	wikt: th.wiktionary rev 1900285	ปฺระ-ล่ำ
+ประเกียรณกะ	read	pra2.kian1.ra4.na4.ka2	wikt: th.wiktionary rev 5715836	ปฺระ-เกียน-นะ-กะ
+ประเปรี้ยง	drop		tltk: ประ+เปรี้ยง	ปฺระ-เปฺรี๊ยง
+ประเสบัน	drop		tltk: ประเส+บัน	ปฺระ-เส่-บัน
+ประเสบันอากง	drop		tltk: ประเส+บัน+อา+กง	ปฺระ-เส่-บัน-อา-กง
+ปรัก	read	prak2	wikt: th.wiktionary rev 5632972	ปะ-รัก
+ปรัตยุบัน	read	prat2.ta2.ju4.ban1	wikt: th.wiktionary rev 1645273	ปฺรัด-หฺยุ-บัน
+ปรัตยูห์	read	prat2.ta2.juː1	wikt: th.wiktionary rev 5771155	ปฺรัด-ยู
+ปรัศว์	read	pa2.rat2	wikt: th.wiktionary rev 5713382	ปฺรัด
+ปรามาส	read	praː1.maːt3	wikt: th.wiktionary rev 1644849	ปฺรา-หฺมาด
+ปราษาณ	read	praː1.saːn5	letters: tone of ซาน	ปฺรา-ซาน
+ปริกรรม	read	pa2.ri4.kam1	pattern: ปริ	ปะ-หฺริ-กำ
+ปริกรรมนิมิต	read	pa2.ri4.kam1.ni4.mit2	pattern: ปริ	ปะ-หฺริ-กำ-นิ-หฺมิด
+ปริกัป	read	pa2.ri4.kap2	pattern: ปริ	ปะ-หฺริ-กับ
+ปริกัลป	read	pa2.ri4.kan1	pattern: ปริ	ปะ-หฺริ-กัน
+ปริกัลปมาลา	read	pa2.ri4.kan1.la4.pa2.maː1.laː1	pattern: ปริ	ปะ-หฺริ-กัน-ละ-ปะ-มา-ลา
+ปริขา	read	pa2.ri4.kʰaː5	pattern: ปริ	ปะ-หฺริ-ขา
+ปริคณห์	read	pa2.ri4.kon1	pattern: ปริ	ปะ-หฺริ-กน
+ปริจาค	read	pa2.ri4.tɕaːk2	pattern: ปริ	ปะ-หฺริ-จาก
+ปริจาริกา	read	pa2.ri4.tɕaː1.ri4.kaː1	pattern: ปริ	ปะ-หฺริ-จา-ริ-กา
+ปริชน	read	pa2.ri4.tɕʰon1	pattern: ปริ	ปะ-หฺริ-ชน
+ปริณาม	read	pa2.ri4.naːm1	pattern: ปริ	ปะ-หฺริ-นาม
+ปริณามัคคิ	read	pa2.ri4.naː1.mak4.kʰi4	pattern: ปริ	ปะ-หฺริ-นา-มัก-คิ
+ปริณายก	read	pa2.ri4.naː1.jok4	pattern: ปริ	ปะ-หฺริ-นา-ยก
+ปริตทวีป	drop		tltk: ปริต+ทวีป	ปะ-หฺริด-ทะ-หฺวีบ
+ปริทรรศน์	read	pa2.ri4.tʰat4	pattern: ปริ	ปะ-หฺริ-ทัด
+ปริทันตวิทยา	read	pa2.ri4.tʰan1.ta2.wit4.tʰa4.jaː1	pattern: ปริ	ปะ-หฺริ-ทัน-ตะ-วิด-ทะ-ยา
+ปริทัยหัคคี	read	pa2.ri4.tʰaj1.hak2.kʰiː1	pattern: ปริ	ปะ-หฺริ-ไท-หัก-คี
+ปริทัศน์	read	pa2.ri4.tʰat4	pattern: ปริ	ปะ-หฺริ-ทัด
+ปรินซิปี	read	prin1.si4.piː1	letters: tone of สิ	ปฺริน-สิ-ปี
+ปริบท	read	pa2.ri4.bot2	pattern: ปริ	ปะ-หฺริ-บด
+ปริปันถ์	read	pa2.ri4.pan1	pattern: ปริ	ปะ-หฺริ-ปัน
+ปริพนธ์	read	pa2.ri4.pon1	pattern: ปริ	ปะ-หฺริ-ปน
+ปริพัตร	read	pa2.ri4.pʰat4	pattern: ปริ	ปะ-หฺริ-พัด
+ปริพาชก	read	pa2.ri4.pʰaː1.tɕʰok4	pattern: ปริ	ปะ-หฺริ-พา-ชก
+ปริพาชิกา	read	pa2.ri4.pʰaː1.tɕʰi4.kaː1	pattern: ปริ	ปะ-หฺริ-พา-ชิ-กา
+ปริภัณฑ์	read	pa2.ri4.pʰan1	pattern: ปริ	ปะ-หฺริ-พัน
+ปริภาษ	read	pa2.ri4.pʰaːt2	pattern: ปริ	ปะ-หฺริ-ผาด
+ปริภาษณ์	read	pa2.ri4.pʰaːt2	pattern: ปริ	ปะ-หฺริ-ผาด
+ปริภุญช์	read	pa2.ri4.pʰun1	pattern: ปริ	ปะ-หฺริ-พุน
+ปริภูมิ	read	pa2.ri4.pʰuːm1	hand: Royal Society dictionary (looked up 2026-12-26) [ปะริพูม]; th.wiktionary rev 5631175	ปะ-หฺริ-พู-มิ
+ปริมลฑล	read	pa2.ri4.mon1.tʰon1	pattern: ปริ	ปะ-หฺริ-มน-ทน
+ปริมัท	read	pa2.ri4.mat4	pattern: ปริ	ปะ-หฺริ-มัด
+ปริมาณสุทธิ	read	pa2.ri4.maːn1.sut2.tʰi4	pattern: ปริ	ปะ-หฺริ-มาน-สุด-ทิ
+ปริย	read	pa2.ri4	pattern: ปริ	ปะ-หฺริ
+ปริยรณ	read	pa2.ri4.ja4.ron1	pattern: ปริ	ปะ-หฺริ-ยะ-รน
+ปริยวาท	read	pa2.ri4.ja4.waːt2	pattern: ปริ	ปะ-หฺริ-ยะ-หฺวาด
+ปริยวาที	read	pa2.ri4.ja4.waː1.tʰiː1	pattern: ปริ	ปะ-หฺริ-ยะ-วา-ที
+ปริยัติ	read	pa2.ri4.jat2	pattern: ปริ	ปะ-หฺริ-หฺยัด
+ปริยานุช	read	pa2.ri4.jaː1.nut4	pattern: ปริ	ปะ-หฺริ-ยา-นุด
+ปริวรรตกรรม	read	pa2.ri4.wat4.ta2.kam1	pattern: ปริ	ปะ-หฺริ-วัด-ตะ-กำ
+ปริวรรตทัศน์	read	pa2.ri4.wat4.tʰat4	pattern: ปริ	ปะ-หฺริ-วัด-ทัด
+ปริวัตร	read	pa2.ri4.wat4	pattern: ปริ	ปะ-หฺริ-วัด
+ปริวาร	read	pa2.ri4.waːn1	pattern: ปริ	ปะ-หฺริ-วาน
+ปริวาส	read	pa2.ri4.waːt2	pattern: ปริ	ปะ-หฺริ-หฺวาด
+ปริวิตก	read	pa2.ri4.wit4.tok2	pattern: ปริ	ปะ-หฺริ-วิด-ตก
+ปริศนาลายแทง	read	prit2.sa2.naː5.laːj1.tʰɛːŋ1	hand: ปริศนา + ลายแทง	ปะ-หฺริด-สะ-นา-ลาย-แทง
+ปริษการ	read	pa2.rit4.sa2.kaːn1	hand: class	ปะ-หฺริด-สะ-กาน
+ปริษัท	read	pa2.ri4.sat2	pattern: ปริ	ปะ-หฺริ-สัด
+ปริสัญญู	read	pa2.ri4.san1.juː1	pattern: ปริ	ปะ-หฺริ-ซัน-ยู
+ปริสุทธิ	read	pa2.ri4.sut2.tʰi4	pattern: ปริ	ปะ-หฺริ-สุด-ทิ
+ปริหาน	read	pa2.ri4.haːn5	pattern: ปริ	ปะ-หฺริ-หาน
+ปริหาร	read	pa2.ri4.haːn5	pattern: ปริ	ปะ-หฺริ-หาน
+ปริหาส	read	pa2.ri4.haːt2	pattern: ปริ	ปะ-หฺริ-หาด
+ปริเฉท	read	pa2.ri4.tɕʰeːt2	pattern: ปริ	ปะ-หฺริ-เฉด
+ปริเทพ	read	pa2.ri4.tʰeːp3	pattern: ปริ	ปะ-หฺริ-เทบ
+ปริเทพน์	read	pa2.ri4.tʰeːp3	pattern: ปริ	ปะ-หฺริ-เทบ
+ปริเทวนะ	read	pa2.ri4.tʰeː1.wa4.na4	pattern: ปริ	ปะ-หฺริ-เท-วะ-นะ
+ปริเทวะ	read	pa2.ri4.tʰeː1.wa4	pattern: ปริ	ปะ-หฺริ-เท-วะ
+ปริเยศ	read	pa2.ri4.jeːt2	pattern: ปริ	ปะ-หฺริ-เหฺยด
+ปริเวณ	read	pa2.ri4.weːn1	pattern: ปริ	ปะ-หฺริ-เวน
+ปริโภค	read	pa2.ri4.pʰoːk3	pattern: ปริ	ปะ-หฺริ-โพก
+ปริโยสาน	read	pa2.ri4.joː1.saːn5	pattern: ปริ	ปะ-หฺริ-โย-สาน
+ปรีชญา	read	priːt2.jaː1	wikt: th.wiktionary rev 2201150	ปฺรี-ชะ(สามัญ)-ยา
+ปรเมศวร์	read	pa2.ra4.meːt3	wikt: th.wiktionary rev 1647924	เปาะ(สามัญ)-ระ-เหฺมด
+ปลงสังเวช	drop		tltk: ปลง+สัง+เวช	ปฺลง-สัง-เว้ด
+ปลงอาบัติ	drop		wikt: ปลง+อาบัติ, th.wiktionary rev 1504954	ปฺลง-อา-บัด-ติ
+ปลาต	read	pa2.laːt3	wikt: th.wiktionary rev 1641358	ปฺลา-ตด
+ปล้องฉนวน	drop		tltk: ปล้อง+ฉนวน	ปฺล้อง-ฉะ-นวน
+ปสูติ	read	pa2.suː5.ti2	letters: tone of ซู	ปะ-ซู-ติ
+ปะงาบ	drop		tltk: ปะ+งาบ	ปะ-หฺงาบ
+ปักข	read	pak2.kʰa2	letters: tone of คะ	ปัก-คะ
+ปักขคณนา	drop		tltk: ปักข+คณนา	ปัก-คะ-คะ-นะ-นา
+ปักขพิฬาร	drop		wikt: ปักข+พิฬาร, th.wiktionary rev 1372602	ปัก-คะ-พิ-ลาน
+ปัจจามิตร	read	pat2.tɕaː1.mit4	wikt: th.wiktionary rev 1774198	ปัด-จา-หฺมิด
+ปัจจุสมัย	read	pat2.tɕut2.sa2.maj5	wikt: th.wiktionary rev 1642899	ปัด-จุด-สะ-ไม
+ปัจฉาสมณะ	drop		tltk: ปัจฉา+สมณะ	ปัด-ฉา-สะ-มะ(สามัญ)-นะ
+ปัจถรณ์	read	pat2.tɕa2.tʰɔːn5	wikt: th.wiktionary rev 1645840	ปัด-ทอน
+ปัญจวัคคีย์	read	pan1.tɕa2.wak4.kʰiː1	wikt: th.wiktionary rev 4733949	ปัน-จะ-วัก-กี
+ปัญจวีสติ	drop		wikt: ปัญจ+วี+สติ, th.wiktionary rev 4733950	ปัน-จะ-หฺวีด-สะ-ติ
+ปัญญาแค่หางอึ่ง	drop		wikt: ปัญญา+แค่+หาง+อึ่ง, th.wiktionary rev 1654610	ปัน-ยา-แค่-หาง-อึ้ง
+ปัณฑรหัตถี	read	pan1.da2.ra4.hat2.tʰiː5	wikt: th.wiktionary rev 1605832	ปัน-ทอ-ระ-หัด-ถี
+ปัณรสม	read	pan1.ra4.som5	letters: tone of ซม	ปัน-ระ-ซม
+ปัณรสมสุรทิน	drop		letters: ปัณรสม+สุรทิน	ปัน-ระ-ซม-สุ-ระ-ทิน
+ปัตถร	read	pat2.tʰɔn5	letters: tone of ท็อน	ปัด-ท็อน
+ปัตหล่า	read	pat2.ta2.laː2	wikt: th.wiktionary rev 1372737	ปัด-หฺล่า
+ปัทมะ	read	pat2.tʰa4.ma2	letters: tone of ถะ	ปัด-ถะ-หฺมะ
+ปัทมาสน์	read	pat2.tʰa4.maːt2	letters: tone of ถะ	ปัด-ถะ-หฺมาด
+ปันจักสีลัต	read	pan1.tɕak2.siː5.lat4	letters: tone of ซี	ปัน-จัก-ซี-ลัด
+ปากฉลาม	drop		tltk: ปาก+ฉลาม	ปาก-ฉะ-ลาม
+ปาฐก	read	paː1.tʰok2	letters: tone of ทก	ปา-ทก
+ปาฐะ	read	paː1.tʰa2	letters: tone of ทะ	ปา-ทะ
+ปารุปนะ	read	paː1.ru4.pa2.na4	wikt: th.wiktionary rev 4614716	ปา-รุบ-ปะ-นะ
+ปารเมศ	read	paː1.ra4.meːt3	wikt: th.wiktionary rev 1768284	ปา-ระ-เหฺมด
+ปาสาทิกะ	read	paː1.saː5.tʰi4.ka2	letters: tone of ซา	ปา-ซา-ทิ-กะ
+ปิงคลหัตถี	read	piŋ1.kʰa4.la4.hat2.tʰiː5	wikt: th.wiktionary rev 1605833	ปิง-คน-หัด-ถี
+ปิฏฐะ	read	pit2.tʰa2	letters: tone of ทะ	ปิด-ทะ
+ปิฐิ	read	pi2.tʰi2	letters: tone of ทิ	ปิ-ทิ
+ปิดไม่มิด	drop		tltk: ปิด+ไม่+มิด	ปิด-ไม่-หฺมิด
+ปิยมิตร	drop		tltk: ปิย+มิตร	ปิ-ยะ-หฺมิด
+ปิยะเวท	drop		tltk: ปิยะ+เวท	ปิ-หฺยะ-เวด
+ปีชวด	drop		tltk: ปี+ชวด	ปี-ช้วด
+ปีวอก	drop		tltk: ปี+วอก	ปี-หฺวอก
+ปีอธิกสุรทิน	read	piː1.ʔa2.tʰik4.su2.ra4.tʰin1	letters: tone of ถิก	ปี-อะ-ถิก-สุ-ระ-ทิน
+ปี่ไฉน	drop		tltk: ปี่+ไฉน	ปี่-ชะ(จัตวา)-ไน
+ปุถุชน	read	pu2.tʰu2.tɕʰon1	letters: tone of ทุ	ปุ-ทุ-ชน
+ปุนภพ	read	pu2.na4.pʰop4	wikt: th.wiktionary rev 2674450	ปุน-นะ-พบ
+ปุนวิถี	read	pun1.wi4.tʰiː5	letters: tone of ที	ปุน-วิ-ที
+ปุนัพพสู	read	pu2.nap4.pʰa4.suː5	letters: tone of ซู	ปุ-นับ-พะ-ซู
+ปุพพะ	read	pup2.pʰa4	wikt: th.wiktionary rev 5034018	ปุบ-ผะ
+ปุพพะภัททะ	read	pup2.pʰa4.pʰat4.tʰa4	letters: tone of ผะ	ปุบ-ผะ-พัด-ทะ
+ป่าเส็งเคร็ง	drop		tltk: ป่า+เส็งเคร็ง	ป่า-เส่ง-เคฺร็ง
+ป๋าเหนาะ	drop		tltk: ป๋า+เหนาะ	ป๋า-เนาะ(จัตวา)
+ผงะหงาย	drop		tltk: ผงะ+หงาย	ผะ-งะ-หฺงาย
+ผมชิงเกิล	drop		tltk: ผม+ชิงเกิล	ผม-ชิง-เกิ่น
+ผมทรงมหาดไทย	drop		tltk: ผม+ทรง+มหาดไทย	ผม-ซง-มะ(สามัญ)-หาด-ไท
+ผรุสวาท	read	pʰa2.ru4.sa2.waːt3	wikt: th.wiktionary rev 1373326	ผะ-รุด-สะ-ว้าด
+ผลก	read	pʰa2.lok2	wikt: th.wiktionary rev 1882786	ผะ-ลก
+ผลีผลาม	read	pʰliː5.pʰlaːm5	wikt: th.wiktionary rev 1373400	ผะ-หฺลี-ผะ-หฺลาม
+ผอูน	read	pʰa2.ʔuːn1	wikt: th.wiktionary rev 1882799	ผะ-อู๋น
+ผัคคุณี	read	pʰak2.kʰu4.niː1	letters: tone of พัก	พัก-คุ-นี
+ผันผยอง	drop		tltk: ผัน+ผยอง	ผัน-ผะ-ยอง
+ผันวรรณยุกต์	drop		tltk: ผัน+วรรณยุกต์	ผัน-วัน-นะ-หฺยุก
+ผัลคุนี	read	pʰan5.kʰu4.niː1	letters: tone of พัน	พัน-คุ-นี
+ผากแผ้ง	read	pʰaːk2.pʰɛːŋ3	letters: tone of แพ้ง	ผาก-แพ้ง
+ผาติ	drop		wikt: ผา+ติ, th.wiktionary rev 5449779	พา-ติ
+ผาล	read	pʰaːn5	wikt: th.wiktionary rev 5770969	พาน
+ผิดจารีตประเพณี	drop		tltk: ผิด+จารีตประเพณี	ผิด-จา-หฺรีด-ปฺระ-เพ-นี
+ผีกระสือ	drop		tltk: ผี+กระสือ	ผี-กฺระ-ซือ
+ผึ้งโก๋น	drop		tltk: ผึ้ง+โก๋น	พึ่ง-โกน
+ผู้สัมภาษณ์	drop		hand: both Wiktionaries: สำ-พาด	พู่-สำ-ผาด
+ผู้อุปถัมภ์ค้ำชู	drop		tltk: ผู้+อุปถัมภ์ค้ำชู	พู่-อุบ-ปะ-ทำ-ค้ำ-ชู
+ผ็อย	read	pʰɔj5	wikt: th.wiktionary rev 5449775	ผ่อย
+ผ่าซีก	drop		tltk: ผ่า+ซีก	ผ่า-สีก
+ผ่านฟ้าลีลาศ	drop		tltk: ผ่าน+ฟ้า+ลีลาศ	ผ่าน-ฟ้า-ลี-หฺลาด
+ผ้าชุบสรง	drop		tltk: ผ้า+ชุบ+สรง	พ่า-ชุบ-ซง
+ผ้าหางกระรอก	drop		tltk: ผ้า+หาง+กระรอก	พ่า-หาง-กฺระ-หฺรอก
+ฝรั่งกังไส	drop		tltk: ฝรั่ง+กังไส	ฝะ-รั่ง-กัง-ไส
+ฝักถั่ว	drop		tltk: ฝัก+ถั่ว	ฝัก-ทั่ว
+พงศพัศ	read	pʰoŋ1.sa2.pʰat4	letters: tone of ซะ	พง-ซะ-พัด
+พนัสบดี	read	pʰa4.nat4.sa2.bɔː1.diː1	wikt: th.wiktionary rev 5449194	พะ-นัด-บอ-ดี
+พนาศรม	read	pʰa4.naː1.som5	letters: tone of ซม	พะ-นา-ซม
+พรรคประชาชนปฏิรูป	drop		tltk: พรรค+ประชาชน+ปฏิรูป	พัก-ปฺระ-ชา-ชน-ปะ-ติ-หฺรูบ
+พรรษประเวศ	drop		wikt: พรรษ+ประเวศ, th.wiktionary rev 5648833	พัน-สะ-ปฺระ-เหฺวด
+พรวดกินลูก	drop		tltk: พรวด+กิน+ลูก	พฺร้วด-กิน-ลูก
+พรวดใหญ่	drop		tltk: พรวด+ใหญ่	พฺร้วด-ไหฺย่
+พรหมจาริณี	read	pʰrom1.ma4.tɕaː1.ri4.niː1	wikt: th.wiktionary rev 1374561	พฺรม-มะ-จา-ริ(สามัญ)-นี
+พระจริยวัตร	drop		tltk: พระ+จริยวัตร	พฺระ-จะ-ริ(สามัญ)-ยะ-หฺวัด
+พระบรมธาตุ	drop		hand: พระ+บรมธาตุ	พฺระ-เบาะ(สามัญ)-รม-มา-ทาด-ตุ
+พระบรมรูป	drop		tltk: พระ+บรม+รูป	พฺระ-เบาะ(สามัญ)-รม-หฺรูบ
+พระบรมวงศ์	drop		tltk: พระ+บรมวงศ์	พฺระ-เบาะ(สามัญ)-รม-มะ(สามัญ)-วง
+พระบรมวงศ์เธอ	drop		tltk: พระ+บรมวงศ์+เธอ	พฺระ-เบาะ(สามัญ)-รม-มะ(สามัญ)-วง-เทอ
+พระบรมศาสดา	read	pʰra4.bɔː1.rom1.ma4.saːt2.sa2.daː1	hand: as บรมราชา	พฺระ-เบาะ(สามัญ)-รม-มะ(สามัญ)-สาด-สะ-ดา
+พระเจ้าตากสินมหาราช	drop		tltk: พระเจ้าตากสิน+มหาราช	พฺระ-เจ้า-ตาก-สิน-มะ(สามัญ)-หา-ราด
+พฤกษเทวดา	drop		tltk: พฤกษ+เทวดา	พฺรึก-สะ-เท-วะ(สามัญ)-ดา
+พลังความร้อน	drop		tltk: พลัง+ความ+ร้อน	พะ(สามัญ)-ลัง-คฺวาม-ร้อน
+พลังเงียบ	drop		wikt: พลัง+เงียบ, th.wiktionary rev 5631212	พะ(สามัญ)-ลัง-เงียบ
+พลังไฟฟ้า	drop		tltk: พลัง+ไฟฟ้า	พะ(สามัญ)-ลัง-ไฟ-ฟ้า
+พลานึก	read	pʰa4.laː1.nɯk4	wikt: th.wiktionary rev 3302931	พฺลา-นึก
+พลีกรรม	drop		wikt: พลี+กรรม, th.wiktionary rev 1771139	พฺลี-กำ
+พลูนาบ	drop		tltk: พลู+นาบ	พฺลู-หฺนาบ
+พสุนธรา	read	pʰa4.sun5.tʰa4.raː1	letters: tone of ซุน	พะ-ซุน-ทะ-รา
+พหุล	read	pʰa4.hun5	letters: tone of ฮุน	พะ-ฮุน
+พหู	read	pʰa4.huː5	letters: tone of ฮู	พะ-ฮู
+พอลิฟินอล	read	pʰɔː1.li4.fi4.nɔːn1	letters: tone of ฟิ(สามัญ)	พอ-ลิ-ฟิ(สามัญ)-นอน
+พอสัณฐานประมาณ	read	pʰɔː1.san5.tʰaːn5.pra2.maːn1	wikt: th.wiktionary rev 5449801	พอ-สัน-ทาน-ปฺระ-มาน
+พะสิม	drop		wikt: พะ+สิม, th.wiktionary rev 1912210	พะ-ซิม
+พัดยศ	drop		wikt: พัด+ยศ, th.wiktionary rev 1774027	พัด-ยะ-สด
+พันธุ์แท้	drop		tltk: พันธุ์+แท้	พัน-เท่
+พันเนตร	drop		tltk: พัน+เนตร	พัน-เหฺนด
+พับแพนงเชิง	drop		tltk: พับ+แพนงเชิง	พับ-แพ-นง-เชิง
+พัสดุภัณฑ์	drop		wikt: พัสดุ+ภัณฑ์, th.wiktionary rev 1758231	พัด-สะ-ดุ(สามัญ)-พัน
+พาณิชยการ	drop		tltk: พาณิชย+การ	พา-นิด-ชะ-หฺยะ-กาน
+พาณิชยศาสตร์	drop		tltk: พาณิชย+ศาสตร์	พา-นิด-ชะ-หฺยะ-สาด
+พาณิชยศิลป์	drop		tltk: พาณิชย+ศิลป์	พา-นิด-ชะ-หฺยะ-สิน
+พานเรศ	drop		tltk: พา+นเรศ	พา-นะ-เหฺรด
+พารามิเตอร์	drop		tltk: พารา+มิเตอร์	พา-รา-มิ-เตอ
+พาราโบลา	drop		tltk: พารา+โบ+ลา	พา-รา-โบ-ล่า
+พาสตา	drop		tltk: พาส+ตา	พ้าส-ต้า
+พาฬ	read	waːn1	wikt: th.wiktionary rev 3311626	พาน
+พาเหรด	read	pʰaː1.reːt2	wikt: th.wiktionary rev 1649244	พา-เร้ด
+พาโนรามา	drop		tltk: พา+โนรา+มา	พา-โน-รา-ม่า
+พิกัดยา	drop		tltk: พิกัด+ยา	ผิ-กัด-ยา
+พิกัน	read	pʰi4.kan1	letters: tone of ผิ	ผิ-กัน
+พิกุลป่า	drop		tltk: พิกุล+ป่า	ผิ-กุน-ป่า
+พิฆน์	read	pʰik4	wikt: th.wiktionary rev 5689592	ผิ-กน
+พิฆเนศวร	read	pʰi4.kʰa4.neː1.suan5	hand: RID	ผิ-ก๊ะ-เน้ด-สะ-วอน
+พิจิต	read	pʰi4.tɕit2	letters: tone of ผิ	ผิ-จิด
+พิชัยสงคราม	drop		tltk: พิชัย+สงคราม	ผิ-ไช-สง-คฺราม
+พิชาน	read	pʰi4.tɕʰaːn1	wikt: th.wiktionary rev 5631224	ผิ-ชาน
+พิชิตมาร	drop		tltk: พิชิต+มาร	ผิ-ชิด-มาน
+พิฑูรย์	read	pʰi4.tʰuːn1	letters: tone of ผิ	ผิ-ทูน
+พิดาน	read	pʰi4.daːn1	wikt: th.wiktionary rev 5033943	ผิ-ดาน
+พิถี	read	pʰi4.tʰiː5	letters: tone of ผิ	ผิ-ถี
+พิทักษ์สันติ	drop		tltk: พิทักษ์+สันติ	ผิ-ทัก-สัน-ติ
+พิทาเนียม	read	pʰi4.tʰaː1.niam1	letters: tone of ผิ	ผิ-ทา-เนียม
+พิทูร	read	pʰi4.tʰuːn1	letters: tone of ผิ	ผิ-ทูน
+พิทูอิตารี	read	pʰi4.tʰuː1.ʔi2.taː1.riː1	letters: tone of ผิ	ผิ-ทู-อิ-ตา-รี
+พิธาน	read	pʰi4.tʰaːn1	wikt: th.wiktionary rev 1653458	ผิ-ทาน
+พิธีจุ่ม	drop		tltk: พิธี+จุ่ม	ผิ-ที-จุ่ม
+พิธีมณฑล	drop		wikt: พิธี+มณฑล, th.wiktionary rev 1376963	ผิ-ที-มน-ทน
+พิธีรีตอง	drop		tltk: พิธี+รี+ตอง	ผิ-ที-รี-ตอง
+พิธีสมรส	drop		tltk: พิธี+สมรส	ผิ-ที-สม-รด
+พิธีสรงมูรธาภิเษก	drop		tltk: พิธี+สรง+มูรธาภิเษก	ผิ-ที-สง-มูน-ทา-ผิ-เสก
+พิธีสู่ขวัญ	drop		tltk: พิธี+สู่ขวัญ	ผิ-ที-สู่-ขฺวัน
+พิธีฮัจญ์	drop		tltk: พิธี+ฮัจญ์	ผิ-ที-ฮัด
+พิธีแตก	drop		tltk: พิธี+แตก	ผิ-ที-แตก
+พิธุ	read	pʰi4.tʰu4	letters: tone of ผิ	ผิ-ทุ
+พินอบพิเทา	read	pʰin1.ʔɔp2.pʰi4.tʰaw1	letters: tone of ผิ	พิน-อ็อบ-ผิ-เทา
+พินัยหลวง	drop		tltk: พินัย+หลวง	ผิ-ไน-หฺลวง
+พินิต	read	pʰi4.nit4	letters: tone of ผิ	ผิ-นิด
+พินิศ	read	pʰi4.nit4	letters: tone of ผิ	ผิ-นิด
+พินิศจัย	drop		tltk: พินิศ+จัย	ผิ-นิด-ไจ
+พิมการัง	drop		tltk: พิม+กา+รัง	พิม-กะ-รัง
+พิลาป	read	pʰi4.laːp3	wikt: th.wiktionary rev 5770440	พิ-หฺลาบ
+พิศาล	read	pʰi4.saːn5	letters: tone of ซาน	พิ-ซาน
+พิศุทธิ์	read	pʰi4.sut2	letters: tone of ซุด	พิ-ซุด
+พิศุทธ์	read	pʰi4.sut2	letters: tone of ซุด	พิ-ซุด
+พิษสมโยค	read	pʰit4.sa2.som5.joːk3	wikt: th.wiktionary rev 2033972	พิด-สะ-มะ-โยก
+พิโยค	read	pʰi4.joːk3	letters: tone of โหฺยก	พิ-โหฺยก
+พีบีเอส	drop		tltk: พี+บี+เอส	พี-บี-เอส
+พีเอส	drop		tltk: พี+เอส	พี-เอส
+พืชเหง้า	drop		tltk: พืช+เหง้า	พืด-เง้า
+พื้นทวีป	drop		tltk: พื้น+ทวีป	พื้น-ทะ-หฺวีบ
+พุงปลิ้น	drop		tltk: พุง+ปลิ้น	พุง-ปฺลิ๊น
+พูดซ้ำซาก	drop		tltk: พูด+ซ้ำซาก	พูด-ซ้ำ-สาก
+พูดเจื้อยแจ้ว	drop		tltk: พูด+เจื้อยแจ้ว	พูด-เจื๊อย-แจ้ว
+ฟรังก์ฝรั่งเศส	drop		tltk: ฟรังก์+ฝรั่งเศส	ฟฺรัง-ฝะ-รั่ง-เสด
+ฟอกซัก	drop		tltk: ฟอก+ซัก	ฝอก-ซัก
+ฟอกตัว	drop		tltk: ฟอก+ตัว	ฝอก-ตัว
+ฟอกน้ำตาล	drop		tltk: ฟอก+น้ำตาล	ฝอก-น้ำ-ตาน
+ฟอกผ้า	drop		tltk: ฟอก+ผ้า	ฝอก-พ่า
+ฟอกพยาน	drop		tltk: ฟอก+พยาน	ฝอก-พะ-ยาน
+ฟอกสบู่	drop		tltk: ฟอก+สบู่	ฝอก-สะ-บู่
+ฟอกสี	drop		tltk: ฟอก+สี	ฝอก-สี
+ฟอกหนัง	drop		tltk: ฟอก+หนัง	ฝอก-หฺนัง
+ฟอกโลหิต	drop		tltk: ฟอก+โลหิต	ฝอก-โล-หิด
+ฟองฟอด	drop		tltk: ฟอง+ฟอด	ฟอง-ฝอด
+ฟอดแฟด	read	fɔːt3.fɛːt3	letters: tone of ฝอด, แฝด	ฝอด-แฝด
+ฟอร์บส์	read	fɔːp3	letters: tone of ฝอบ	ฝอบ
+ฟอสเตอร์	read	fɔːs3.tɤː1	letters: tone of ฝอส	ฝอส-เตอ
+ฟอสเตอร์แอนด์พาร์ตเนอร์	drop		letters: ฟอสเตอร์+แอนด์+พาร์ตเนอร์	ฝอส-เตอ-แอน-ผาด-เนอ
+ฟาดหัว	drop		tltk: ฟาด+หัว	ฝาด-หัว
+ฟาดหัวฟาดหาง	drop		wikt: ฟาด+หัว+ฟาด+หาง, th.wiktionary rev 1654611	ฝาด-หัว-ฝาด-หาง
+ฟาดเคราะห์	drop		wikt: ฟาด+เคราะห์, th.wiktionary rev 2033811	ฝาด-เคฺราะ
+ฟืดฟาด	read	fɯːt4.faːt3	letters: tone of ฝาด	ฟื้ด-ฝาด
+ฟุฟะ	read	fu4.fa4	letters: tone of ฟุ(สามัญ), ฝะ	ฟุ(สามัญ)-ฝะ
+ฟูดฟาด	drop		letters: ฟูด+ฟาด	ฟู้ด-ฝาด
+ภควัมบดี	drop		tltk: ภควัม+บดี	พะ-คะ-วำ-บ่อ-ดี
+ภคันทลาพาธ	drop		tltk: ภคันทลา+พาธ	พะ-คัน-ทะ-ลา-พ้าด
+ภรรยานอกสมรส	drop		tltk: ภรรยา+นอก+สมรส	พัน-ยา-นอก-สะ-มน
+ภราตฤ	read	pʰa4.raː1.tri2	wikt: th.wiktionary rev 1895626	พะ-ราด
+ภฤงคาร	read	pʰriŋ1.kʰaːn1	wikt: th.wiktionary rev 1644124	พฺรึง-คาน
+ภาณุมาศ	drop		tltk: ภาณุ+มาศ	พา-นุ-หฺมาด
+ภาติยะ	drop		wikt: ภา+ติ+ยะ, th.wiktionary rev 1646292	พา-ติ-หฺยะ
+ภาพเสมือน	drop		tltk: ภาพ+เสมือน	พาบ-สะ-เมือน
+ภาสุระ	drop		tltk: ภา+สุ+ระ	พา-ซุ-ระ
+ภุชคะ	read	pʰu4.tɕʰa4.kʰa4	wikt: th.wiktionary rev 1643036	พุด-คะ
+ภุชงคมะ	read	pʰu4.tɕʰoŋ1.kʰa4.ma4	wikt: th.wiktionary rev 1643038	พุด-ชง-คะ-มะ
+ภุมวาร	read	pʰum1.ma4.waːn1	wikt: th.wiktionary rev 1906996	พุม-มะ(สามัญ)-วาน
+ภุมเทวดา	drop		letters: ภุม+เทวดา	พุม-เท-วะ(สามัญ)-ดา
+ภุมเรศ	read	pʰum1.ma4.reːt2	letters: tone of มะ(สามัญ)	พุม-มะ(สามัญ)-เหฺรด
+ภูตรูป	read	pʰuː1.ta2.ruːp3	hand: RID	พูด-ตะ-หฺรูบ
+ภูธเรศ	drop		tltk: ภู+ธเรศ	พู-ทะ(สามัญ)-เหฺรด
+ภูมิซรอล	read	pʰuː1.mi4.sɔːn1	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-ซอน
+ภูมิฐาน	drop		wikt: ภูมิ+ฐาน, th.wiktionary rev 1521574	พู-มิ(สามัญ)-ถาน
+ภูมิธร	read	pʰuː1.mi4.tʰɔːn1	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-ทอน
+ภูมินาถ	read	pʰuː1.mi4.naːt3	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-นาด
+ภูมินิเวศน์	read	pʰuː1.mi4.ni4.weːt2	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-นิ-เหฺวด
+ภูมิบดี	read	pʰuː1.mi4.bɔː1.diː1	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-บอ-ดี
+ภูมิบริมาณ	read	pʰuː1.mi4.bɔː1.ri4.maːn1	letters: tone of มิ(สามัญ), ริ(สามัญ)	พู-มิ(สามัญ)-บอ-ริ(สามัญ)-มาน
+ภูมิบาล	read	pʰuː1.mi4.baːn1	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-บาน
+ภูมิปัญญาชาวบ้าน	read	pʰuː1.mi4.pan1.jaː1.tɕʰaːw1.baːn3	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-ปัน-ยา-ชาว-บ้าน
+ภูมิปัญญาท้องถิ่น	read	pʰuː1.mi4.pan1.jaː1.tʰɔːŋ4.tʰin2	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-ปัน-ยา-ท้อง-ถิ่น
+ภูมิภุช	read	pʰuː1.mi4.pʰut4	letters: tone of มิ(สามัญ)	พู-มิ(สามัญ)-พุด
+ภูมิรู้	drop		wikt: ภูมิ+รู้, th.wiktionary rev 1653633	พู-มิ(สามัญ)-รู้
+ภูมิวิทยา	read	pʰuː1.mi4.wit4.tʰa4.jaː1	wikt: th.wiktionary rev 1521575	พู-มิ(สามัญ)-วิด-ทะ(สามัญ)-ยา
+ภูมิศาสตร์ประวัติ	drop		letters: ภูมิศาสตร์+ประวัติ	พู-มิ(สามัญ)-สาด-ปฺระ-หฺวัด
+ภูมิศาสตร์เศรษฐกิจ	drop		tltk: ภูมิศาสตร์+เศรษฐกิจ	พู-มิ(สามัญ)-สาด-เสด-ถะ-กิด
+ภูริทัต	drop		tltk: ภูริ+ทัต	พู-ริ(สามัญ)-ทัด
+ภูว	read	pʰuː1.wa4	letters: tone of วะ(สามัญ)	พู-วะ(สามัญ)
+ภูวดล	drop		tltk: ภูว+ดล	พู-วะ(สามัญ)-ดน
+ภูวนตรัย	read	pʰuː1.wa4.na4.traj1	letters: tone of วะ(สามัญ), นะ(สามัญ)	พู-วะ(สามัญ)-นะ(สามัญ)-ไตฺร
+ภูวนัตตรัย	read	pʰuː1.wa4.nat4.traj1	letters: tone of วะ(สามัญ)	พู-วะ(สามัญ)-นัด-ไตฺร
+ภูวนาถ	drop		wikt: ภูว+นาถ, th.wiktionary rev 1377713	พู-วะ(สามัญ)-นาด
+ภูวเนตร	drop		wikt: ภูว+เนตร, th.wiktionary rev 1377716	พู-วะ(สามัญ)-เหฺนด
+ภูวไนย	read	pʰuː1.wa4.naj1	letters: tone of วะ(สามัญ)	พู-วะ(สามัญ)-ไน
+มกรกุณฑล	drop		tltk: มกร+กุณฑล	มะ(สามัญ)-กอน-กุน-ทน
+มกสะ	read	ma4.ka2.sa2	wikt: th.wiktionary rev 4551618	มก-สะ
+มกุล	read	ma4.kun1	letters: tone of มะ(สามัญ)	มะ(สามัญ)-กุน
+มกุละ	read	ma4.ku2.la2	letters: tone of มะ(สามัญ)	มะ(สามัญ)-กุ-หฺละ
+มคธ	read	ma4.kʰot4	wikt: th.wiktionary rev 5448379	มะ(สามัญ)-คด
+มฆวัน	read	ma4.kʰa4.wan1	letters: tone of มะ(สามัญ), คะ(สามัญ)	มะ(สามัญ)-คะ(สามัญ)-วัน
+มฆา	read	ma4.kʰaː1	letters: tone of มะ(สามัญ)	มะ(สามัญ)-คา
+มงกุฎวัฒนะ	drop		tltk: มงกุฎ+วัฒนะ	มง-กุด-วัด-ทะ(สามัญ)-นะ
+มงคลวาร	read	moŋ1.kʰon1.la4.waːn1	wikt: th.wiktionary rev 4733972	มง-คน-วาน
+มงคลสมัย	drop		tltk: มงคล+สมัย	มง-คน-สะ-ไม
+มงคลหัตถี	read	moŋ1.kʰon1.la4.hat2.tʰiː5	wikt: th.wiktionary rev 1605835	มง-คน-หัด-ถี
+มณีราค	drop		tltk: มณี+ราค	มะ-นี-ร้าก
+มณีศิลา	drop		tltk: มณี+ศิลา	มะ-นี-สิ-หฺลา
+มธุพรต	drop		tltk: มธุ+พรต	มะ-ทุ-ผฺรด
+มธุมักขิกา	drop		tltk: มธุ+มักขิกา	มะ-ทุ-หฺมัก-ขิ-กา
+มยุรคติ	read	ma4.jun1.ra4.kʰa4.ti2	letters: tone of ขะ	มะ-ยุน-ระ-ขะ-ติ
+มยูขะ	read	ma4.juː1.kʰa2	letters: tone of คะ	มะ-ยู-คะ
+มฤคศิรมาส	read	ma4.rɯk4.kʰa4.si2.ra4.maːt2	letters: tone of ซิ(จัตวา)	มะ-รึก-คะ-ซิ(จัตวา)-ระ-หฺมาด
+มฤคศิรัส	read	ma4.rɯk4.kʰa4.si2.rat4	letters: tone of ซิ(จัตวา)	มะ-รึก-คะ-ซิ(จัตวา)-รัด
+มฤจฉาทิฐิ	drop		wikt: มฤจฉา+ทิฐิ, th.wiktionary rev 5033954	มะ-ริด-ฉา-ทิด-ทิ
+มฤตยูราช	drop		wikt: มฤตยู+ราช, th.wiktionary rev 2187358	มะ-ริด-ตะ-ยู-ราด
+มฤษา	read	ma4.rɯ4.saː5	wikt: th.wiktionary rev 1643314	มะ-ริ-สา
+มลาก	read	ma4.laːk3	wikt: th.wiktionary rev 5032306	มฺลาก
+มหาราชลีลา	drop		wikt: มหาราช+ลีลา, th.wiktionary rev 1378205	มะ-หา-ราด-ชะ-ลี-ลา
+มหาอุปราช	drop		tltk: มหา+อุปราช	มะ-หา-อุ-ปะ-ราด
+มหาโชตรัต	read	ma4.haː5.tɕʰoː1.ta2.rat4	wikt: th.wiktionary rev 1899028	มะ-หา-โชด-ตะ-หฺรัด
+มหิดลวิทยานุสรณ์	drop		tltk: มหิดล+วิทยานุสรณ์	มะ-ฮิ(จัตวา)-ดน-วิด-ทะ-ยา-นุ-สอน
+มหิทธิ	read	ma4.hit2.tʰi4	letters: tone of ฮิด	มะ-ฮิด-ทิ
+มหิธร	drop		tltk: มหิ+ธร	มะ-ฮิ(จัตวา)-ทอน
+มหิบาล	drop		tltk: มหิ+บาล	มะ-ฮิ(จัตวา)-บาน
+มหิมา	drop		tltk: มหิ+มา	มะ-ฮิ(จัตวา)-มา
+มหิศร	drop		tltk: มหิ+ศร	มะ-ฮิ(จัตวา)-สอน
+มหิศวร	read	ma4.hi2.suan5	letters: tone of ฮิ(จัตวา)	มะ-ฮิ(จัตวา)-สวน
+มะกล่ำ	drop		wikt: มะ+กล่ำ, th.wiktionary rev 1632288	มะ-กฺล้ำ
+มะกอกฝรั่ง	drop		tltk: มะกอก+ฝรั่ง	มะ-กอก-ฝะ-รั่ง
+มะเขือทวาย	drop		wikt: มะเขือ+ทวาย, th.wiktionary rev 1895650	มะ-เขือ-ทฺวาย
+มักขิกา	read	mak4.kʰi2.kaː1	wikt: th.wiktionary rev 2032909	หฺมัก-ขิ-กา
+มักขิกาชาติ	drop		tltk: มักขิกา+ชาติ	หฺมัก-ขิ-กา-ชาด
+มักคุ้น	drop		tltk: มัก+คุ้น	หฺมัก-คุ้น
+มักจี่	drop		tltk: มัก+จี่	หฺมัก-จี่
+มักฏกะ	read	mak4.ka2.ta2.ka2	wikt: th.wiktionary rev 1644778	หฺมัก-ตะ-กะ
+มักฏะ	read	mak4.ka2.ta2	wikt: th.wiktionary rev 1644776	หฺมัก-ตะ
+มัคนายก	read	mak4.kʰa4.naː1.jok4	wikt: th.wiktionary rev 1766201	มัก-นา-ยก
+มังคละ	read	maŋ1.kʰa4.la4	hand: as มงคล-, class	มัง-คน-ละ
+มัจฉระ	read	mat4.tɕʰa2.ra4	letters: tone of ชะ	มัด-ชะ-ระ
+มัจฉริยะ	read	mat4.tɕʰa2.ri4.ja4	letters: tone of ชะ	มัด-ชะ-ริ-ยะ
+มัจฉรี	read	mat4.tɕʰa2.riː1	letters: tone of ชะ	มัด-ชะ-รี
+มัจฉาชมสาคร	drop		tltk: มัจฉา+ชม+สาคร	มัด-ชา-ชม-สา-คอน
+มัจฉาชาติ	drop		tltk: มัจฉา+ชาติ	มัด-ชา-ชาด
+มัจฉานุ	drop		tltk: มัจฉา+นุ	มัด-ชา-นุ
+มัชฌันติกสมัย	drop		tltk: มัชฌันติก+สมัย	มัด-ชัน-ติก-สะ-ไม
+มัญเชฏฐะ	read	man1.tɕʰeːt3.tʰa2	wikt: th.wiktionary rev 3404209	มัน-เฉด-ถะ
+มัญเชฏฐิกา	read	man1.tɕʰeːt3.tʰi2.kaː1	letters: tone of เฉด, ทิ	มัน-เฉด-ทิ-กา
+มัญเชฏฐิกากร	drop		tltk: มัญเชฏฐิกา+กร	มัน-เฉด-ทิ-กา-กอน
+มัณฑนศิลป์	read	man1.tʰa4.na4.sin5	wikt: th.wiktionary rev 5631250	มัน-ทน-นะ-สิน
+มัตสรรย์	read	mat4.san5	letters: tone of ซัน	มัด-ซัน
+มัธย	read	mat4.tʰa4.ja4	letters: tone of หฺยะ	มัด-ทะ-หฺยะ
+มัศยา	read	mat4.sa2.jaː5	wikt: th.wiktionary rev 5775105	มัด-สะ-ยา
+มาตฤ	read	maː1.tri2	wikt: th.wiktionary rev 1895660	มาด-ตฺรี
+มาตฤกะ	drop		tltk: มาตฤ+กะ	มาด-ตฺริ๊-กะ
+มารค	read	maːk3	wikt: th.wiktionary rev 4734092	ม้าก
+มาราฐี	read	maː1.raː1.tʰiː5	letters: tone of ที	มา-รา-ที
+มาเหนือเมฆ	drop		wikt: มา+เหนือ+เมฆ, th.wiktionary rev 1358120	มา-เหฺนือ-เหฺมก
+มิคสิระ	read	mik4.kʰa4.si2.ra4	letters: tone of ซิ	มิก-คะ-ซิ-ระ
+มิจฉาจริยา	drop		wikt: มิจฉา+จริยา, th.wiktionary rev 1894807	มิด-ฉา-จะ-ริ(สามัญ)-ยา
+มิตสุไกโด	drop		tltk: มิต+สุ+ไก+โด	มิด-ซุ-ไก-โด
+มิถยา	read	mit4.tʰa2.jaː5	wikt: th.wiktionary rev 1644303	มิด-ถะ-ยา
+มิถิลา	read	mi4.tʰi2.laː1	letters: tone of ทิ	มิ-ทิ-ลา
+มินิคาร์	drop		tltk: มินิ+คาร์	มิ(สามัญ)-นิ-คา
+มินิมาร์ท	drop		letters: มินิ+มาร์ท	มิ-นิ-หฺมาด
+มินิสเกิร์ต	read	mi4.ni4.sa2.kɤːt2	letters: tone of มิ(สามัญ)	มิ(สามัญ)-นิ-สะ-เกิด
+มิน่าเล่า	drop		tltk: มิน่า+เล่า	มิ(สามัญ)-น่า-เล่า
+มิยางิ	drop		tltk: มิยา+งิ	มิ(สามัญ)-ยา-กิ
+มิรันตี	drop		wikt: มิ+รัน+ตี, th.wiktionary rev 4615539	มิ(สามัญ)-รัน-ตี
+มิราจ	read	mi4.raːt2	letters: tone of มิ(สามัญ)	มิ(สามัญ)-หฺราด
+มิราเคิล	read	mi4.raː1.kʰɤːn1	letters: tone of มิ(สามัญ)	มิ(สามัญ)-รา-เคิน
+มิราเคิลแกรนด์	drop		letters: มิราเคิล+แกรนด์	มิ(สามัญ)-รา-เคิน-แกน
+มิรู้วาย	drop		tltk: มิ+รู้+วาย	มิ(สามัญ)-รู้-วาย
+มิลักขะ	drop		tltk: มิ+ลักขะ	มิ(สามัญ)-ลัก-ขะ
+มิลักขู	drop		tltk: มิ+ลัก+ขู	มิ(สามัญ)-ลัก-ขู
+มิลาต	read	mi4.laːt2	letters: tone of มิ(สามัญ)	มิ(สามัญ)-หฺลาด
+มิวสิค	read	miw1.sik2	letters: tone of ซิก	มิว-ซิก
+มิสก	read	mi4.sok2	letters: tone of มิ(สามัญ)	มิ(สามัญ)-สก
+มิสกวัน	read	mit4.sa2.ka2.wan1	hand: class	มิด-สะ-กฺวัน
+มิสซูรี	drop		tltk: มิส+ซู+รี	มิด-ซู-รี่
+มิเชล	read	mi4.tɕʰeːn1	letters: tone of มิ(สามัญ)	มิ(สามัญ)-เชน
+มิเช่นนั้น	drop		tltk: มิ+เช่นนั้น	มิ(สามัญ)-เช่น-นั้น
+มิเนโซต้า	read	mi4.neː1.soː1.taː3	letters: tone of มิ(สามัญ)	มิ(สามัญ)-เน-โซ-ต้า
+มิโด้	read	mi4.doː3	letters: tone of มิ(สามัญ)	มิ(สามัญ)-โด้
+มิไย	drop		tltk: มิ+ไย	มิ(สามัญ)-ไย
+มืดสนิท	drop		tltk: มืด+สนิท	มืด-สะ-นิด
+มุขตลก	drop		tltk: มุข+ตลก	มุก-ตะ-ลก
+มุขย	read	muk4.kʰa2.ja4	letters: tone of คะ	มุก-คะ-ยะ
+มุขเด็จ	read	muk4.kʰa2.det2	wikt: th.wiktionary rev 5109677	มุก-เด็ด
+มุคระ	read	muk4.kʰa4.ra4	wikt: th.wiktionary rev 4615546	มุก-คฺระ
+มุฐิ	read	mut4.tʰi2	wikt: th.wiktionary rev 5759145	มุ-ถิ
+มุตฆาต	read	mut4.ta2.kʰaːt3	hand: RID มุดตะ-, class	มุด-ตะ-ขาด
+มุทคระ	read	mut4.kʰa4.ra4	wikt: th.wiktionary rev 4615547	มุด-คฺระ
+มุรธาภิเษก	read	mu4.ra4.tʰaː1.pʰi4.seːk2	wikt: th.wiktionary rev 4918419	มุน-ทา-พิ-เสก
+มุลุต	drop		wikt: มุ+ลุต, th.wiktionary rev 1774964	มุ(สามัญ)-ลุด
+มุลู	read	mu4.luː1	letters: tone of มุ(สามัญ)	มุ(สามัญ)-ลู
+มุสละ	drop		tltk: มุ+สละ	มุด-สะ-ละ
+มุสะ	drop		tltk: มุ+สะ	มุ(สามัญ)-สะ
+มุสาวาท	drop		tltk: มุสา+วาท	มุ(สามัญ)-สา-วาด
+มุสิก	read	mu4.sik2	wikt: th.wiktionary rev 2020451	มุ(สามัญ)-สิก
+มุหน่าย	drop		tltk: มุ+หน่าย	หฺมุ-หฺน่าย
+มุหุต	drop		letters: มุ+หุต	มุ(สามัญ)-หุด
+มุฮัมหมัด	drop		tltk: มุ+ฮัม+หมัด	มุ(สามัญ)-ฮำ-หฺมัด
+มุโขโลกนะ	read	mu4.kʰoː5.loː1.ka2.na4	hand: as อาโลกนะ	มุ(สามัญ)-โข-โลก-นะ
+มุ่งมาตร	drop		tltk: มุ่ง+มาตร	มุ่ง-หฺมาด
+มูกหลวง	drop		tltk: มูก+หลวง	หฺมูก-หฺลวง
+มูกเลือด	drop		tltk: มูก+เลือด	หฺมูก-เลือด
+มูสัง	read	muː1.saŋ5	letters: tone of ซัง	มู-ซัง
+มูสิกทันต์	read	muː1.si2.ka2.tʰan1	wikt: th.wiktionary rev 1510777	มู-สิก-ทัน
+มโนสาเร่	drop		wikt: มโน+สา+เร่, th.wiktionary rev 4733259	มะ-โน-ซา-เร่
+มโนหระ	read	ma4.noː1.ha2.ra4	wikt: th.wiktionary rev 4840118	มะ-โน-หอน
+มโหรสพ	read	ma4.hoː5.ra4.sop2	wikt: th.wiktionary rev 5031577	มะ-โฮ-ระ-สบ
+มโหระทึก	read	ma4.hoː5.ra4.tʰɯk4	wikt: th.wiktionary rev 5653178	มะ-โฮ-ระ-ทึก
+ม่อยกระรอก	drop		tltk: ม่อย+กระรอก	ม่อย-กฺระ-ร้อก
+ยกโขยง	drop		tltk: ยก+โขยง	ยก-ขะ-โยง
+ยถากรรม	read	ja4.tʰaː5.kam1	wikt: th.wiktionary rev 5647657	ยะ-ทา-กำ
+ยมกปาฏิหาริย์	drop		tltk: ยมก+ปาฏิหาริย์	ยะ-มก-ป่า-ติ-หาน
+ยะยอบ	drop		tltk: ยะ+ยอบ	ยะ-หฺยอบ
+ยะเยือก	drop		tltk: ยะ+เยือก	ยะ-เหฺยือก
+ยัชโญปวีต	read	jat4.joː1.pa2.wiːt3	wikt: th.wiktionary rev 1899615	ยัด-โย-ปะ-หฺวีด
+ยัญกรรม	read	jan1.ja4.kam1	hand: as ยัญพิธี	ยัน-ยำ-กำ
+ยัญพิธี	read	jan1.ja4.pʰi4.tʰiː1	wikt: th.wiktionary rev 1379261	ยัน-พิ-ที
+ยัฐิ	read	jat4.tʰi2	wikt: th.wiktionary rev 3764900	ยัด-ทิ
+ยับยาบ	drop		tltk: ยับ+ยาบ	ยับ-หฺยาบ
+ยากี้	drop		tltk: ยา+กี้	ยา-กี๊
+ยาคุมกำเนิด	drop		tltk: ยา+คุมกำเนิด	ยา-คุม-กำ-เนิด
+ยามาฮ่า	drop		tltk: ยา+มา+ฮ่า	ยา-มา-ห่า
+ยาวกาลิก	read	jaː1.wa4.kaː1.lik4	wikt: th.wiktionary rev 1642917	ยาว-กา-ลิก
+ยาอุทัย	drop		tltk: ยา+อุทัย	ยา-อุ๊-ไท
+ยิฏฐะ	read	jit4.tʰa2	letters: tone of ทะ	ยิด-ทะ
+ยินมลาก	drop		tltk: ยิน+มลาก	ยิน-มะ-หฺลาก
+ยี่โถฝรั่ง	drop		tltk: ยี่โถ+ฝรั่ง	ยี่-โถ-ฝะ-รั่ง
+ยุคทมิฬ	drop		tltk: ยุค+ทมิฬ	ยุก-ทะ(สามัญ)-มิน
+ยุคันตวาต	drop		tltk: ยุคันต+วาต	ยุ-คัน-ตะ-หฺวาด
+ยุโรปตะวันตก	drop		tltk: ยุโรป+ตะวันตก	ยุ-โหฺรบ-ตะ-วัน-ตก
+ยูกันดา	drop		tltk: ยู+กัน+ดา	ยู-กัน-ด้า
+ยูพีเอส	drop		tltk: ยู+พี+เอส	ยู-พี-เอส(สามัญ)
+ยูอาร์เอส	drop		tltk: ยู+อาร์+เอส	ยู-อา-เอส(สามัญ)
+ยูเอสเอ	drop		wikt: ยู+เอส+เอ, th.wiktionary rev 1647325	ยู-เอส(สามัญ)-เอ
+ยูเอสโอเพ่น	drop		tltk: ยู+เอส+โอเพ่น	ยู-เอส(สามัญ)-โอ-เพ่น
+ยูโทเปีย	drop		wikt: ยู+โท+เปีย, th.wiktionary rev 5713846	ยู-โท-ปี-ยา
+ย่อหย่อน	drop		wikt: ย่อ+หย่อน, th.wiktionary rev 1521750	ย่อ-ย่อน
+ย่อเข่า	drop		tltk: ย่อ+เข่า	ย่อ-เค่า
+ย่อเหลี่ยม	drop		tltk: ย่อ+เหลี่ยม	ย่อ-เลี่ยม
+ย่ำสนธยา	drop		tltk: ย่ำ+สนธยา	ย่ำ-สน-ถะ-ยา
+รชนิ	read	rat4.tɕʰa4.ni4	letters: tone of หฺนิ	รัด-ชะ-หฺนิ
+รชนีกร	read	ra4.tɕʰa4.niː1.kɔːn1	wikt: th.wiktionary rev 5034021	รัด-ชะ-นี-กอน
+รตนะ	read	ra4.ta2.na4	wikt: th.wiktionary rev 1883475	รัด-ตะ-นะ
+รถคฤห	read	rot4.kʰa4.rɯ4.ha2	letters: tone of รึ(สามัญ)	รด-คะ-รึ(สามัญ)-หะ
+รถนาค	drop		tltk: รถ+นาค	รด-น้าก
+รถบุปผชาติ	drop		tltk: รถ+บุปผ+ชาติ	รด-บุบ-พะ-ชาด
+รถานึก	read	ra4.tʰaː5.nɯk4	letters: tone of ทา	ระ-ทา-นึก
+รทนะ	read	ra4.tʰa4.na4	hand: class	รด-ทะ-หฺนะ
+รนด	read	ra4.not4	wikt: th.wiktionary rev 1379934	รน-หฺนะ-ดะ
+รสสุคนธ์	drop		tltk: รส+สุคนธ์	รด-ซุ-คน
+รหัท	read	ra4.hat2	letters: tone of ฮัด	ระ-ฮัด
+รอนนาเมตร	drop		tltk: รอนนา+เมตร	ร็อน-นา-เหฺมด
+ระยาบ	drop		tltk: ระ+ยาบ	ระ-หฺยาบ
+ระลอกคลื่น	drop		tltk: ระลอก+คลื่น	ระ-หฺลอก-คฺลื่น
+ระวาดระไว	drop		tltk: ระ+วาด+ระไว	ระ-หฺวาด-ระ-ไว
+ระเนนระนาด	drop		tltk: ระเนน+ระนาด	ระ-เนน-ระ-น้าด
+รักษาเหลี่ยม	drop		tltk: รักษา+เหลี่ยม	รัก-สา-เลี่ยม
+รังงอบ	drop		tltk: รัง+งอบ	รัง-หฺงอบ
+รังสฤษฏ์	drop		wikt: รัง+สฤษฏ์, th.wiktionary rev 1358842	รัง-สะ-ริด
+รังเรข	read	raŋ1.reːk3	wikt: th.wiktionary rev 4586994	รัง-เหฺรก
+รังแรก	drop		tltk: รัง+แรก	รัง-แร้ก
+รัชกะ	read	rat4.tɕʰa4.ka2	letters: tone of ฉะ	รัด-ฉะ-กะ
+รัชฎาภิเษก	read	rat4.tɕʰa4.daː1.pʰi4.seːk2	wikt: th.wiktionary rev 1511096	รัด-ฉะ-ดา-พิ-เสก
+รัฏฐาธิปัตย์	read	rat4.tʰaː5.tʰi4.pat2	wikt: th.wiktionary rev 5631273	รัด-ทา-ทิ-ปัด
+รัฏฐาธิปไตย	read	rat4.tʰaː5.tʰi4.pa2.taj1	wikt: th.wiktionary rev 1380301	รัด-ทา-ทิบ-ปะ-ไต
+รัสสระ	read	ras4.sa2.sa2.ra2	wikt: th.wiktionary rev 5760065	รัด-สะ-หฺระ
+ราคาค่างวด	drop		tltk: ราคา+ค่า+งวด	รา-คา-ค่า-ง้วด
+ราชทินนาม	read	raːt3.tɕʰa4.tʰin1.na4.naːm1	wikt: th.wiktionary rev 1510111	ราด-ชะ-ทิน-นา-มา
+ราชทูต	read	raːt3.tɕʰa4.tʰuːt3	letters: tone of ถูด	ราด-ชะ-ถูด
+ราชสูยะ	read	raːt3.tɕʰa4.suː5.ja4	letters: tone of ซู	ราด-ชะ-ซู-ยะ
+ราต	read	raːt3	wikt: th.wiktionary rev 1641692	หฺราด
+รามัญนิกาย	read	raː1.man1.ja4.ni4.kaːj1	wikt: th.wiktionary rev 1380569	รา-มัน-นิ-กาย
+ราศีเมษ	drop		tltk: ราศี+เมษ	รา-สี-เหฺมด
+ราษตรี	read	raːt3.sa2.triː1	wikt: th.wiktionary rev 1522027	หฺราด-ตฺรี
+ราโชปถัมภ์	read	raː1.tɕʰoː1.pa2.tʰam5	wikt: th.wiktionary rev 1774383	รา-โฉบ-ทำ
+ราโชวาท	read	raː1.tɕʰoː1.waːt3	wikt: th.wiktionary rev 1380598	รา-โช-ว้าด
+รำเขนง	drop		tltk: รำ+เขนง	รำ-ขะ-โนง
+ริมตลิ่ง	drop		tltk: ริม+ตลิ่ง	ริม-ตะ-ลิ่ง
+รีเนียม	drop		tltk: รี+เนียม	รี-เนี่ยม
+รีแบรนด์	drop		hand: รี+แบรนด์	รี-แบน
+รุหาญ	drop		tltk: รุ+หาญ	รุ-ฮาน
+รูปสามเหลี่ยมด้านเท่า	drop		tltk: รูป+สามเหลี่ยมด้านเท่า	รูบ-สาม-เลี่ยม-ด้าน-เท่า
+รูปสามเหลี่ยมด้านไม่เท่า	drop		tltk: รูป+สามเหลี่ยมด้านไม่เท่า	รูบ-สาม-เลี่ยม-ด้าน-ไม่-เท่า
+รูปสี่เหลี่ยมคางหมู	drop		tltk: รูป+สี่เหลี่ยมคางหมู	รูบ-ซี่-เลี่ยม-คาง-หฺมู
+รูปสี่เหลี่ยมด้านไม่เท่า	drop		tltk: รูป+สี่เหลี่ยมด้านไม่เท่า	รูบ-ซี่-เลี่ยม-ด้าน-ไม่-เท่า
+รูปสี่เหลี่ยมผืนผ้า	drop		tltk: รูป+สี่เหลี่ยมผืนผ้า	รูบ-ซี่-เลี่ยม-ผืน-พ่า
+รูปหกเหลี่ยม	drop		tltk: รูป+หกเหลี่ยม	รูบ-หก-เลี่ยม
+รูปิยะ	drop		tltk: รู+ปิยะ	รู-ปิ-หฺยะ
+รู้หาญรู้ขลาด	drop		wikt: รู้+หาญ+รู้+ขลาด, th.wiktionary rev 1380753	รู้-หาน-รู้-ขะ-หฺลาด
+ฤกษ์บน	drop		tltk: ฤกษ์+บน	เหฺริก-บน
+ฤกษ์พานาที	drop		wikt: ฤกษ์+พา+นาที, th.wiktionary rev 2192518	เหฺริก-พา-นา-ที
+ฤกษ์ล่าง	drop		tltk: ฤกษ์+ล่าง	เหฺริก-ล่าง
+ฤคเวท	read	rɯk4.kʰa4.weːt3	wikt: th.wiktionary rev 5724304	ริก-คะ-เวด
+ฤษภ	read	rɯ4.sop2	letters: tone of ซบ	รึ-ซบ
+ฤษยา	read	rit4.sa2.jaː5	wikt: th.wiktionary rev 5629557	ริด-สะ-ยา
+ลฆุ	read	la4.kʰu4	letters: tone of ขุ	ละ-ขุ
+ลฆุจิต	drop		tltk: ลฆุ+จิต	ละ-ขุ-จิด
+ลฆุภาพ	drop		tltk: ลฆุ+ภาพ	ละ-ขุ-พาบ
+ลฆุโภชน์	read	la4.kʰu4.pʰoːt3	letters: tone of ขุ	ละ-ขุ-โพด
+ลฐิกา	read	lat4.tʰi2.kaː1	wikt: th.wiktionary rev 4615607	ละ-ทิ-กา
+ลบศักราช	drop		tltk: ลบ+ศักราช	ลบ-สัก-กะ-ราด
+ลมสลาตัน	drop		tltk: ลม+สลาตัน	ลม-สะ-ลา-ตัน
+ลมสว้าน	drop		letters: ลม+สว้าน	ลม-ซะ-ว้าน
+ลลาฏ	read	la4.laːt3	wikt: th.wiktionary rev 1649497	ละ-หฺลาด
+ลวกปาก	drop		tltk: ลวก+ปาก	ล้วด-ปาก
+ลวดดอกไม้ไหว	drop		tltk: ลวด+ดอกไม้ไหว	ล้วด-ดอก-ไม้-ไหฺว
+ลวดบัว	drop		tltk: ลวด+บัว	ล้วด-บัว
+ลวดสปริง	drop		tltk: ลวด+สปริง	ล้วด-สะ-ปฺริง
+ลวดหนัง	drop		tltk: ลวด+หนัง	ล้วด-หฺนัง
+ลอกท้องร่อง	drop		tltk: ลอก+ท้องร่อง	ล้อก-ท้อง-ร่อง
+ลอกลาย	drop		tltk: ลอก+ลาย	ล้อก-ลาย
+ลอกเปลือก	drop		tltk: ลอก+เปลือก	ล้อก-เปฺลือก
+ลอกเลน	drop		tltk: ลอก+เลน	ล้อก-เลน
+ลอกเลียนแบบ	drop		tltk: ลอกเลียน+แบบ	ล้อก-เลียน-แบบ
+ลอกแลก	drop		tltk: ลอก+แลก	ล้อก-แลก
+ลอบกัด	drop		tltk: ลอบ+กัด	ล้อบ-กัด
+ลอบฆ่า	drop		tltk: ลอบ+ฆ่า	ล้อบ-ค่า
+ลอบทำร้าย	drop		tltk: ลอบ+ทำร้าย	ล้อบ-ทำ-ร้าย
+ลอบฟัง	drop		tltk: ลอบ+ฟัง	ล้อบ-ฟัง
+ลอบมอง	drop		tltk: ลอบ+มอง	ล้อบ-มอง
+ลอบหนี	drop		tltk: ลอบ+หนี	ล้อบ-หฺนี
+ลอยฟ่อง	drop		tltk: ลอย+ฟ่อง	ลอย-ฝ่อง
+ลอยเมฆ	drop		tltk: ลอย+เมฆ	ลอย-เม้ก
+ละอง	drop		wikt: ละ+อง, th.wiktionary rev 1549837	ละ-อ็อง
+ละองละมั่ง	drop		wikt: ละ+อง+ละมั่ง, th.wiktionary rev 1549835	ละ-อ็อง-ละ-มั่ง
+ละเอียดละออ	read	la4.ʔiat2.la4.ʔɔː1	wikt: th.wiktionary rev 5629085	ละ-เอี้ยด-ละ-ออ
+ลัญฉกร	read	lan1.tɕʰa2.kɔːn1	wikt: th.wiktionary rev 1775171	ลั้น-ฉะ-กอน
+ลัฐิ	read	lat4.tʰi2	wikt: th.wiktionary rev 4615604	ลัด-ทิ
+ลัฐิกา	drop		letters: ลัฐิ+กา	ลัด-ทิ-กา
+ลัมโบกินี	read	lam1.boː1.ki2.niː1	letters: tone of กิ(สามัญ)	ลำ-โบ-กิ(สามัญ)-นี
+ลัมโบร์กินี	read	lam1.bɔː1.ki2.niː1	letters: tone of กิ(สามัญ)	ลำ-บอ-กิ(สามัญ)-นี
+ลากข้าง	drop		wikt: ลาก+ข้าง, th.wiktionary rev 2189168	ล้าก-ค่าง
+ลาดทวีป	drop		tltk: ลาด+ทวีป	ลาด-ทะ-วี้บ
+ลาผนวช	drop		tltk: ลา+ผนวช	ลา-ผะ-น้วด
+ลาภงอก	drop		wikt: ลาภ+งอก, th.wiktionary rev 1766810	ลาบ-หฺงอก
+ลาสนะ	drop		wikt: ลา+สนะ, th.wiktionary rev 1754312	ลาด-สะ-หฺนะ
+ลำบุ	drop		tltk: ลำ+บุ	ลำ-บุ๊
+ลิงแสม	drop		tltk: ลิง+แสม	ลิง-สะ-แม
+ลิ้นตวัดถึงใบหู	drop		tltk: ลิ้น+ตวัด+ถึง+ใบ+หู	ลิ้น-ตะ-วัด-ถึง-ไบ-หู
+ลีฬหา	read	liːn1.haː5	wikt: th.wiktionary rev 3430897	ลี-ละ-หา
+ลืด	read	lɯːt3	wikt: th.wiktionary rev 1895737	ลื้ด
+ลืบ	read	lɯːp3	wikt: th.wiktionary rev 2691304	ลื้บ
+ลืมสนิท	drop		tltk: ลืม+สนิท	ลืม-สะ-นิด
+ลุลาย	drop		tltk: ลุ+ลาย	ลุ(สามัญ)-ลาย
+ลุโสดา	drop		tltk: ลุ+โสดา	ลุ-โส่-ดา
+ลูกกัลปพฤกษ์	drop		tltk: ลูก+กัลปพฤกษ์	ลูก-กัน-หฺละ-ปะ-ปฺรึก
+ลูกขุนพลอยพยัก	drop		tltk: ลูกขุน+พลอย+พยัก	ลูก-ขุ่น-พฺลอย-พะ-ยัก
+ลูกขุนศาลหลวง	drop		tltk: ลูกขุน+ศาลหลวง	ลูก-ขุ่น-สาน-หฺลวง
+ลูกขุนศาลา	drop		tltk: ลูกขุน+ศาลา	ลูก-ขุ่น-สา-ลา
+ล็อกเลข	drop		tltk: ล็อก+เลข	ล็อก-เหฺลก
+ล้างาด	read	laː4.ŋaːt3	wikt: th.wiktionary rev 1883678	ล้า-หฺงาด
+ล้ำสมัย	drop		tltk: ล้ำ+สมัย	ล้ำ-สะ-ไม
+วรูถะ	read	wa4.ruː1.tʰa2	letters: tone of ทะ	วะ-รู-ทะ
+วฤษภ	read	wrɯ4.sop2	wikt: th.wiktionary rev 1644940	วะ-รึด-ซบ
+วสุนธรา	read	wa4.sun5.tʰa4.raː1	letters: tone of ซุน	วะ-ซุน-ทะ-รา
+วอล์กแมน	drop		tltk: วอล์ก+แมน	ว้อก-แมน
+วัคคิยะ	read	wak4.ki4.ja4	letters: tone of หฺยะ	วัก-กิ๊-หฺยะ
+วัชรธาตุมณฑล	drop		letters: วัชร+ธาตุ+มณฑล	วัด-ชะ-ระ-ถาด-มน-ทน
+วัชราสน์	read	wat4.tɕʰa4.raːt3	wikt: th.wiktionary rev 2187405	วัด-ชะ-หฺราด
+วัฏจักร	read	wat4.ta2.tɕak2	wikt: th.wiktionary rev 1522407	วัด-จัก
+วัฏสงสาร	read	wat4.ta2.soŋ5.saːn5	wikt: th.wiktionary rev 1505270	วัด-สง-สาน
+วัดประชานาถ	drop		tltk: วัด+ประชานาถ	วัด-ปฺระ-ชา-หฺนาด
+วัดราษฎร์	drop		wikt: วัด+ราษฎร์, th.wiktionary rev 2764210	วัด-ร้าด
+วัดโพธิ์โชติการาม	drop		letters: วัด+โพธิ์โชติการาม	วัด-โพ-โฉด-ติ-กา-ราม
+วัตถุเคมี	drop		tltk: วัตถุ+เคมี	หฺวัด-ถุ-เค-มี
+วันมหิดล	drop		tltk: วัน+มหิดล	วัน-มะ-ฮิ(จัตวา)-ดน
+วับวาบ	drop		wikt: วับ+วาบ, th.wiktionary rev 1883769	วับ-หฺวาบ
+วับแวบ	drop		wikt: วับ+แวบ, th.wiktionary rev 5449863	วับ-แหฺวบ
+วัยวุฒิ	read	waj1.ja4.wut4.tʰi4	wikt: th.wiktionary rev 1653630	ไว-วุด-ทิ
+วัสนะ	read	wat4.sa2.na4	hand: RID	วัด-สะ-หฺนะ
+วัสสานะ	drop		tltk: วัสสา+นะ	วัด-ซา-นะ
+วากรา	read	waːk3.ka2.raː1	wikt: th.wiktionary rev 3430526	วา-กฺรา
+วานรนิวาส	read	waː1.nɔːn1.ni4.waːt3	wikt: th.wiktionary rev 1382324	วา-นะ-ระ-นิ-วาด
+วายสะ	read	waː1.ja4.sa2	wikt: th.wiktionary rev 1643005	วาย-สะ
+วารุณี	read	waː1.ru4.niː1	letters: tone of รุ(สามัญ)	วา-รุ(สามัญ)-นี
+วาสพ	read	waːt4.sop2	letters: tone of ซบ	ว้าด-ซบ
+วาสุเทพ	drop		tltk: วา+สุเทพ	วา-ซุ-เทบ
+วิกขัมภนะ	read	wik4.kʰam5.pʰa4.na4	wikt: th.wiktionary rev 1382383	วิก-คำ-พะ-นะ
+วิกขัมภ์	read	wik4.kʰam5	letters: tone of คำ	วิก-คำ
+วิกาลโภชน์	read	wi4.kaːn1.la4.pʰoːt3	wikt: th.wiktionary rev 4734013	วิ-กาน-โพด
+วิจฉิกะ	read	wit4.tɕʰik2.ka2	letters: tone of ชิก	วิด-ชิก-กะ
+วิญญูภาพ	drop		wikt: วิญญู+ภาพ, th.wiktionary rev 5760495	วิ้น-ยู-พาบ
+วิธวา	read	wi4.tʰa4.waː1	wikt: th.wiktionary rev 4587007	วิด-ทะ-วา
+วิประโยค	read	wi4.pra2.joːk3	wikt: th.wiktionary rev 1642374	วิบ-ปฺระ-โหฺยก
+วิภัตติ	read	wi4.pʰat4	wikt: th.wiktionary rev 1896211	วิ-พัด-ติ
+วิมลาก	drop		tltk: วิ+มลาก	วิ-มะ-หฺลาก
+วิศวกรช่างกล	drop		tltk: วิศวกร+ช่างกล	วิ-สะ-หฺวะ-กอน-ช่าง-กน
+วิศวกรรมบัณฑิต	drop		tltk: วิศวกรรม+บัณฑิต	วิ-สะ-หฺวะ-กำ-บัน-ดิด
+วิศวกรรมอุตสาหการ	drop		tltk: วิศวกรรม+อุตสาห+การ	วิ-สะ-หฺวะ-กำ-อุด-สะ-หา-กาน
+วิศวกรรมเคมี	drop		tltk: วิศวกรรม+เคมี	วิ-สะ-หฺวะ-กำ-เค-มี
+วิศวกรรมไฟฟ้า	drop		tltk: วิศวกรรม+ไฟฟ้า	วิ-สะ-หฺวะ-กำ-ไฟ-ฟ้า
+วิศวกรอุตสาหการ	drop		tltk: วิศวกร+อุตสาห+การ	วิ-สะ-หฺวะ-กอน-อุด-สะ-หา-กาน
+วิศวกรโยธา	drop		tltk: วิศวกร+โยธา	วิ-สะ-หฺวะ-กอน-โย-ทา
+วิศวกรไฟฟ้า	drop		tltk: วิศวกร+ไฟฟ้า	วิ-สะ-หฺวะ-กอน-ไฟ-ฟ้า
+วิศวเคมี	drop		tltk: วิศว+เคมี	วิ-สะ-หฺวะ-เค-มี
+วิษุวัต	read	wi4.su2.wat4	wikt: th.wiktionary rev 5760922	วิด-สุ-วัด
+วิโรจ	drop		tltk: วิ+โรจ	วิ-โหฺรด
+วิโรฒ	read	wi4.roːt3	wikt: th.wiktionary rev 1644834	วิ-โหฺรด
+วิโอลา	drop		tltk: วิ+โอ+ลา	วิ-โอ-ล่า
+วีเอสโอ	drop		tltk: วี+เอส+โอ	วี-เอส-โอ
+วุฐิ	read	wut4.tʰi2	wikt: th.wiktionary rev 3318822	วุด-ทิ
+ว่อกแว่ก	read	wɔk3.wɛk3	wikt: th.wiktionary rev 1522394	หฺว็อก-แหฺว็ก
+ว่านกีบแรด	drop		tltk: ว่าน+กีบแรด	ว่าน-กีบ-แร้ด
+ว่านมหาเมฆ	drop		tltk: ว่าน+มหาเมฆ	ว่าน-มะ-หา-เม้ก
+ศกละ	read	sa2.ka2.la4	wikt: th.wiktionary rev 1643871	สก-ละ
+ศตปที	read	sa2.ta2.pa2.tʰiː1	wikt: th.wiktionary rev 1382673	สะ-ตะ-ปะ-ตี
+ศตัฆนี	read	sa2.tak2.kʰa4.niː1	wikt: th.wiktionary rev 1643878	สะ-ตัก-ขะ-นี
+ศยนะ	read	sa2.ja4.na4	wikt: th.wiktionary rev 1382702	สะ-ยะ-หฺนะ
+ศยาม	read	sa2.jaːm5	wikt: th.wiktionary rev 5629576	สะ-ยาม
+ศราทธพรต	read	saːt2.tʰa4.pʰrot4	wikt: th.wiktionary rev 5728893	สาด-ทะ-ผฺรด
+ศรีสังคีต	drop		tltk: ศรี+สังคีต	สี-สัง-คี้ด
+ศฤงคารรส	drop		tltk: ศฤงคาร+รส	สะ-ริง-คาน-รด
+ศฤงค์	read	sriŋ5	wikt: th.wiktionary rev 5753112	สะ-ริง
+ศศธร	read	sa2.sa2.tʰɔːn1	wikt: th.wiktionary rev 2187416	สะ-สด-ทอน
+ศศพินทุ์	read	sa2.sa2.pʰin1	wikt: th.wiktionary rev 2187417	สะ-สด-พิน
+ศศลักษณ์	read	sa2.sa2.lak4	wikt: th.wiktionary rev 2187418	สะ-สด-ลัก
+ศักยะ	read	sak2.ka2.ja4	wikt: th.wiktionary rev 1645921	สัก-หฺยะ
+ศัพท์เทคนิคเฉพาะ	drop		tltk: ศัพท์+เทคนิค+เฉพาะ	สับ-เท้ก-นิก-ฉะ-เพาะ
+ศัลกะ	read	san5.la4.ka2	wikt: th.wiktionary rev 1642440	สัน-กะ-กะ
+ศัลยกรรมตกแต่ง	drop		tltk: ศัลยกรรม+ตกแต่ง	สัน-หฺยะ-กำ-ตก-แต่ง
+ศากยมุนี	read	saːk2.ka2.ja4.mu4.niː1	hand: RID ศากยะ	สาก-หฺยะ-มุ-นี
+ศากยะ	read	saːk2.ka2.ja4	hand: RID	สาก-หฺยะ
+ศาฐยะ	read	saː5.tʰa2.ja4	wikt: th.wiktionary rev 1644932	สาด-ถะ-หฺยะ
+ศาปมุกติ์	read	saː5.pa2.muk4	wikt: th.wiktionary rev 1769138	สาบ-ปะ-มุก
+ศารทวิษุวัต	read	saː5.ra4.tʰa4.wi4.su2.wat4	wikt: th.wiktionary rev 5760924	สาด-วิ-สุ-วัด
+ศาลาฉทาน	read	saː5.laː1.tɕʰa2.tʰaːn1	letters: tone of ชะ	สา-ลา-ชะ-ทาน
+ศาลาลูกขุนใน	drop		tltk: ศาลาลูกขุน+ใน	สา-ลา-หฺลูก-ขุน-ไน
+ศาลาสรง	drop		tltk: ศาลา+สรง	สา-ลา-ซง
+ศาสก	read	saː5.sok2	wikt: th.wiktionary rev 1646846	สาด-สะ-กอน
+ศาสนิกชน	read	saːt2.sa2.nik4.ka2.tɕʰon1	wikt: th.wiktionary rev 4933573	สา-สะ-นิก-กะ-ชน
+ศาสนูปถัมภก	read	saː5.sa2.nuː1.pa2.tʰam5.pʰok4	wikt: th.wiktionary rev 1382870	สาด-สะ-นู-ปะ-ทำ-พก
+ศิลปะร่วมสมัย	drop		tltk: ศิลปะ+ร่วม+สมัย	สิน-ละ-ปะ-ร่วม-สะ-ไม
+ศิลปะสถาปัตยกรรม	drop		tltk: ศิลปะ+สถาปัตยกรรม	สิน-ละ-ปะ-สะ-ถา-ปัด-ตะ-หฺยะ-กำ
+ศิลาปากนก	drop		tltk: ศิลา+ปากนก	สิ-หฺลา-ปาก-นก
+ศีขร	read	siː5.kʰɔːn5	letters: tone of คอน	สี-คอน
+ศีลมหาสนิท	drop		tltk: ศีล+มหา+สนิท	สีน-มะ-หา-สะ-นิด
+ศุขัง	read	su2.kʰaŋ5	letters: tone of คัง	สุ-คัง
+ศูกร	read	suː5.kɔːn1	wikt: th.wiktionary rev 1883861	สูก-กอน
+ศูนย์การผลิต	drop		tltk: ศูนย์+การ+ผลิต	สูน-กาน-ผะ-ลิด
+ศูนย์เฉพาะกิจ	drop		tltk: ศูนย์+เฉพาะกิจ	สูน-ฉะ-เผาะ-กิด
+ศูละ	read	suː5.la4	letters: tone of ซู	ซู-ละ
+ศูลิน	read	suː5.lin1	letters: tone of ซู	ซู-ลิน
+ษัฏกะ	read	sat2.ta2.ka2	wikt: th.wiktionary rev 1639035	สัด-กะ-กะ
+ษัษฏี	read	sat2.sa2.tiː1	wikt: th.wiktionary rev 1643866	สัด-ตี
+สกฏภาระ	read	sa2.ka2.ta2.pʰaː1.ra4	wikt: th.wiktionary rev 5725802	สะ-กด-พา-ระ
+สกฏะ	read	sa2.ka2.ta2	wikt: th.wiktionary rev 5725797	สะ-กด-ตะ
+สก็อตเทป	drop		tltk: สก็อต+เทป	สะ-ก็อด-เทบ
+สคริปท์	read	sa2.kʰrip4	letters: tone of ขฺริบ	สะ-ขฺริบ
+สง่าผ่าเผย	drop		wikt: สง่า+ผ่าเผย, th.wiktionary rev 2020920	สะ-ง่า-พ่า-เผย
+สง่าราศี	drop		wikt: สง่า+ราศี, th.wiktionary rev 1631581	สะ-ง่า-รา-สี
+สถลมารค	read	sa2.tʰon5.la4.maːk3	wikt: th.wiktionary rev 1383207	สะ-ถน-ละ-ม้าก
+สถาล	read	sa2.tʰaːn5	letters: tone of ทาน	สะ-ทาน
+สนวน	read	sa2.nuan5	hand: RID	สะ-นวน
+สนอกสนใจ	read	sa2.nɔːk2.son5.tɕaj1	hand: สนอก+สนใจ	สะ-หฺนอก-สะ-ไน
+สนองไข	drop		wikt: สนอง+ไข, th.wiktionary rev 1383253	สะ-นอง-ไข
+สนองได	drop		wikt: สนอง+ได, th.wiktionary rev 1383255	สะ-นอง-ได
+สนอม	read	sa2.nɔːm5	hand: RID	สะ-นอม
+สนัด	read	sa2.nat2	wikt: th.wiktionary rev 1509880	สะ-นัด
+สนัดใจ	drop		tltk: สนัด+ใจ	สะ-นัด-ไจ
+สนับงา	drop		tltk: สนับ+งา	สะ-นับ-งา
+สนับทึบ	drop		tltk: สนับ+ทึบ	สะ-นับ-ทึ่บ
+สนับนิ้ว	drop		tltk: สนับ+นิ้ว	สะ-นับ-นิ้ว
+สนับนิ้วมือ	drop		tltk: สนับ+นิ้ว+มือ	สะ-นับ-นิ้ว-มือ
+สนับมือ	drop		tltk: สนับ+มือ	สะ-นับ-มือ
+สนับเข่า	drop		tltk: สนับ+เข่า	สะ-นับ-เข่า
+สนับเพลา	drop		wikt: สนับ+เพลา, th.wiktionary rev 1614443	สะ-นับ-เพฺลา
+สนับแข้ง	drop		tltk: สนับ+แข้ง	สะ-นับ-แค่ง
+สนามกอล์ฟ	drop		tltk: สนาม+กอล์ฟ	สะ-หฺนาม-กอฟ(สามัญ)
+สนิทสนม	drop		wikt: สนิท+สนม, th.wiktionary rev 1580790	สะ-นิด-สะ-หฺนม
+สผ	read	sɔː5.pʰɔː5	letters: tone of พอ	สอ-พอ
+สพาบ	read	sa2.pʰaːp3	letters: tone of ผาบ	สะ-ผาบ
+สมญา	read	som5.jaː1	wikt: th.wiktionary rev 1898833	สม-ยะ(สามัญ)-นา
+สมญานาม	drop		wikt: สมญา+นาม, th.wiktionary rev 1898831	สม-ยะ(สามัญ)-นา-นาม
+สมณบริขาร	drop		wikt: สมณ+บริขาร, th.wiktionary rev 1657358	สะ-มะ(สามัญ)-นะ-บอ-ริ(สามัญ)-ขาน
+สมณพราหมณ์	drop		tltk: สมณ+พราหมณ์	สะ-มะ(สามัญ)-นะ-พฺราม
+สมณสาสน์	drop		wikt: สมณ+สาสน์, th.wiktionary rev 1657353	สะ-มะ(สามัญ)-นะ-สาน
+สมณเจ้า	drop		tltk: สมณ+เจ้า	สะ-มะ(สามัญ)-นะ-เจ้า
+สมณเพศ	drop		wikt: สมณ+เพศ, th.wiktionary rev 1514779	สะ-มะ(สามัญ)-นะ-เพด
+สมณโวหาร	drop		wikt: สมณ+โวหาร, th.wiktionary rev 1657352	สะ-มะ(สามัญ)-นะ-โว-หาน
+สมถ	read	sa2.ma4.tʰa2	letters: tone of มะ(สามัญ), ทะ	สะ-มะ(สามัญ)-ทะ
+สมถยานิก	read	sa2.ma4.tʰa2.jaː1.nik4	letters: tone of มะ(สามัญ), ทะ	สะ-มะ(สามัญ)-ทะ-ยา-นิก
+สมถวิปัสสนา	drop		tltk: สมถ+วิปัสสนา	สะ-มะ(สามัญ)-ทะ-วิ-ปัด-สะ-นา
+สมอกานน	drop		tltk: สมอ+กานน	สะ-มอ-กา-นน
+สมอทะเล	drop		tltk: สมอ+ทะเล	สะ-มอ-ทะ-เล
+สมอสำเภา	drop		tltk: สมอ+สำเภา	สะ-มอ-สำ-เพา
+สมอเทศ	drop		tltk: สมอ+เทศ	สะ-มอ-เทด
+สมอเรือ	drop		tltk: สมอ+เรือ	สะ-มอ-เรือ
+สมัครพรรคพวก	drop		tltk: สมัคร+พรรคพวก	สะ-มัก-พัก-พวก
+สมัครสมา	drop		tltk: สมัคร+สมา	สะ-มัก-สะ-มา
+สมัครสมาน	drop		tltk: สมัคร+สมาน	สะ-มัก-สะ-มาน
+สมัครสโมสร	drop		tltk: สมัคร+สโมสร	สะ-มัก-สะ-โม-สอน
+สมัยกรีก	drop		tltk: สมัย+กรีก	สะ-ไม-กฺรีก
+สมัยหินใหม่	drop		tltk: สมัย+หิน+ใหม่	สะ-ไม-หิน-ไหฺม่
+สมาน	read	sa2.maːn5	wikt: th.wiktionary rev 5676832	สะ-มาน
+สมิงขาว	drop		tltk: สมิง+ขาว	สะ-มิง-ขาว
+สมิงทอง	drop		tltk: สมิง+ทอง	สะ-มิง-ทอง
+สมิงพราย	drop		tltk: สมิง+พราย	สะ-มิง-พฺราย
+สมิงมิ่งชาย	drop		tltk: สมิง+มิ่ง+ชาย	สะ-มิง-มิ่ง-ชาย
+สมีปะ	drop		tltk: สมี+ปะ	สะ-มี-ปะ
+สมุทรเสนา	read	sa2.mut2.tʰra4.seː5.naː1	wikt: th.wiktionary rev 1383383	สะ-หฺมุด-เส-นา
+สมุทรโจร	read	sa2.mut2.tʰra4.tɕoːn1	wikt: th.wiktionary rev 1383384	สะ-หฺมุด-โจน
+สยดแสยง	drop		tltk: สยด+แสยง	สะ-หฺยด-สะ-แยง
+สยามรัฐ	read	sa2.jaːm5.ma4.rat4	wikt: th.wiktionary rev 2023791	สะ-ยาม-รัด
+สรงน้ำ	drop		tltk: สรง+น้ำ	ซง-น้ำ
+สรงน้ำพระ	drop		tltk: สรง+น้ำ+พระ	ซง-น้ำ-พฺระ
+สรงสนาน	drop		letters: สรง+สนาน	ซง-สะ-หฺนาน
+สรรพางค์	read	san5.ra4.pʰaːŋ1	wikt: th.wiktionary rev 2046451	สับ-พาง
+สรลอน	read	sra2.lɔːn5	hand: RID	ซ็อน-ลอน
+สรลิด	read	sra2.lit2	hand: RID	ซ็อน-ลิด
+สรวป	read	sa2.ruap2	wikt: th.wiktionary rev 1360151	สวบ
+สรเนาะ	read	sɔː5.ra4.nɔ4	letters: tone of ซอ	ซอ-ระ-เนาะ
+สรเพชญ	read	sɔː5.ra4.pʰet4	letters: tone of ซอ	ซอ-ระ-เพ็ด
+สรเลข	read	sɔː5.ra4.leːk2	letters: tone of ซอ	ซอ-ระ-เหฺลก
+สรเหนาะ	read	sɔː5.ra4.nɔ4	letters: tone of ซอ	ซอ-ระ-เนาะ
+สรแทบ	read	sɔː5.ra4.tʰɛːp3	letters: tone of ซอ	ซอ-ระ-แทบ
+สร้างเนื้อสร้างตัว	drop		tltk: สร้าง+เนื้อ+สร้าง+ตัว	ซ่าง-เนื่อ-ซ่าง-ตัว
+สฤษฎิ	read	sa2.rit2.sa2.di2	wikt: th.wiktionary rev 1884085	สะ-หฺริด-ติ
+สฤษฎี	read	sa2.rit2.sa2.diː1	wikt: th.wiktionary rev 1884086	สะ-หฺริด-ดี
+สละชวา	drop		tltk: สละ+ชวา	สะ-หฺละ-ชะ(สามัญ)-วา
+สละราชสมบัติ	drop		tltk: สละ+ราชสมบัติ	สะ-หฺละ-ราด-ชะ(สามัญ)-สม-บัด
+สลิม	read	sa2.lim1	wikt: th.wiktionary rev 1884097	สะ-หฺลิม
+สลิล	read	sa2.lin1	wikt: th.wiktionary rev 1902324	สะ-หฺลิน
+สวนควัน	drop		tltk: สวน+ควัน	สวน-ขฺวัน
+สวนศรีวิทยา	drop		tltk: สวน+ศรี+วิทยา	สวน-สี-วิด-ทะ(สามัญ)-ยา
+สวนานุตริยะ	read	sa2.wa4.naː1.nut4.ta2.ri4.ja4	letters: tone of วะ(สามัญ)	สะ-วะ(สามัญ)-นา-นุด-ตะ-ริ-ยะ
+สวนิต	read	sa2.wa4.nit4	letters: tone of วะ(สามัญ)	สะ-วะ(สามัญ)-นิด
+สวภาพ	read	sa2.wa4.pʰaːp3	wikt: th.wiktionary rev 1642887	สะ-วะ(สามัญ)-พาบ
+สวาง	read	sa2.waːŋ5	wikt: th.wiktionary rev 1884115	สะ-วาง
+สวามิ	read	sa2.waː5.mi4	wikt: th.wiktionary rev 2189230	สะ-วา-มิ
+สหัสเนตร	drop		tltk: สหัส+เนตร	สะ-หัด-สะ-เหฺนด
+สองสลึงเฟื้อง	drop		tltk: สอง+สลึง+เฟื้อง	สอง-สะ-ลึง-เฟื้อง
+สอนนาค	drop		tltk: สอน+นาค	สอน-น้าก
+สะการะตาหรา	drop		tltk: สะการะ+ตา+หรา	สะ-กา-ระ-ตา-รา
+สะบัดสะบิ้ง	read	sa2.bat2.sa2.biŋ3	wikt: th.wiktionary rev 5449274	สะ-บัด-สะ-บิ๊ง
+สะลาบ	drop		tltk: สะ+ลาบ	สะ-หฺลาบ
+สักกายทิฐิ	drop		tltk: สัก+กาย+ทิฐิ	สัก-กาย-ทิด-ทิ
+สักวา	read	sak2.ka2.waː1	wikt: th.wiktionary rev 5674093	สัก-วา
+สังกะวาด	drop		tltk: สัง+กะ+วาด	สัง-กะ-หฺวาด
+สังขารธรรม	drop		tltk: สังขาร+ธรรม	สัง-คาน-ทำ
+สังขารา	drop		wikt: สัง+ขา+รา, th.wiktionary rev 1383808	สัง-คา-รา
+สังคหวัตถุ	drop		wikt: สังคห+วัตถุ, th.wiktionary rev 4734026	สัง-คะ-หะ-หฺวัด-ถุ
+สังฆปาโมกข์	drop		wikt: สังฆ+ปาโมกข์, th.wiktionary rev 1383833	สัง-คะ-ปา-โหฺมก
+สังฆาทิเสส	read	saŋ5.kʰa4.tʰi4.seːt2	wikt: th.wiktionary rev 1643998	สัง-คา-ทิ-เสด
+สังฆาวาส	read	saŋ5.kʰaː1.waːt3	wikt: th.wiktionary rev 1383855	สัง-คา-หฺวาด
+สังฆเถระ	drop		wikt: สังฆ+เถระ, th.wiktionary rev 1383858	สัง-คะ-เถ่-ระ
+สังยุตนิกาย	read	saŋ5.jut4.ta2.ni4.kaːj1	wikt: th.wiktionary rev 1648058	สัง-ยุด-นิ-กาย
+สังเวช	drop		wikt: สัง+เวช, th.wiktionary rev 1639984	สัง-เหฺวด
+สังโยค	read	saŋ5.joːk3	wikt: th.wiktionary rev 2033976	สัง-โหฺยก
+สังโยชน์	drop		tltk: สัง+โยชน์	สัง-โหฺยด
+สัญญาวิปลาส	drop		tltk: สัญญา+วิปลาส	สัน-ยา-วิ-ปะ-หฺลาด
+สัญนิยม	read	san5.ja4.ni4.jom1	wikt: th.wiktionary rev 2762804	สัน-นิ-ยม
+สัณฐิติ	read	san5.tʰi2.ti2	letters: tone of ทิ	สัน-ทิ-ติ
+สัตถันดร	drop		letters: สัต+ถัน+ดร	สัด-ทัน-ดอน
+สัตถันดรกัป	drop		letters: สัต+ถัน+ดร+กัป	สัด-ทัน-ดอน-กับ
+สัตถา	drop		wikt: สัต+ถา, th.wiktionary rev 5725869	สัด-ทา
+สัตยาธิษฐาน	read	sat2.ta2.jaː1.tʰit4.tʰaːn5	wikt: th.wiktionary rev 1775453	สัด-ยา-ทิด-ถาน
+สัตว์ป่าสงวน	drop		tltk: สัตว์+ป่าสงวน	สัด-ป่า-สะ-งวน
+สันถัต	read	san5.tʰat2	letters: tone of ทัด	สัน-ทัด
+สันถาร	read	san5.tʰaːn5	letters: tone of ทาน	สัน-ทาน
+สันสลี	read	san5.sa2.liː5	wikt: th.wiktionary rev 2032796	สัน-สะ-ลี
+สันเทส	read	san5.tʰeːt3	letters: tone of เถด	สัน-เถด
+สัพพัญญู	read	sap2.pʰan1.juː1	wikt: th.wiktionary rev 1775194	สับ-ปัน-ยู
+สัพยอก	read	sap2.pʰa4.jɔːk3	wikt: th.wiktionary rev 5647696	สับ-ปะ-หฺยอก
+สัมพัจฉร	read	sam5.pʰat4.tɕʰɔːn5	letters: tone of ชอน	สำ-พัด-ชอน
+สัมพัจฉรฉินท์	drop		tltk: สัมพัจฉร+ฉินท์	สำ-พัด-ชอน-ฉิน
+สัมมาจริยา	drop		tltk: สัมมา+จริยา	สำ-มา-จะ-ริ(สามัญ)-ยา
+สัมมาทิฐิ	drop		tltk: สัมมา+ทิฐิ	สำ-มา-ทิด-ทิ
+สัสตทิฐิ	drop		tltk: สัสต+ทิฐิ	สัด-สะ-ตะ-ทิด-ทิ
+สั่นงั่ก	drop		tltk: สั่น+งั่ก	สั่น-หฺงัก
+สาธุสะ	drop		tltk: สาธุ+สะ	สา-ถุ-สะ
+สามัญนาม	read	saː5.man1.ja4.naːm1	wikt: th.wiktionary rev 5775491	สา-มัน-นาม
+สามัตถิยะ	read	saː5.mat4.tʰi2.ja4	wikt: th.wiktionary rev 2019727	สา-หฺมัด-ถิ-หฺยะ
+สามิต	drop		tltk: สา+มิต	สา-หฺมิด
+สามินี	read	saː5.mi4.niː1	letters: tone of มิ(สามัญ)	สา-มิ(สามัญ)-นี
+สามเณรี	read	saːm5.ma4.neː1.riː1	wikt: th.wiktionary rev 1884157	สาม-เน-รี
+สามเวท	read	saː5.ma4.weːt3	wikt: th.wiktionary rev 5724309	สา-มะ-เว้ด
+สายสลิง	drop		tltk: สาย+สลิง	สาย-สะ-ลิง
+สารซักฟอก	drop		letters: สาร+ซักฟอก	สาน-ซัก-ฝอก
+สารถีชักรถ	drop		tltk: สารถี+ชัก+รถ	สา-ระ-ที-ชัก-รด
+สารทฤดู	read	saː5.ra4.tʰa4.rɯ4.duː1	wikt: th.wiktionary rev 5760911	สาด-รึ-ดู
+สารไมย	read	saː5.ra4.maj1	wikt: th.wiktionary rev 5726600	สา-ไร
+สาลิกาเขมร	drop		tltk: สาลิกา+เขมร	สา-ลิ-กา-ขะ-มอน
+สาหัตถิก	read	saː5.hat2.tʰik2	letters: tone of ทิก	สา-หัด-ทิก
+สำนวด	drop		tltk: สำ+นวด	สำ-น้วด
+สำนักข่าวกรองแห่งชาติ	drop		tltk: สำนัก+ข่าวกรอง+แห่ง+ชาติ	สำ-นัก-ค่าว-กฺรอง-แห่ง-ชาด
+สำปั้น	drop		tltk: สำ+ปั้น	สำ-ปั๊น
+สำราก	drop		tltk: สำ+ราก	สำ-หฺราก
+สิขร	read	si2.kʰɔːn5	letters: tone of ซิ(จัตวา)	ซิ(จัตวา)-ขอน
+สิขรี	read	si2.kʰa2.riː1	letters: tone of ซิ(จัตวา)	ซิ(จัตวา)-ขะ-รี
+สิขา	drop		tltk: สิ+ขา	ซิ(จัตวา)-ขา
+สิขานล	read	si2.kʰaː5.non1	letters: tone of ซิ(จัตวา)	ซิ(จัตวา)-ขา-นน
+สิขเรศ	read	si2.kʰa2.reːt2	letters: tone of ซิ(จัตวา)	ซิ(จัตวา)-ขะ-เหฺรด
+สิงคลิ้ง	read	siŋ5.kʰliŋ4	letters: tone of ซิง	ซิง-คฺลิ้ง
+สิงคลี	drop		tltk: สิง+คลี	ซิง-คฺลี
+สิงคี	read	siŋ5.kʰiː1	letters: tone of ซิง	ซิง-คี
+สิงค์	read	siŋ5	wikt: th.wiktionary rev 5753113	ซิง
+สิงหเสนี	drop		letters: สิงห+เสนี	สิง-หะ-เซ-นี
+สิทธิการิยะ	drop		wikt: สิทธิ+กา+ริ+ยะ, th.wiktionary rev 1898846	สิด-ทิ-กา-ริ-หฺยะ
+สิทธิยึดหน่วง	drop		tltk: สิทธิ+ยึด+หน่วง	สิด-ทิ-ยึ่ด-หฺน่วง
+สิรินธรวัลลี	drop		tltk: สิรินธร+วัลลี	สิ-ริ้น-ทอน-วัน-ลี
+สิ้นพยศ	drop		tltk: สิ้น+พยศ	ซิ่น-พะ-หฺยด
+สิ้นสลาย	drop		tltk: สิ้น+สลาย	ซิ่น-สะ-ลาย
+สิ้นสังขาร	drop		tltk: สิ้น+สังขาร	ซิ่น-สัง-คาน
+สีตลรัศมี	drop		tltk: สีตล+รัศมี	สี-ตน-รัด-สะ-มี
+สีตลหฤทัย	read	siː5.ta2.la4.ha2.rɯ4.tʰaj1	wikt: th.wiktionary rev 5770375	สี-ตน-หะ-รึ-ไท
+สีหนุ	drop		tltk: สี+หนุ	สี-หะ-หฺนุ
+สี้	read	siː3	letters: tone of ซี้	ซี้
+สุขนาฏกรรม	read	suk2.kʰa2.naːt3.ta2.kam1	wikt: th.wiktionary rev 5631445	สุก-ขะ-หฺนาด-ตะ-กำ
+สุขารมณ์	read	su2.kʰaː5.rom1	wikt: th.wiktionary rev 5631446	สุ-คา-รม
+สุงก	read	suŋ5.ka2	hand: RID	สุ่ง-กะ
+สุจหนี่	read	sut2.tɕa2.niː2	wikt: th.wiktionary rev 1775001	สุ-จะ-หฺนี่
+สุญญาอากาศ	read	sun5.jaː1.ʔaː1.kaːt2	letters: tone of ซุน	ซุน-ยา-อา-กาด
+สุญตา	read	sun5.ja4.taː1	hand: class	ซุน-หฺยะ-ตา
+สุญนิยม	drop		wikt: สุญ+นิยม, th.wiktionary rev 5631449	ซุน-นิ-ยม
+สุณหา	drop		tltk: สุณ+หา	สุ-หฺนา
+สุทธิวาตวราราม	drop		tltk: สุทธิ+วาต+วราราม	สุด-ทิ-หฺวาด-วะ-รา-ราม
+สุนทรวารี	drop		tltk: สุนทร+วารี	ซุน-ทอน-วะ(สามัญ)-รี
+สุนทรี	read	sun5.tʰa4.riː1	hand: RID -ทะรี, class	ซุน-ทะ-รี
+สุนทรียะ	drop		tltk: สุนทรี+ยะ	ซุน-ทะ-รี-ยะ
+สุพรรณถัน	read	su2.pʰan1.na4.tʰan5	wikt: th.wiktionary rev 2024324	สุ-พัน-ถัน
+สุพรรณศรี	read	su2.pʰan1.na4.siː5	wikt: th.wiktionary rev 4903847	สุ-พัน-สี
+สุรสีหนาท	drop		tltk: สุร+สีหนาท	สุ-ระ-สี-หะ-น้าด
+สุริยยาตร	drop		tltk: สุริย+ยาตร	สุ-ริ-ยะ-หฺยาด
+สุวภาพ	drop		tltk: สุว+ภาพ	สุ-วะ-พ้าบ
+สุ้มเสียง	read	sum3.siaŋ5	wikt: th.wiktionary rev 1384559	ซุ้ม-เสียง
+สูญขี้ผึ้ง	drop		tltk: สูญ+ขี้ผึ้ง	สูน-คี่-พึ้ง
+สูตินรีเวช	drop		tltk: สูติ+นรีเวช	สู่-ติ-นะ-รี-เว้ด
+สูตินารีเวช	drop		tltk: สูติ+นารี+เวช	สู่-ติ-นา-รี-เว้ด
+สูติศาสตร์	drop		wikt: สูติ+ศาสตร์, th.wiktionary rev 5631450	สู่-ติ-สาด
+สูติแพทย์	drop		tltk: สูติ+แพทย์	สู่-ติ-แพด
+สูทศาสตร์	read	suː5.tʰa4.saːt2	wikt: th.wiktionary rev 2046430	สูด-ทะ-สาด
+สูปะ	drop		tltk: สู+ปะ	สู่-ปะ
+สูร	read	suːn5	letters: tone of ซูน	ซูน
+สูรย	read	suː5.ra4.ja4	letters: tone of ซู	ซู-ระ-ยะ
+สูรยกานต์	drop		letters: สูรย+กานต์	ซู-ระ-ยะ-กาน
+สูรยคราส	drop		tltk: สูรย+คราส	ซู-ระ-ยะ-คฺราด
+สูรยพิมพ์	drop		letters: สูรย+พิมพ์	ซู-ระ-ยะ-พิม
+สูรยมณฑล	drop		tltk: สูรย+มณฑล	ซู-ระ-ยะ-มน-ทน
+สูริ	drop		tltk: สู+ริ	ซู-ริ
+สเกตน้ำแข็ง	drop		tltk: สเกต+น้ำแข็ง	สะ-เกด-น้ำ-แข็ง
+ส่องรัศมี	drop		tltk: ส่อง+รัศมี	ส่อง-รัด-สะ-มี
+ส้มฟัก	drop		tltk: ส้ม+ฟัก	ซ่ม-ฝัก
+หกโล่	drop		tltk: หก+โล่	หก-โหฺล่
+หญ้าปันยอด	drop		tltk: หญ้า+ปัน+ยอด	ย่า-ปัน-หฺยอด
+หนวดนาคราช	drop		tltk: หนวด+นาคราช	หฺนวด-น้าก-คะ(สามัญ)-ราด
+หนอนกระสือ	drop		tltk: หนอน+กระสือ	หฺนอน-กฺระ-ซือ
+หนามยอกอก	drop		wikt: หนาม+ยอก+อก, th.wiktionary rev 1384833	หฺนาม-หฺยอก-อก
+หนามยอกเอาหนามบ่ง	drop		wikt: หนาม+ยอก+เอา+หนาม+บ่ง, th.wiktionary rev 1360905	หฺนาม-หฺยอก-เอา-หฺนาม-บ่ง
+หนุ	read	ha2.nu4	wikt: th.wiktionary rev 1884219	หฺนุ
+หน้ากร้าน	drop		tltk: หน้า+กร้าน	น่า-กฺร๊าน
+หน้าขมึงทึง	drop		tltk: หน้า+ขมึงทึง	น่า-ขะ-มึง-ทึง
+หน้าถมึงทึง	drop		tltk: หน้า+ถมึงทึง	น่า-ถะ-มึง-ทึง
+หน้าสลอน	drop		tltk: หน้า+สลอน	น่า-สะ-ลอน
+หมดพยศ	drop		tltk: หมด+พยศ	หฺมด-พะ-หฺยด
+หมดอายุการใช้งาน	drop		tltk: หมด+อายุการใช้งาน	หฺมด-อา-หฺยุ-กาน-ไช้-งาน
+หมดเกลี้ยง	drop		tltk: หมด+เกลี้ยง	หฺมด-เกฺลี๊ยง
+หมวกกะโล่	drop		tltk: หมวก+กะ+โล่	หฺมวก-กะ-โหฺล่
+หมอพัดโตนด	drop		tltk: หมอ+พัด+โตนด	หฺมอ-พัด-โต-นด
+หมากลางถนน	drop		tltk: หมา+กลาง+ถนน	หฺมาก-ลาง-ถะ-หฺนน
+หยดย้อย	drop		tltk: หยด+ย้อย	หฺยด-ย่อย
+หยักไย่	drop		wikt: หยัก+ไย่, th.wiktionary rev 1554056	หฺยัก-ไหฺย่
+หยิ่งผยอง	drop		tltk: หยิ่ง+ผยอง	หฺยิ่ง-ผะ-ยอง
+หยิ่งยะโส	drop		tltk: หยิ่ง+ยะโส	หฺยิ่ง-หฺยะ-โส
+หยิ่งยโส	drop		tltk: หยิ่ง+ยโส	หฺยิ่ง-หฺยะ-โส
+หย้าว	read	jaːw3	wikt: th.wiktionary rev 1385187	ย้าว
+หริณะ	read	ha2.ri4.na4	wikt: th.wiktionary rev 1643422	หฺริ-นะ
+หริต	read	ha2.rit4	wikt: th.wiktionary rev 4756621	หฺริด
+หรุบรู่	drop		tltk: หรุบ+รู่	หฺรุบ-หฺรู่
+หฤทย์	read	ha2.rɯt4	wikt: th.wiktionary rev 5770363	หะ-หฺริด
+หฤษฎี	read	ha2.rit4.sa2.diː1	wikt: th.wiktionary rev 5770377	หะ-หฺริด-สะ-ดี
+หฤษฎ์	read	ha2.rit4	wikt: th.wiktionary rev 5770376	หะ-หฺริด
+หลับสนิท	drop		tltk: หลับ+สนิท	หฺลับ-สะ-นิด
+หลาหละ	read	ha2.laː1.ha2.la4	wikt: th.wiktionary rev 4733272	หฺลา-หฺละ
+หลุดลุ่ย	drop		wikt: หลุด+ลุ่ย, th.wiktionary rev 1523129	หฺลุด-หฺลุ่ย
+หลุบลู่	drop		wikt: หลุบ+ลู่, th.wiktionary rev 5449898	หฺลุบ-หฺลู่
+หะแรก	drop		tltk: หะ+แรก	หะ-แหฺรก
+หักมุก	drop		tltk: หัก+มุก	หัก-หฺมุก
+หัจญี	read	hat2.jiː1	wikt: th.wiktionary rev 5031477	หัด-จี
+หัมมียะ	read	ham5.miː1.ja4	wikt: th.wiktionary rev 1644505	หำ-มี-หฺยะ
+หัวตะคาก	drop		tltk: หัว+ตะคาก	หัว-ตะ-ขาก
+หัวแมลงวัน	drop		tltk: หัว+แมลงวัน	หัว-มะ(สามัญ)-แลง-วัน
+หัสนาฏกรรม	read	hat2.sa2.naːt3.ta2.kam1	wikt: th.wiktionary rev 5448819	หัด-สะ-หฺนาด-ตะ-กำ
+หาค่าบ่มิได้	drop		tltk: หา+ค่า+บ่+มิได้	หา-ค่า-บ่อ-มิ(สามัญ)-ได้
+หาค่ามิได้	drop		wikt: หา+ค่า+มิได้, th.wiktionary rev 1361495	หา-ค่า-มิ(สามัญ)-ได้
+หางกระรอก	drop		tltk: หาง+กระรอก	หาง-กฺระ-หฺรอก
+หางนาค	drop		tltk: หาง+นาค	หาง-น้าก
+หางรอก	drop		tltk: หาง+รอก	หาง-ร้อก
+หุ้นชินคอร์ป	drop		tltk: หุ้น+ชินคอร์ป	ฮุ่น-ชิน-ค้อบ
+หุ้มแผลง	drop		tltk: หุ้ม+แผลง	ฮุ่ม-แพฺลง
+หูลี่	drop		tltk: หู+ลี่	หู-หฺลี่
+หูหนาตาเล่อ	drop		tltk: หู+หนาตา+เล่อ	หู-หฺนา-ตา-เหฺล่อ
+อกกรม	drop		wikt: อก+กรม, th.wiktionary rev 5449906	อก-กำ
+อกคราก	drop		wikt: อก+คราก, th.wiktionary rev 5449907	อก-ขฺราก
+อกรณีย์	read	ʔa2.ka2.ra4.niː1	letters: tone of ระ(สามัญ)	อะ-กะ-ระ(สามัญ)-นี
+อกัปปิย	read	ʔa2.kap2.pi2.ja4	letters: tone of ปิ(สามัญ)	อะ-กับ-ปิ(สามัญ)-ยะ
+อกัปปิยวัตถุ	drop		tltk: อกัปปิย+วัตถุ	อะ-กับ-ปิ(สามัญ)-ยะ-หฺวัด-ถุ
+อกัปปิยะ	read	ʔa2.kap2.pi2.ja4	wikt: th.wiktionary rev 5760782	อะ-กับ-ปิ(สามัญ)-ยะ
+อกัปปิยโวหาร	drop		tltk: อกัปปิย+โวหาร	อะ-กับ-ปิ(สามัญ)-ยะ-โว-หาน
+องค์ฟอกหนัง	drop		tltk: องค์+ฟอก+หนัง	อง-ฝอก-หฺนัง
+อดิเรกลาภ	read	ʔa2.di2.reːk2.ka2.laːp3	wikt: th.wiktionary rev 4734042	อะ-ดิ-เรก-ลาบ
+อดีตสมัย	read	ʔa2.diːt2.ta2.sa2.maj5	wikt: th.wiktionary rev 1577205	อะ-ดีด-สะ-ไหฺม
+อติเรกลาภ	read	ʔa2.ti2.reːk2.ka2.laːp3	wikt: th.wiktionary rev 4734043	อะ-ติ-เรก-ลาบ
+อธิกสุรทิน	read	ʔa2.tʰi4.ka2.su2.ra4.tʰin1	wikt: th.wiktionary rev 1577694	อะ-ทิก-กะ-ซุ-ระ-ทิน
+อธิมาตร	drop		tltk: อธิ+มาตร	อะ-ทิ-หฺมาด
+อธิมุตติ	drop		tltk: อธิ+มุตติ	อะ-ทิ-หฺมุด-ติ
+อธึก	read	ʔa2.tʰɯk4	letters: tone of ถึก	อะ-ถึก
+อนงคเลข	drop		tltk: อนงค+เลข	อะ-นง-คะ-เหฺลก
+อนิฏฐารมณ์	read	ʔa2.nit4.tʰaː5.rom1	wikt: th.wiktionary rev 4734048	อะ-นิด-ทา-รม
+อนุชน	drop		wikt: อนุ+ชน, th.wiktionary rev 5769633	อะ-นุก-ชน
+อนุภรรยา	drop		wikt: อนุ+ภรรยา, th.wiktionary rev 5769638	อะ-นุก-พัน-ระ-ยา
+อนุภริยา	drop		wikt: อนุ+ภริยา, th.wiktionary rev 5769639	อะ-นุก-พะ-ริ-ยา
+อนุมาตรา	drop		tltk: อนุ+มาตรา	อะ-นุก-หฺมาด-ตฺรา
+อนุรูป	drop		tltk: อนุ+รูป	อะ-นุ-หฺรูบ
+อนุวาต	drop		tltk: อนุ+วาต	อะ-นุ-หฺวาด
+อบายภูมิ	read	ʔa2.baːj1.ja4.pʰuːm1	wikt: th.wiktionary rev 1523331	อะ-บาย-พูม
+อปรโคยานทวีป	read	ʔa2.pa2.ra4.kʰoː1.jaːn1.na4.tʰa4.wiːp3	wikt: th.wiktionary rev 1896199	อะ-ปะ-ระ-โค-ยาน-ทะ-วีบ
+อภิรูป	drop		tltk: อภิ+รูป	อะ-พิ-หฺรูบ
+อภิวาท	drop		tltk: อภิ+วาท	อะ-พิ-ว้าด
+อภิสมัย	drop		tltk: อภิ+สมัย	อะ-พิ-สะ-ไม
+อมฤตยู	read	ʔa2.ma4.rɯt4.ta2.juː1	wikt: th.wiktionary rev 5727668	อะ-มะ-ริด-ตะ-ยู
+อยู่เวร	drop		hand: อยู่+เวร	อะ-ยู่-เวน
+อยู่ไม่สุข	drop		wikt: อยู่+ไม่+สุข, th.wiktionary rev 1385934	อะ-หฺยู่-ไม่-สุก
+อรรถกถาจารย์	read	ʔat2.tʰa2.ka2.tʰaː5.tɕaːn1	letters: tone of ทา	อัด-ถะ-กะ-ทา-จาน
+อรรถาธิบาย	read	ʔat2.tʰaː5.tʰi4.baːj1	wikt: th.wiktionary rev 1385945	อัด-ทา-ทิ-บาย
+อรรธจันทร์	read	ʔat2.tʰa4.tɕan1	wikt: th.wiktionary rev 4918518	อัด-ถะ-จัน
+อรสุมพล	drop		tltk: อรสุม+พล	ออ-ระ-ซุม-พน
+อรหันตฆาต	read	ʔa2.ra4.han5.ta2.kʰaːt3	wikt: th.wiktionary rev 4734054	ออ-ระ-ฮัน-ตะ-คาด
+อรัญญิก	read	ʔa2.ran1.jik4	wikt: th.wiktionary rev 2023979	อะ-รัน-หฺยิก
+อริโซน่า	drop		tltk: อริ+โซ+น่า	อะ-ริ-โซ-น่า
+อลักเอลื่อ	read	ʔa2.lak2.ʔa2.lɯa2	wikt: th.wiktionary rev 5449914	อะ-ลัก-อะ-เหฺลื่อ
+อวัยวะรูปหอยโข่ง	drop		tltk: อวัยวะ+รูป+หอยโข่ง	อะ-ไว-ยะ-วะ-หฺรูบ-หอย-โข่ง
+อสัญ	read	ʔa2.san5	letters: tone of ซัน	อะ-ซัน
+อสัญญี	read	ʔa2.san5.jiː1	letters: tone of ซัน	อะ-ซัน-ยี
+อสัญญีสัตว์	drop		tltk: อสัญญี+สัตว์	อะ-ซัน-ยี-สัด
+อสัญแดหวา	drop		tltk: อสัญ+แด+หวา	อะ-ซัน-แด-หฺวา
+อสัตถพฤกษ์	read	ʔa2.sat2.tʰa2.pʰrɯk4	letters: tone of ทะ	อะ-สัด-ทะ-พฺรึก
+อสาธุ	read	ʔa2.saː5.tʰu4	letters: tone of ถุ	อะ-สา-ถุ
+ออกนอกหน้า	drop		wikt: ออก+นอก+หน้า, th.wiktionary rev 1386041	ออก-น้อก-น่า
+ออกนอกเรื่อง	drop		tltk: ออก+นอก+เรื่อง	ออก-น้อก-เรื่อง
+อะคริลิก	read	ʔa2.kʰri4.lik4	letters: tone of คฺริ(สามัญ)	อะ-คฺริ(สามัญ)-ลิก
+อะคูสติก	read	ʔa2.kʰuːs3.tik2	letters: tone of ขูส	อะ-ขูส-ติก
+อะดักอะเดื่อ	drop		tltk: อะดัก+อะ+เดื่อ	อะ-ดัก-อะ-เดื้อ
+อะนิโมมิเตอร์	drop		tltk: อะ+นิ+โม+มิเตอร์	อะ-นิ-โม-มิ-เตอ
+อะมีบา	drop		tltk: อะ+มี+บา	อะ-มี-บ้า
+อะมีรุ้ลฮัจย์	read	ʔa2.miː1.run4.hat4	letters: tone of หัด	อะ-มี-รุ้น-หัด
+อะลุ่มอล่วย	read	ʔa2.lum3.ʔa2.luaj2	wikt: th.wiktionary rev 1386099	อะ-ลุ่ม-อะ-ล่วย
+อักษรสมัย	drop		tltk: อักษร+สมัย	อัก-สอน-สะ-ไม
+อักษรเลข	drop		tltk: อักษร+เลข	อัก-สอน-เหฺลก
+อักเษาหิณี	read	ʔak2.saw5.hi2.niː1	letters: tone of ฮิ(จัตวา)	อัก-เสา-ฮิ(จัตวา)-นี
+อังกาบฝรั่ง	drop		tltk: อังกาบ+ฝรั่ง	อัง-กาบ-ฝะ-รั่ง
+อังการา	drop		tltk: อังกา+รา	อัง-กา-ร่า
+อังกุระ	drop		wikt: อัง+กุระ, th.wiktionary rev 1649904	อัง-กุ-หฺระ
+อังคาส	read	ʔaŋ1.kʰaːt3	letters: tone of ขาด	อัง-ขาด
+อัจฉริยบุคคล	drop		tltk: อัจฉริย+บุคคล	อัด-ฉะ-ริ(สามัญ)-หฺยะ-บุก-คน
+อัจฉริยบุรุษ	drop		letters: อัจฉริย+บุรุษ	อัด-ฉะ-ริ(สามัญ)-หฺยะ-บุ-หฺรุด
+อัจฉริยภาพ	drop		tltk: อัจฉริย+ภาพ	อัด-ฉะ-ริ(สามัญ)-หฺยะ-พาบ
+อัจฉริยลักษณ์	drop		tltk: อัจฉริย+ลักษณ์	อัด-ฉะ-ริ(สามัญ)-หฺยะ-ลัก
+อัชฌัตติก	read	ʔat2.tɕʰat4.tik2	letters: tone of ฉัด	อัด-ฉัด-ติก
+อัญชนะ	read	ʔan1.tɕʰa4.na4	letters: tone of ฉะ	อัน-ฉะ-นะ
+อัญชนะศักราช	drop		tltk: อัญชนะ+ศักราช	อัน-ฉะ-นะ-สัก-กะ-หฺราด
+อัญชุลี	read	ʔan1.tɕʰu4.liː1	letters: tone of ชุ(สามัญ)	อัน-ชุ(สามัญ)-ลี
+อัญดิตถีย์	read	ʔan1.dit2.tʰiː5	letters: tone of ที	อัน-ดิด-ที
+อัญรูป	drop		wikt: อัญ+รูป, th.wiktionary rev 1386177	อัน-ยะ(สามัญ)-รูบ
+อัฏฐะ	read	ʔat2.tʰa2	letters: tone of ทะ	อัด-ทะ
+อัฏฐังคิกมรรค	read	ʔat2.tʰaŋ5.kʰik4.mak4	letters: tone of ทัง	อัด-ทัง-คิก-มัก
+อัฏฐังค์	read	ʔat2.tʰaŋ5	letters: tone of ทัง	อัด-ทัง
+อัฏฐังสะ	read	ʔat2.tʰaŋ5.sa2	letters: tone of ทัง	อัด-ทัง-สะ
+อัฐบริขาร	read	ʔat2.tʰa2.bɔː1.ri4.kʰaːn5	wikt: th.wiktionary rev 4734071	อัด-ถะ-บ่อ-ริ(สามัญ)-ขาน
+อัฐิสัณฐาน	drop		tltk: อัฐิ+สัณฐาน	อัด-ถิ-สัน-ทาน
+อัฒมณฑล	read	ʔat2.tʰa4.mon1.tʰon1	wikt: th.wiktionary rev 1386188	อัด-ถะ-มน-ทน
+อัฒมาส	read	ʔat2.tʰa4.maːt3	wikt: th.wiktionary rev 1895923	อัด-ถะ-หฺมาด
+อัณฑชะ	drop		wikt: อัณฑ+ชะ, th.wiktionary rev 5718162	อัน-ถะ-ชะ
+อัณฑโกส	drop		tltk: อัณฑ+โกส	อัน-ถะ-โกด
+อัดแบตเตอรี่	drop		tltk: อัด+แบตเตอรี่	อัด-แบด-เตอ-หฺรี่
+อัตถจริยา	read	ʔat2.tʰa2.tɕa2.ri4.jaː1	letters: tone of ริ(สามัญ)	อัด-ถะ-จะ-ริ(สามัญ)-ยา
+อัตถะ	drop		tltk: อัต+ถะ	อัด-ทะ
+อัตราชีพจร	drop		hand: อัตรา+ชีพจร	อัด-ตฺรา-ชี้บ-จ็อน
+อัตลัด	read	ʔat2.ta2.lat2	wikt: th.wiktionary rev 1386207	อัด-ตะ-ลัด
+อัตวินิบาตกรรม	read	ʔat2.ta2.wi4.ni4.baːt2.ta2.kam1	wikt: th.wiktionary rev 1510123	อัด-ตะ-วิ-นิ-บาด-กำ
+อันแถ้ง	read	ʔan1.tʰɛŋ3	wikt: th.wiktionary rev 1767517	อัน-แท้ง
+อัปยศอดสู	drop		tltk: อัปยศ+อดสู	อับ-ปะ-หฺยด-อด-สู
+อัพพุท	read	ʔap2.pʰut4	wikt: th.wiktionary rev 1642958	อั๊บ-พุด
+อัพภาส	read	ʔap2.pʰaːt3	wikt: th.wiktionary rev 1760663	อั๊บ-ผาด
+อัพภูตธรรม	read	ʔap4.pʰuːt3.tʰam1	letters: tone of ผูด	อั๊บ-ผูด-ทำ
+อัลเฟรด	read	ʔan1.freːt3	letters: tone of เฝฺรด	อัน-เฝฺรด
+อัศวมุข	drop		tltk: อัศว+มุข	อัด-สะ-วะ-หฺมุก
+อัศวมุขี	read	ʔat2.sa2.wa4.mu4.kʰiː5	letters: tone of คี	อัด-สะ-วะ-มุ-คี
+อัศวเมธ	drop		tltk: อัศว+เมธ	อัด-สะ-วะ-เหฺมด
+อัษฎมะ	drop		tltk: อัษฎ+มะ	อัด-สะ-ดะ-หฺมะ
+อัสสมี	drop		tltk: อัส+สมี	อัด-สะ-มี
+อัสสานึก	drop		tltk: อัส+สา+นึก	อัด-ส่า-นึก
+อัสสาสะ	drop		tltk: อัส+สา+สะ	อัด-ส่า-สะ
+อากรขาออก	drop		tltk: อากร+ขาออก	อ่า-กอน-ขา-ออก
+อากรแสตมป์	drop		tltk: อากร+แสตมป์	อ่า-กอน-สะ-แตม
+อากัปกิริยา	drop		wikt: อากัป+กิริยา, th.wiktionary rev 5631503	อา-กับ-กิ-ริ(สามัญ)-ยา
+อากิฮิโตะ	read	ʔaː1.ki2.hi4.to2	letters: tone of หิ	อา-กิ-หิ-โตะ
+อาจริย	read	ʔaː1.tɕa2.ri4.ja4	letters: tone of ริ(สามัญ)	อา-จะ-ริ(สามัญ)-ยะ
+อาจริยวัตร	drop		tltk: อา+จริยวัตร	อา-จะ-ริ(สามัญ)-ยะ-วัด
+อาจริยวาท	drop		tltk: อาจริย+วาท	อา-จะ-ริ(สามัญ)-ยะ-วาด
+อาชญากรรมคอมพิวเตอร์	drop		tltk: อาชญากรรม+คอมพิวเตอร์	อาด-ยา-กำ-คอม-พิว-เตอ
+อาซิเตท	read	ʔaː1.si4.teːt3	letters: tone of ซิ(สามัญ)	อา-ซิ(สามัญ)-เต้ด
+อาณัติสัญญาณ	drop		tltk: อาณัติ+สัญญาณ	อา-หฺนัด-สัน-ยาน
+อาดุระ	drop		wikt: อา+ดุ+ระ, th.wiktionary rev 5449915	อา-ดุ-หฺระ
+อาตุระ	drop		tltk: อา+ตุ+ระ	อา-ตุ-หฺระ
+อาถรรพณะ	read	ʔaː1.tʰap2.pʰa4.na2	letters: tone of ทับ	อา-ทับ-พะ-หฺนะ
+อาธรรมิก	drop		tltk: อา+ธรรมิก	อา-ทำ-หฺมิก
+อานันทนะ	drop		tltk: อา+นันท+นะ	อา-นัน-ทะ-หฺนะ
+อานาปานะ	drop		tltk: อา+นา+ปานะ	อา-นา-ปา-หฺนะ
+อาปานะ	drop		tltk: อา+ปานะ	อา-ปา-หฺนะ
+อาพันธนะ	drop		tltk: อา+พันธนะ	อา-พัน-ทะ-หฺนะ
+อาภาส	drop		tltk: อา+ภาส	อา-ผาด
+อายาจนะ	drop		tltk: อา+ยาจนะ	อา-ยา-จะ-หฺนะ
+อายานะ	drop		tltk: อา+ยา+นะ	อา-ยา-หฺนะ
+อายุรกรรม	read	ʔaː1.ju4.ra4.kam1	hand: as อายุรเวช	อา-ยุ้น-ระ-กำ
+อายุรเวช	read	ʔaː1.ju4.ra4.weːt3	hand: th.wiktionary (ยุ)	อา-ยุ้น-ระ-เวด
+อาราบิกา	drop		tltk: อา+รา+บิ+กา	อา-รา-บิ๊-กา
+อาสันนะ	drop		tltk: อา+สัน+นะ	อา-ซัน-หฺนะ
+อาสาฬหะ	read	ʔaː1.saːn5.ha2	wikt: th.wiktionary rev 1644827	อา-สาน-หะ-อะ
+อาสูร	drop		tltk: อา+สูร	อา-ซูน
+อาหรับราตรี	drop		tltk: อาหรับ+ราตรี	อา-รับ-หฺราด-ตฺรี
+อาเฉิน	read	ʔaː1.tɕʰɤːn5	letters: tone of เชิน	อา-เชิน
+อาเวค	read	ʔaː1.weːk3	wikt: th.wiktionary rev 1386439	อา-เว้ก
+อาเสี่ย	drop		tltk: อา+เสี่ย	อา-เซี่ย
+อาโลกกสิณ	drop		tltk: อา+โลก+กสิณ	อา-โล้ก-กะ-สิน
+อาโลกนะ	read	ʔaː1.loː1.ka2.na4	hand: RID	อา-โล-กะ-หฺนะ
+อำนาจฝ่ายต่ำ	drop		tltk: อำนาจ+ฝ่าย+ต่ำ	อำ-หฺนาด-ฝ่าย-ต่ำ
+อำนาจวาสนา	drop		tltk: อำนาจ+วาสนา	อำ-หฺนาด-หฺวาด-สะ-นา
+อำนาจแฝง	drop		tltk: อำนาจ+แฝง	อำ-หฺนาด-แฝง
+อำนาถ	drop		tltk: อำ+นาถ	อำ-หฺนาด
+อำมฤต	drop		wikt: อำ+มฤต, th.wiktionary rev 5034023	อำ-มะ-หฺริด
+อำมาตยาธิปไตย	read	ʔam1.maːt2.ta2.jaː1.tʰi4.pa2.taj1	wikt: th.wiktionary rev 1510706	อำ-มาด-ตะ-ยา-ทิบ-ปะ-ไต
+อิฏฐารมณ์	read	ʔit2.tʰaː5.rom1	wikt: th.wiktionary rev 4734049	อิด-ทา-รม
+อินทร์บุรี	drop		wikt: อินทร์+บุรี, th.wiktionary rev 1386506	อิน-บู-รี
+อินเดอะบ็อกซ์	drop		tltk: อิน+เดอะ+บ็อกซ์	อิน-เดอะ(สามัญ)-บ็อก
+อินโดยุโรป	drop		tltk: อินโด+ยุโรป	อิน-โด-ยุ-โหฺรบ
+อินโฟกราฟิก	read	ʔin1.foː1.kraː1.fik4	letters: tone of ฝิก	อิน-โฟ-กฺรา-ฝิก
+อินโฟกราฟิกส์	read	ʔin1.foː1.kraː1.fik4	letters: tone of ฝิก	อิน-โฟ-กฺรา-ฝิก
+อิษฏี	read	ʔit2.sa2.tiː1	wikt: th.wiktionary rev 1646596	อิด-สะ-ตี๋
+อิสตรี	read	ʔit2.sat2.triː1	wikt: th.wiktionary rev 1884668	อิด-สะ-ตฺรี
+อิสรชน	drop		tltk: อิสร+ชน	อิด-สะ-ระ-ชน
+อิสริยยศ	read	ʔit2.sa2.ri4.ja4.jot4	wikt: th.wiktionary rev 1386530	อิด-สะ-ริ-ยะ-หฺยด
+อิสริยะ	read	ʔit2.sa2.ri4.ja4	wikt: th.wiktionary rev 1554102	อิด-สะ-ริ-หฺยะ
+อิสัตรี	read	ʔit2.sat2.triː1	wikt: th.wiktionary rev 1884669	อิ-สัด-ตฺรี
+อิ้นถาง	read	ʔin3.tʰaːŋ5	letters: tone of ทาง	อิ้น-ทาง
+อีงอด	drop		tltk: อี+งอด	อี-หฺงอด
+อีเอ็มเอส	drop		tltk: อี+เอ็ม+เอส	อี-เอ็ม-เอส(สามัญ)
+อุกฤษฏ์	read	ʔu2.krit2	wikt: th.wiktionary rev 1640546	อุก-กฺริด
+อุกลา	read	ʔuk2.ka2.laː1	wikt: th.wiktionary rev 1641614	อุก-ลา
+อุกลาบาต	read	ʔuk2.ka2.laː1.baːt2	wikt: th.wiktionary rev 4734088	อุก-ลา-บาด
+อุจเฉททิฐิ	drop		tltk: อุจเฉท+ทิฐิ	อุด-เฉด-ทิ-ทิ
+อุฏฐาการ	read	ʔut2.tʰaː5.kaːn1	letters: tone of ทา	อุด-ทา-กาน
+อุด้ง	drop		tltk: อุ+ด้ง	อุ-ด๊ง
+อุตดร	read	ʔut2.dɔːn1	wikt: th.wiktionary rev 1643483	อุด-ตะ-ดอน
+อุตราสงค์	drop		wikt: อุตรา+สงค์, th.wiktionary rev 1645118	อุด-ตะ-รา-ซง
+อุตสาหการ	drop		tltk: อุตสาห+การ	อุด-สะ-หา-กาน
+อุตสาหกิจ	drop		tltk: อุตสาห+กิจ	อุด-สะ-หา-กิด
+อุบ๊ะ	drop		tltk: อุ+บ๊ะ	อุ๊-บ๊ะ
+อุปจาร	read	ʔu2.pa2.tɕaːn1	wikt: th.wiktionary rev 2690246	อุบ-ปะ-จาน
+อุปถัมภก	read	ʔup2.pa2.tʰam5.pʰok4	letters: tone of ทำ	อุบ-ปะ-ทำ-พก
+อุปทูต	drop		tltk: อุป+ทูต	อุบ-ปะ-ถูด
+อุปนิษัท	read	ʔup2.pa2.ni4.sat2	letters: tone of ซัด	อุบ-ปะ-นิ-ซัด
+อุปริ	read	ʔup2.pa2.ri4	pattern: ปริ	อุบ-ปะ-หฺริ
+อุปริจร	read	ʔup2.pa2.ri4.tɕɔːn1	pattern: ปริ	อุบ-ปะ-หฺริ-จอน
+อุปริพุทธิ	read	ʔup2.pa2.ri4.pʰut4.tʰi4	pattern: ปริ	อุบ-ปะ-หฺริ-พุด-ทิ
+อุปริภาค	read	ʔup2.pa2.ri4.pʰaːk3	pattern: ปริ	อุบ-ปะ-หฺริ-พาก
+อุปริภาพ	read	ʔup2.pa2.ri4.pʰaːp3	pattern: ปริ	อุบ-ปะ-หฺริ-พาบ
+อุปริมปริยาย	read	ʔup2.pa2.rim1.pa2.ri4.jaːj1	pattern: ปริ	อุบ-ปะ-ริม-ปะ-หฺริ-ยาย
+อุปริวัสน์	read	ʔup2.pa2.ri4.wat4	pattern: ปริ	อุบ-ปะ-หฺริ-วัด
+อุปริสัจ	read	ʔup2.pa2.ri4.sat2	pattern: ปริ	อุบ-ปะ-หฺริ-สัด
+อุปัฏฐานะ	drop		tltk: อุ+ปัฏ+ฐานะ	อุบ-ปัด-ทา-หฺนะ
+อุปัทวเหตุ	read	ʔu2.pat2.tʰa4.wa4.heːt2	wikt: th.wiktionary rev 5647716	อุบ-ปัด-ทะ-วะ-เหด
+อุปโยค	read	ʔu2.pa2.joːk3	hand: RID	อุบ-ปะ-โยก
+อุปโลกน์	read	ʔu2.pa2.loːk2	wikt: th.wiktionary rev 5570861	อุบ-ปะ-โลก
+อุรัจฉทะ	read	ʔu2.rat4.tɕʰa2.tʰa4	letters: tone of ชะ	อุ-รัด-ชะ-ทะ
+อุรัจฉัท	read	ʔu2.rat4.tɕʰat2	letters: tone of ชัด	อุ-รัด-ชัด
+อุลามก	drop		tltk: อุ+ลามก	อุ-ลา-หฺมก
+อุวะ	drop		tltk: อุ+วะ	อุ-หฺวะ
+อุษณกาล	read	ʔut2.sa2.na4.kaːn1	wikt: th.wiktionary rev 2187488	อุด-สะ-หฺนะ-กาน
+อุษาโยค	drop		tltk: อุษา+โยค	อุ-สา-โหฺยก
+อุสุภราช	read	ʔu2.sup2.pʰa4.raːt3	letters: tone of ซุบ	อุ-ซุบ-พะ-ราด
+อุหรับ	drop		tltk: อุ+หรับ	อุ-รับ
+อุโบสถกรรม	read	ʔu2.boː1.sot2.tʰa2.kam1	hand: RID	อุ-โบ่-สด-ถะ-กำ
+อุโบสถหัตถี	read	ʔu2.boː1.sa2.tʰa2.hat2.tʰiː5	wikt: th.wiktionary rev 1605829	อุ-โบ่-สด-หัด-ถี
+อุโลก	drop		tltk: อุ+โลก	อุ-โหฺลก
+อุ้งเท้า	drop		tltk: อุ้ง+เท้า	อุ๊ง-เท้า
+อุ้มท้อง	drop		tltk: อุ้ม+ท้อง	อุ๊ม-ท้อง
+อุ้มน้ำ	drop		tltk: อุ้ม+น้ำ	อุ๊ม-น้ำ
+อุ้มบาตร	drop		tltk: อุ้ม+บาตร	อุ๊ม-บาด
+อุ้มสม	drop		wikt: อุ้ม+สม, th.wiktionary rev 4733293	อุ๊ม-สม
+อูด้ง	drop		tltk: อู+ด้ง	อู-ด๊ง
+อ่อนเปลี้ย	drop		tltk: อ่อน+เปลี้ย	อ่อน-เปฺลี๊ย
+อ่อนเปลี้ยเพลียแรง	drop		tltk: อ่อน+เปลี้ย+เพลีย+แรง	อ่อน-เปฺลี๊ย-เพฺลีย-แรง
+อ้นอ้อ	drop		tltk: อ้น+อ้อ	อ๊น-อ้อ
+อ้ายทอก	drop		tltk: อ้าย+ทอก	อ้าย-ถอก
+อ้ายโกร่ง	drop		tltk: อ้าย+โกร่ง	อ้าย-โกฺร้ง
+ฮวบ	read	huap3	wikt: th.wiktionary rev 1523495	ฮ้วบ
+ฮวบฮาบ	read	huap3.haːp3	wikt: th.wiktionary rev 1894413	ฮ้วบ-ฮาบ
+ฮอตดอก	drop		tltk: ฮอต+ดอก	ฮ็อด-ดอก
+ฮะเบสสมอ	read	ha2.beːt2.sa2.mɔː5	wikt: th.wiktionary rev 1523497	ฮะ-เบด-สะ-มอ
+ฮะเรียสมอ	read	ha2.ria1.sa2.mɔː5	wikt: th.wiktionary rev 1362214	ฮะ-เรีย-สะ-มอ
+ฮัจญะฮ์	read	hat4.ja4	wikt: th.wiktionary rev 1770684	ฮัด-จะ
+ฮามาส	drop		tltk: ฮา+มาส	ฮา-ม้าด
+ฮิญาบ	read	hi4.jaːp2	letters: tone of หิ	หิ-หฺยาบ
+ฮึก	read	hɯk4	wikt: th.wiktionary rev 1884699	หึก
+ฮึกหาญ	drop		wikt: ฮึก+หาญ, th.wiktionary rev 1387083	หึก-หาน
+ฮึกห้าว	drop		wikt: ฮึก+ห้าว, th.wiktionary rev 1603337	หึก-ฮ่าว
+ฮึกฮัก	drop		wikt: ฮึก+ฮัก, th.wiktionary rev 1603339	หึก-หัก
+ฮึกเหิม	drop		wikt: ฮึก+เหิม, th.wiktionary rev 1387088	หึก-เหิม
+ฮึกโหม	drop		wikt: ฮึก+โหม, th.wiktionary rev 1603338	หึก-โหม
+ฮึดฮัด	read	hɯt4.hat4	wikt: th.wiktionary rev 1603335	หึด-หัด
+ฮืดฮาด	read	hɯːt3.haːt3	wikt: th.wiktionary rev 1894414	หืด-หาด
+ฮุด	read	hut4	wikt: th.wiktionary rev 5449136	หุด
+ฮุสเซน	read	hut4.seːn1	letters: tone of หุด	หุด-เซน
+ฮุสเซ็น	read	hut4.sen1	letters: tone of หุด	หุด-เซ็น
+ฮูลาฮูป	read	huː1.laː1.huːp3	letters: tone of หูบ	ฮู-ลา-หูบ
+ฮูล่าฮูป	read	huː1.laː3.huːp3	letters: tone of หูบ	ฮู-ล่า-หูบ
+ฮ็อต	read	hɔt4	letters: tone of ห็อด	ห็อด
+ฮ็อตด็อก	read	hɔt4.dɔk2	letters: tone of ห็อด	ห็อด-ด็อก
+เกรอะ	read	krɤ2	wikt: th.wiktionary rev 1519075	เกฺราะ
+เกรอะกรัง	drop		wikt: เกรอะ+กรัง, th.wiktionary rev 1387216	เกฺราะ-กฺรัง
+เกรินบันไดนาค	drop		wikt: เกริน+บันได+นาค, th.wiktionary rev 1387223	เกฺริน-บัน-ได-น้าก
+เกรี้ยวโกรธ	drop		wikt: เกรี้ยว+โกรธ, th.wiktionary rev 1499371	เกฺรี๊ยว-โกฺรด
+เกร็ดพงศาวดาร	drop		tltk: เกร็ด+พงศาวดาร	เกฺร็ด-พง-สา-วะ(สามัญ)-ดาน
+เกลี้ย	read	klia3	wikt: th.wiktionary rev 1884830	เกฺลี๊ย
+เกลี้ยงเกลา	drop		wikt: เกลี้ยง+เกลา, th.wiktionary rev 1566482	เกฺลี๊ยง-เกฺลา
+เกลือกกลิ้ง	drop		wikt: เกลือก+กลิ้ง, th.wiktionary rev 1631480	เกฺลือก-กฺลิ๊ง
+เกลื้อ	read	klɯa3	wikt: th.wiktionary rev 1884824	เกฺลื๊อ
+เกล็ดนาค	drop		wikt: เกล็ด+นาค, th.wiktionary rev 1898622	เกฺล็ด-น้าก
+เกวียนหลวง	drop		wikt: เกวียน+หลวง, th.wiktionary rev 2020385	เกียน-หฺลวง
+เกศธาตุ	read	keːt2.sa2.tʰaːt3	wikt: th.wiktionary rev 1387339	เกด-ทาด
+เกศพ	drop		wikt: เก+ศพ, th.wiktionary rev 5769871	เกด-สบ
+เกศินี	read	keː1.si2.niː1	wikt: th.wiktionary rev 5769873	เก่-สิ-นี
+เกศินีวิลล์	drop		tltk: เกศินี+วิลล์	เก่-สิ-นี-วิน
+เกษมโปลีเทคนิค	drop		tltk: เกษม+โป+ลี+เทคนิค	กะ-เส็ม-โป-ลี-เท็ก-นิก
+เกสรทั้งห้า	drop		tltk: เกสร+ทั้ง+ห้า	เก่-ซอน-ทั้ง-ฮ่า
+เกสรี	read	keː1.sa2.riː1	wikt: th.wiktionary rev 1884838	เก่-สะ-รี
+เกสรเพศเมีย	drop		tltk: เกสร+เพศ+เมีย	เก่-ซอน-เพด-เมีย
+เกสา	drop		wikt: เก+สา, th.wiktionary rev 1387372	เก่-สา
+เกาสมอ	drop		tltk: เกา+สมอ	เกา-สะ-มอ
+เกิดสูรย์	drop		wikt: เกิด+สูรย์, th.wiktionary rev 3404012	เกิด-ซูน
+เกียรติมุข	drop		wikt: เกียรติ+มุข, th.wiktionary rev 1387460	เกียด-ติ-มุก
+เก็บเล็ม	drop		wikt: เก็บ+เล็ม, th.wiktionary rev 1884864	เก็บ-เล้ม
+เก๋ากึ๊ก	read	kaw5.kɯk3	wikt: th.wiktionary rev 1884867	เก๋า-กึ๊ก
+เขยิบ	read	kʰa2.jɤːp2	wikt: th.wiktionary rev 1884876	ขะ-หฺยิบ
+เขยิบฐานะ	drop		wikt: เขยิบ+ฐานะ, th.wiktionary rev 1387619	ขะ-หฺยิบ-ถา-นะ
+เขย่งเกงกอย	drop		tltk: เขย่ง+เกงกอย	ขะ-เย่ง-เกง-กอย
+เขย่งเก็งกอย	drop		tltk: เขย่ง+เก็ง+กอย	ขะ-เย่ง-เก่ง-กอย
+เขย่าขวัญ	drop		tltk: เขย่า+ขวัญ	ขะ-เย่า-ขฺวัน
+เขย่าตัว	drop		tltk: เขย่า+ตัว	ขะ-เย่า-ตัว
+เขรอะ	read	kʰrɤ2	wikt: th.wiktionary rev 1553646	ขะ-เราะ
+เขลอะ	read	kʰlɤ2	wikt: th.wiktionary rev 1553647	ขะ-เลาะ
+เขละ	read	kʰle2	hand: RID	ขะ-และ
+เขละขละ	read	kʰle2.kʰla2	hand: RID เขละ	ขะ-และ-ขะ-หฺละ
+เขาเปล้า	drop		tltk: เขา+เปล้า	เขา-เปฺล๊า
+เขินอาย	drop		hand: เขิน+อาย	ขิน-อาย
+เขียงพร้า	drop		tltk: เขียง+พร้า	เคียง-พฺร้า
+เขียงหมู	drop		tltk: เขียง+หมู	เคียง-หฺมู
+เขียงเท้า	drop		tltk: เขียง+เท้า	เคียง-เท้า
+เขียวชอุ่ม	drop		tltk: เขียว+ชอุ่ม	เขียว-ชอ-อุ่ม
+เขี้ยวกระแต	drop		tltk: เขี้ยว+กระแต	เคี้ยว-กฺระ-แต
+เขี้ยวงู	drop		tltk: เขี้ยว+งู	เคี้ยว-งู
+เขี้ยวตะขาบ	drop		tltk: เขี้ยว+ตะขาบ	เคี้ยว-ตะ-ขาบ
+เขี้ยวลากดิน	drop		wikt: เขี้ยว+ลาก+ดิน, th.wiktionary rev 4933552	เคี้ยว-ลาก-ดิน
+เขี้ยวหมา	drop		tltk: เขี้ยว+หมา	เคี้ยว-หฺมา
+เขี้ยวเนื้อ	drop		tltk: เขี้ยว+เนื้อ	เคี้ยว-เนื้อ
+เขี้ยวแก้ว	drop		wikt: เขี้ยว+แก้ว, th.wiktionary rev 1493895	เคี้ยว-แก้ว
+เขือง	read	kʰɯaŋ5	letters: tone of เคือง	เคือง
+เขือม	read	kʰɯam5	letters: tone of เคือม	เคือม
+เข็ดเขี้ยว	drop		tltk: เข็ด+เขี้ยว	เข็ด-เคี้ยว
+เข็มฉีดยา	drop		wikt: เข็ม+ฉีดยา, th.wiktionary rev 1387703	เข็ม-ฉีด-ยา-ชา
+เข็มยาว	drop		hand: th.wiktionary	เข็ม-ซั่น
+เข่นเขี้ยว	drop		tltk: เข่น+เขี้ยว	เข่น-เคี้ยว
+เข่นเขี้ยวเคี้ยวฟัน	drop		tltk: เข่น+เขี้ยว+เคี้ยวฟัน	เข่น-เคี้ยว-เคี้ยว-ฟัน
+เข้าลิลิต	drop		tltk: เข้า+ลิลิต	เค่า-ลิ-หฺลิด
+เข้าเถื่อนอย่าลืมพร้า	drop		wikt: เข้า+เถื่อน+อย่า+ลืม+พร้า, th.wiktionary rev 1362733	เค่า-เถื่อน-อ่อ-หฺย่า-ลืม-พฺร้า
+เคนทักกี	drop		tltk: เคน+ทัก+กี	เค็น-ทัก-กี้
+เครป	read	kʰreːp3	letters: tone of เขฺรบ	เขฺรบ
+เครื่องคอมพิวเตอร์	drop		tltk: เครื่อง+คอมพิวเตอร์	เคฺรื่อง-ค็อม-พิว-เตอ
+เครื่องดื่มให้พลังงาน	drop		tltk: เครื่องดื่ม+ให้+พลังงาน	เคฺรื่อง-ดื่ม-ไฮ่-พะ(สามัญ)-ลัง-งาน
+เครื่องปฏิกรณ์ชีวภาพ	drop		tltk: เครื่อง+ปฏิกรณ์+ชีวภาพ	เคฺรื่อง-ปะ-ติ-กอน-ชี-วะ-พ้าบ
+เครื่องฟอกอากาศ	drop		tltk: เครื่อง+ฟอก+อากาศ	เคฺรื่อง-ฝอก-อา-กาด
+เครื่องเล่นวีดีโอเทป	drop		tltk: เครื่องเล่น+วีดีโอ+เทป	เคฺรื่อง-เล่น-วี-ดี-โอ-เทบ
+เครื่องไมโครคอมพิวเตอร์	drop		tltk: เครื่อง+ไมโคร+คอมพิวเตอร์	เคฺรื่อง-ไม-โคฺร-ค็อม-พิว-เตอ
+เคเบิลทีวี	drop		wikt: เคเบิล+ทีวี, th.wiktionary rev 1884916	เค-เบิน-ที-วี
+เงียบสนิท	drop		tltk: เงียบ+สนิท	เงียบ-สะ-นิด
+เง้างอด	drop		tltk: เง้า+งอด	เง้า-หฺงอด
+เจตภูต	read	tɕeːt2.ta2.pʰuːt3	letters: tone of ผูด	เจด-ตะ-ผูด
+เจริญงอกงาม	drop		tltk: เจริญ+งอกงาม	จะ-เริน-หฺงอก-งาม
+เจริญสมณธรรม	drop		tltk: เจริญ+สมณ+ธรรม	จะ-เริน-สะ-หฺมะ-นะ-ทำ
+เฉนียน	read	tɕʰa2.nian5	wikt: th.wiktionary rev 4893634	ฉะ-เนียน
+เฉลว	read	tɕʰa2.leːw5	wikt: th.wiktionary rev 1899954	ฉะ-หฺลัว
+เฉลียง	read	tɕʰa2.liaŋ5	wikt: th.wiktionary rev 2031743	ฉะ-เลียง
+เฉิงตู	read	tɕʰɤːŋ5.tuː1	letters: tone of เชิง	เชิง-ตู
+เฉินซาน	read	tɕʰɤːn5.saːn1	letters: tone of เชิน	เชิน-ซาน
+เฉียงพร้าดำ	drop		tltk: เฉียง+พร้า+ดำ	เชียง-พฺร้า-ดำ
+เฉียงพร้านางแอ	drop		tltk: เฉียง+พร้า+นาง+แอ	เชียง-พฺร้า-นาง-แอ
+เฉียงพร้ามอญ	drop		tltk: เฉียง+พร้า+มอญ	เชียง-พฺร้า-มอน
+เฉียงไปเฉียงมา	drop		tltk: เฉียง+ไป+เฉียง+มา	เชียง-ไป-เชียง-มา
+เฉโก	drop		wikt: เฉ+โก, th.wiktionary rev 1641174	เช-โก
+เชลง	read	tɕʰa4.loːŋ1	letters: tone of ชะ(สามัญ)	ชะ(สามัญ)-โลง
+เชลียง	read	tɕʰa4.liaŋ1	letters: tone of ชะ(สามัญ)	ชะ(สามัญ)-เลียง
+เชลียร์	read	tɕʰa4.lia1	wikt: th.wiktionary rev 1759079	ชะ(สามัญ)-เลีย
+เชวง	read	tɕʰa4.woŋ1	letters: tone of ชะ(สามัญ)	ชะ(สามัญ)-วง
+เชษฐมาส	read	tɕʰeːt4.tʰa2.maːt2	letters: tone of ทะ	เช้ด-ทะ-หฺมาด
+เชษฐมูลมาศ	read	tɕʰeːt4.tʰa2.muːn1.maːt3	letters: tone of ทะ	เช้ด-ทะ-มูน-มาด
+เชิงกายภาพ	drop		tltk: เชิง+กายภาพ	เชิง-กาย-ยา-พาบ
+เชิงตัวเลข	drop		tltk: เชิง+ตัวเลข	เชิง-ตัว-เหฺลก
+เชิงเลข	drop		tltk: เชิง+เลข	เชิง-เหฺลก
+เซถลา	drop		tltk: เซ+ถลา	เซ-ถะ-ลา
+เซนต์ปีเตอร์	drop		tltk: เซนต์+ปีเตอร์	เซ็น-ปี-เตอ
+เซลล์ปฐมภูมิ	drop		tltk: เซลล์+ปฐมภูมิ	เซ็น-ปะ-ถม-พู-มิ
+เซ็นติเมตร	drop		wikt: เซ็น+ติ+เมตร, th.wiktionary rev 5629325	เซ้น-ติ-เม็ด
+เซ็นทารา	drop		tltk: เซ็น+ทา+รา	เซ้น-ทา-รา
+เณรหางนาค	drop		wikt: เณร+หาง+นาค, th.wiktionary rev 1895344	เนน-หาง-น้าก
+เดคาลิตร	drop		tltk: เด+คา+ลิตร	เด-กา-หฺลิด
+เดคาเมตร	drop		wikt: เด+คา+เมตร, th.wiktionary rev 1641972	เด-กา-เหฺม็ด
+เดซิลิตร	drop		tltk: เด+ซิ+ลิตร	เด-ซิ-หฺลิด
+เดซิเมตร	drop		wikt: เด+ซิ+เมตร, th.wiktionary rev 1641970	เด-ซิ-เหฺม็ด
+เดอะรอยัลกอล์ฟ	drop		tltk: เดอะ+รอยัล+กอล์ฟ	เดอะ-รอ-ยัน-กอน
+เดินตามหลังผู้ใหญ่หมาไม่กัด	drop		wikt: เดิน+ตาม+หลัง+ผู้ใหญ่+หมา+ไม่+กัด, th.wiktionary rev 1568031	เดิน-ตาม-หฺลัง-พู้-ไหฺย่-หฺมา-ไม่-กัด
+เดียรดาษ	read	dia1.ra4.daːt2	wikt: th.wiktionary rev 1553002	เดียน-ดาด
+เดียรถีย์	read	dia1.ra4.tʰiː5	wikt: th.wiktionary rev 5770560	เดียน-ระ-ที
+เดโมแครต	read	deː1.moː1.kʰrɛːt3	letters: tone of แขฺรด	เด-โม-แขฺรด
+เด้าดิน	drop		tltk: เด้า+ดิน	เด๊า-ดิน
+เด้าลม	drop		tltk: เด้า+ลม	เด๊า-ลม
+เตละ	drop		wikt: เต+ละ, th.wiktionary rev 5412732	เตะ-ละ
+เตียนโล่ง	drop		tltk: เตียน+โล่ง	เตียน-โหฺล่ง
+เต๋าเขย่า	drop		tltk: เต๋า+เขย่า	เต๋า-ขะ-เย่า
+เถาวัลย์ยอดด้วน	drop		tltk: เถาวัลย์+ยอดด้วน	เถา-วัน-หฺยอด-ด้วน
+เถ่อ	read	tʰɤː2	letters: tone of เท่อ	เท่อ
+เถ้อ	read	tʰɤː3	letters: tone of เท้อ	เท้อ
+เถ้าถ่าน	drop		tltk: เถ้า+ถ่าน	เท้า-ถ่าน
+เถ้ารึง	drop		wikt: เถ้า+รึง, th.wiktionary rev 1388536	เท้า-รึง
+เทคโนโลยีพลังงาน	drop		tltk: เทคโนโลยี+พลังงาน	เท็ก-โน-โล-ยี-พะ(สามัญ)-ลัง-งาน
+เทปกระดาษ	drop		tltk: เทป+กระดาษ	เทบ-กฺระ-ดาด
+เทปบันทึกภาพ	drop		tltk: เทป+บันทึก+ภาพ	เทบ-บัน-ทึก-พาบ
+เทพกุสุม	drop		tltk: เทพ+กุสุม	เท้บ-กุ-สุม
+เทพจร	read	tʰeːp3.pʰa4.tɕɔːn1	hand: RID	เท้บ-พะ-จอน
+เทพชุมนุม	drop		tltk: เทพ+ชุมนุม	เท้บ-ชุม-นุม
+เทพดำรู	drop		tltk: เทพ+ดำ+รู	เท้บ-ดำ-รู
+เทพทัณฑ์	read	tʰeːp3.pʰa4.tʰan1	hand: RID	เท้บ-พะ-ทัน
+เทพทารู	drop		tltk: เทพ+ทา+รู	เท้บ-ทา-รู
+เทพทาโร	drop		tltk: เทพ+ทา+โร	เท้บ-ทา-โร
+เทพนิรมิต	drop		tltk: เทพ+นิรมิต	เท้บ-นิ-ระ-มิด
+เทพบดี	drop		tltk: เทพ+บดี	เท้บ-บอ-ดี
+เทพประติมา	drop		tltk: เทพ+ประติ+มา	เท้บ-ปฺระ-ติ-มา
+เทพประนม	drop		tltk: เทพ+ประนม	เท้บ-ปฺระ-นม
+เทพพยากรณ์	drop		wikt: เทพ+พยากรณ์, th.wiktionary rev 1558951	เท้บ-พะ-ยา-กอน
+เทพยเจ้า	drop		tltk: เทพย+เจ้า	เท้บ-พะ-ยะ-เจ้า
+เทพสังหรณ์	drop		tltk: เทพ+สังหรณ์	เท้บ-สัง-หอน
+เทพสิง	drop		tltk: เทพ+สิง	เท้บ-สิง
+เทพาดิเทพ	drop		tltk: เทพา+ดิ+เทพ	เท-พา-ดิ-เท้บ
+เทมเพลต	read	tʰem1.pʰleːt3	letters: tone of เผฺลด	เท็ม-เผฺลด
+เทวทูต	drop		tltk: เทว+ทูต	เท-วะ-ทู้ด
+เทวษ	read	tʰa4.weːt3	wikt: th.wiktionary rev 5770686	เท-วัด
+เทวสุคนธ์	drop		tltk: เทว+สุคนธ์	เท-วะ-ซุ-คน
+เทศนาโวหาร	drop		tltk: เทศนา+โวหาร	เทด-สะ-นา-โว-หาน
+เทศาจาร	read	tʰeː1.saː5.tɕaːn1	letters: tone of ซา	เท-ซา-จาน
+เทหวัตถุ	read	tʰeː1.ha2.wat4.tʰu2	wikt: th.wiktionary rev 5631049	เท-หะ-หฺวัด-ถุ
+เทห์ฟากฟ้า	drop		wikt: เทห์+ฟากฟ้า, th.wiktionary rev 2187257	เท-ฝาก-ฟ้า
+เทียรฆชาติ	read	tʰian1.kʰa4.tɕʰaːt3	wikt: th.wiktionary rev 1388616	เทียน-ระ-คะ-ชาด
+เนรกัณฐี	read	neːn1.ra4.kan1.tʰiː5	letters: tone of ที	เนน-ระ-กัน-ที
+เนรคุณ	read	neː1.ra4.kʰun1	wikt: th.wiktionary rev 1553053	เนน-ระ-คุน
+เนษาท	read	neː1.saːt2	wikt: th.wiktionary rev 1388667	เน-ซาด
+เนื้อสมัน	drop		tltk: เนื้อ+สมัน	เนื้อ-สะ-มัน
+เบญจครรภ	drop		wikt: เบญจ+ครรภ, th.wiktionary rev 1894528	เบ็น-จะ-คัน
+เบญจดุริยางค์	drop		tltk: เบญจ+ดุริยางค์	เบ็น-จะ-ดุ-ริ(สามัญ)-ยาง
+เบญจมาศสวน	drop		tltk: เบญจมาศ+สวน	เบ็น-จะ-หฺมาด-สวน
+เบญจมาศหนู	drop		tltk: เบญจมาศ+หนู	เบ็น-จะ-หฺมาด-หฺนู
+เบญจโครส	read	ben1.tɕa2.kʰroːt3	letters: tone of โขฺรด	เบ็น-จะ-โขฺรด
+เบาะรองเข่า	drop		tltk: เบาะ+รอง+เข่า	เบาะ-รอง-เค่า
+เปชวาร์	read	peːt2.tɕʰa4.waː1	letters: tone of ฉะ	เปด-ฉะ-วา
+เปยยาล	read	pɤːj1.jaːn1	wikt: th.wiktionary rev 1647113	เปย์-ยาน
+เปลี่ยนศักราช	drop		tltk: เปลี่ยน+ศักราช	เปฺลี่ยน-สัก-กะ-ราด
+เปล่งรัศมี	drop		tltk: เปล่ง+รัศมี	เปฺล่ง-รัด-สะ-มี
+เปศล	read	peːt2.son5	letters: tone of ซน	เปด-ซน
+เปศลมัธย์	read	peːt2.son5.mat4	letters: tone of ซน	เปด-ซน-มัด
+เปสุญวาท	read	peː1.sun5.ja4.waːt3	letters: tone of ซุน	เป-ซุน-ยะ-วาด
+เปาโลสยาม	drop		tltk: เปาโล+สยาม	เปา-โล-สะ-ยาม
+เปี่ยมล้น	drop		tltk: เปี่ยม+ล้น	เปี้ยม-ล้น
+เปื่อยยุ่ย	drop		tltk: เปื่อย+ยุ่ย	เปื้อย-ยุ่ย
+เปื่อยเน่า	drop		tltk: เปื่อย+เน่า	เปื้อย-เน่า
+เป็นรูปเป็นร่าง	drop		tltk: เป็น+รูป+เป็น+ร่าง	เป็น-หฺรูบ-เป็น-ร่าง
+เผยอตัว	drop		tltk: เผยอ+ตัว	ผะ-ยอ-ตัว
+เผล่	read	pʰloː2	letters: tone of โพฺล่	โพฺล่
+เผล้	read	pʰleː3	wikt: th.wiktionary rev 1885176	เพฺล้
+เผิ้ง	read	pʰɤːŋ3	letters: tone of เพิ้ง	เพิ้ง
+เฝือ	read	fɯa5	wikt: th.wiktionary rev 1885186	เฟือ
+เฝือง	read	fɯaŋ5	letters: tone of เฟือง	เฟือง
+เฝื่อน	read	fɯan2	wikt: th.wiktionary rev 1363675	เฟื่อน
+เฝ้าแหน	drop		wikt: เฝ้า+แหน, th.wiktionary rev 1389132	เฟ่า-แหฺนน
+เพจเจอร์	read	pʰeːt3.tɕɤː3	letters: tone of เผด	เผด-เจ้อ
+เพชรซีก	drop		tltk: เพชร+ซีก	เพ็ด-สีก
+เพชรรัตนการุณ	drop		tltk: เพชร+รัตน+การุณ	เพ็ด-รัด-ตะ-นา-กา-รุน
+เพชรสังฆาต	drop		letters: เพชร+สัง+ฆาต	เพ็ด-สัง-ขาด
+เพนียด	read	pʰa4.niat3	wikt: th.wiktionary rev 1640275	ผะ-เนียด
+เพรสตัน	drop		tltk: เพรส+ตัน	เพฺรส(สามัญ)-ตัน
+เพส	read	pʰeːt3	wikt: th.wiktionary rev 1895616	เพ้ส
+เพสลาด	read	pʰeː1.sa2.laːt2	hand: RID	เพด-สะ-หฺลาด
+เพอิญ	read	pʰa4.ʔɤːn1	wikt: th.wiktionary rev 1363717	เพิน
+เพียบแประ	drop		tltk: เพียบ+แประ	เพี้ยบ-แปฺระ
+เฟสติวัล	read	feːs1.ti2.wan1	letters: tone of ติ(สามัญ)	เฟส(สามัญ)-ติ(สามัญ)-วัน
+เฟอร์มิออน	read	fɤː1.mi4.ʔɔːn1	letters: tone of มิ(สามัญ)	เฟอ-มิ(สามัญ)-ออน
+เฟื่อ	read	fɯa3	wikt: th.wiktionary rev 1885213	เฝื่อ
+เฟื่องฟุ้ง	drop		wikt: เฟื่อง+ฟุ้ง, th.wiktionary rev 5449809	เฝื่อง-ฟุ้ง
+เภทภัย	drop		wikt: เภท+ภัย, th.wiktionary rev 1537082	เพ้ด-ไพ
+เภสัชพฤกษศาสตร์	drop		letters: เภสัช+พฤกษศาสตร์	เพ-ซัด-พฺรึก-สะ-สาด
+เภสัชวิทยา	read	pʰeː1.sat2.tɕʰa4.wit4.tʰa4.jaː1	hand: RID	เพ-ซัด-วิด-ทะ-ยา
+เภสัชศาสตรดุษฎีบัณฑิต	drop		letters: เภสัช+ศาสตร+ดุษฎีบัณฑิต	เพ-ซัด-ชะ(สามัญ)-สาด-ดุด-สะ-ดี-บัน-ดิด
+เภสัชศาสตรบัณฑิต	drop		letters: เภสัช+ศาสตร+บัณฑิต	เพ-ซัด-ชะ(สามัญ)-สาด-บัน-ดิด
+เภสัชศาสตรมหาบัณฑิต	drop		letters: เภสัช+ศาสตร+มหาบัณฑิต	เพ-ซัด-ชะ(สามัญ)-สาด-มะ-หา-บัน-ดิด
+เภสัชเคมี	read	pʰeː1.sat2.tɕʰa4.kʰeː1.miː1	hand: RID เภสัช- เพสัดชะ-	เพ-ซัด-เค-มี
+เภสัชเพลา	read	pʰeː1.sat2.pʰeː1.laː1	letters: tone of ซัด	เพ-ซัด-เพ-ลา
+เภสัชเวช	drop		tltk: เภสัช+เวช	เพ-ซัด-เว้ด
+เภสัชเวท	drop		letters: เภสัช+เวท	เพ-ซัด-เว้ด
+เมขลาโยนแก้ว	drop		tltk: เมขลา+โยน+แก้ว	เม้ก-ขะ-ลา-โยน-แก้ว
+เมฆคลุ้ม	drop		wikt: เมฆ+คลุ้ม, th.wiktionary rev 1899481	เม้ก-คฺลุ้ม
+เมฆฉาย	drop		tltk: เมฆ+ฉาย	เม้ก-ฉาย
+เมฆพัด	drop		tltk: เมฆ+พัด	เม้ก-พัด
+เมฆหมอก	drop		tltk: เมฆ+หมอก	เม้ก-หฺมอก
+เมดินา	drop		tltk: เม+ดิ+นา	เม-ดี-นา
+เมตตากรุณา	drop		tltk: เมตตา+กรุณา	เม็ด-ตา-กะ-รุ-นา
+เมตตาจิต	drop		tltk: เมตตา+จิต	เม็ด-ตา-จิด
+เมตตาธรรม	drop		tltk: เมตตา+ธรรม	เม็ด-ตา-ทำ
+เมล็ดผลไม้	drop		tltk: เมล็ด+ผลไม้	หฺมะ-เล็ด-ผน-ละ-ไม้
+เยียรบับ	read	jia1.ra4.bap2	wikt: th.wiktionary rev 1770145	เยียน-บับ
+เย็นฉ่ำ	drop		tltk: เย็น+ฉ่ำ	เย็น-ช่ำ
+เย็นยะเยือก	drop		tltk: เย็น+ยะ+เยือก	เย็น-หฺยะ-เยือก
+เย็นวาบ	drop		tltk: เย็น+วาบ	เย็น-หฺวาบ
+เย็นเฉื่อย	drop		tltk: เย็น+เฉื่อย	เย็น-เชื่อย
+เย็บกี่	drop		tltk: เย็บ+กี่	เหฺย็บ-กี่
+เย็บจักร	drop		tltk: เย็บ+จักร	เหฺย็บ-จัก
+เย็บด้าย	drop		tltk: เย็บ+ด้าย	เหฺย็บ-ด้าย
+เย็บปาก	drop		wikt: เย็บ+ปาก, th.wiktionary rev 1638223	เหฺย็บ-ปาก
+เย็บมือ	drop		tltk: เย็บ+มือ	เหฺย็บ-มือ
+เย็บมุงหลังคา	drop		tltk: เย็บ+มุง+หลังคา	เหฺย็บ-มุง-หฺลัง-คา
+เย็บลวด	drop		tltk: เย็บ+ลวด	เหฺย็บ-ลวด
+เย็บล้มตะเข็บ	drop		tltk: เย็บ+ล้มตะเข็บ	เหฺย็บ-ล้ม-ตะ-เข็บ
+เย็บสวน	drop		tltk: เย็บ+สวน	เหฺย็บ-สวน
+เย็บอก	drop		tltk: เย็บ+อก	เหฺย็บ-อก
+เย็บเล่ม	drop		tltk: เย็บ+เล่ม	เหฺย็บ-เล่ม
+เย็บแผล	drop		tltk: เย็บ+แผล	เหฺย็บ-แผฺล
+เรดอน	drop		tltk: เร+ดอน	เร-ด้อน
+เรตินอยด์	read	reː1.ti2.nɔːj1	letters: tone of ติ(สามัญ)	เร-ติ(สามัญ)-นอย
+เรตินอล	read	reː1.ti2.nɔn1	letters: tone of ติ(สามัญ)	เร-ติ(สามัญ)-น็อน
+เรตินิน	read	reː1.ti2.nin1	letters: tone of ติ(สามัญ)	เร-ติ(สามัญ)-นิน
+เรือขนาน	drop		tltk: เรือ+ขนาน	เรือ-ขะ-นาน
+เรือดไม้	drop		tltk: เรือด+ไม้	เรือด(สามัญ)-ไม้
+เรื่อยเจื้อย	drop		tltk: เรื่อย+เจื้อย	เรื่อย-เจื๊อย
+เลก	read	leːk3	wikt: th.wiktionary rev 1885297	เล็ก
+เลกวัด	drop		tltk: เลก+วัด	เล็ก-วัด
+เลขกล	drop		tltk: เลข+กล	เหฺลก-กน
+เลขกะ	read	leː1.kʰa2.ka2	wikt: th.wiktionary rev 1644360	เหฺลก-กะ
+เลขคู่	drop		tltk: เลข+คู่	เหฺลก-คู่
+เลขจำนวน	drop		tltk: เลข+จำนวน	เหฺลก-จำ-นวน
+เลขจำนวนเต็ม	drop		tltk: เลข+จำนวนเต็ม	เหฺลก-จำ-นวน-เต็ม
+เลขชี้กำลัง	drop		tltk: เลข+ชี้+กำลัง	เหฺลก-ชี้-กำ-ลัง
+เลขฐานสอง	drop		tltk: เลข+ฐาน+สอง	เหฺลก-ถาน-สอง
+เลขฐานสิบ	drop		tltk: เลข+ฐาน+สิบ	เหฺลก-ถาน-สิบ
+เลขนะ	read	leː1.kʰa2.na4	wikt: th.wiktionary rev 1644362	เหฺลก-นะ
+เลขผา	drop		tltk: เลข+ผา	เล้ก-ผา
+เลขยกกำลัง	drop		tltk: เลข+ยก+กำลัง	เล้ก-ยก-กำ-ลัง
+เลขยะ	read	leː1.kʰa2.ja4	wikt: th.wiktionary rev 1644364	เล้ก-หฺยะ
+เลขยันต์	drop		tltk: เลข+ยันต์	เล้ก-ยัน
+เลขลำดับ	drop		tltk: เลข+ลำดับ	เล้ก-ลำ-ดับ
+เลขอนุกรม	drop		tltk: เลข+อนุกรม	เล้ก-อะ-นุก-กฺรม
+เลขานุการิณี	read	leː1.kʰaː5.nu4.kaː1.ri4.niː1	letters: tone of คา	เล-คา-นุ-กา-ริ-นี
+เลขโดด	drop		tltk: เลข+โดด	เล้ก-โดด
+เลขโรมัน	drop		tltk: เลข+โรมัน	เล้ก-โร-มัน
+เลณะ	read	leː1.na4	letters: tone of หฺนะ	เล-หฺนะ
+เลนะ	read	leː1.na4	letters: tone of หฺนะ	เล-หฺนะ
+เลปกร	read	leː1.pa2.kɔːn1	wikt: th.wiktionary rev 1580481	เหฺลบ-ปะ-กอน
+เลิศหรู	drop		tltk: เลิศ+หรู	เหฺลิด-หฺรู
+เลิ่กลั่ก	read	lɤk3.lak3	wikt: th.wiktionary rev 1389931	เหฺลิก-หฺลัก
+เลียงฝ้าย	drop		tltk: เลียง+ฝ้าย	เลียง-ฟ้าย
+เลื่อยยมบาล	drop		tltk: เลื่อย+ยมบาล	เลื่อย-ยม-มา-บาน
+เลเพลาดพาด	drop		wikt: เลเพ+ลาด+พาด, th.wiktionary rev 2022845	เล-พฺลาด-พาด
+เล็งผลเลิศ	drop		tltk: เล็ง+ผล+เลิศ	เล็ง-ผน-เหฺลิด
+เล่นวิตถาร	drop		tltk: เล่น+วิตถาร	เล่น-วิด-ทาน
+เวฐน์	read	weːt3	wikt: th.wiktionary rev 1775177	เวน
+เวตร	read	weːt3	wikt: th.wiktionary rev 1646080	เว้ด
+เวทคู	drop		tltk: เวท+คู	เว้ด-คู
+เวลาตกฟาก	drop		tltk: เวลา+ตกฟาก	เว-ลา-ตก-ฝาก
+เววัณณิยะ	read	weː1.wan1.ni4.ja4	letters: tone of นิ(สามัญ), หฺยะ	เว-วัน-นิ(สามัญ)-หฺยะ
+เวหังค์	read	weː1.haŋ5	letters: tone of ฮัง	เว-ฮัง
+เวหายส	read	weː1.haː5.jot4	wikt: th.wiktionary rev 1767528	เว-หาย-ยด
+เวฬุริยะ	drop		tltk: เวฬุ+ริ+ยะ	เว-ลุ-ริ-หฺยะ
+เว็บบอร์ด	drop		tltk: เว็บ+บอร์ด	เว็บ-บ้อด
+เว็บเพจ	drop		tltk: เว็บ+เพจ	เว็บ-เผด
+เศร้าซึม	drop		tltk: เศร้า+ซึม	เซ้า-ซึม
+เศร้าสลด	drop		wikt: เศร้า+สลด, th.wiktionary rev 5449878	เซ้า-สะ-หฺลด
+เศลษ	read	sa2.leːt2	wikt: th.wiktionary rev 1644346	เสด
+เศวดีภ	read	sa2.weː5.diːp2	wikt: th.wiktionary rev 1645880	สะ-เหฺวด-ดี-พะ
+เศวตฉัตร	read	sa2.weːt2.ta2.tɕʰat2	wikt: th.wiktionary rev 5448973	สะ-เหฺวด-ฉัด
+เศวาล	read	seː5.waːn1	wikt: th.wiktionary rev 5685285	สะ-วาน
+เศารยะ	read	saw5.ra4.ja4	letters: tone of เซา	เซา-ระ-ยะ
+เศาไจย	read	saw5.tɕaj1	wikt: th.wiktionary rev 5687371	เซา-ไจ
+เสนง	read	sa2.neːŋ5	hand: RID	สะ-เนง
+เสนากุฎ	drop		tltk: เสนา+กุฎ	สะ-นา-กุด
+เสนาธิการ	read	seː5.naː1.tʰi4.kaːn1	wikt: th.wiktionary rev 1505778	สะ-นา-ทิ-กาน
+เสนาธิการทหาร	drop		tltk: เสนาธิการ+ทหาร	สะ-นา-ทิ-กาน-ทะ-หาน
+เสนาธิการทหารบก	drop		tltk: เสนาธิการ+ทหารบก	สะ-นา-ทิ-กาน-ทะ-หาน-บก
+เสนาธิการทหารเรือ	drop		tltk: เสนาธิการ+ทหาร+เรือ	สะ-นา-ทิ-กาน-ทะ-หาน-เรือ
+เสนาะ	read	sa2.nɔ2	wikt: th.wiktionary rev 1522924	สะ-เนาะ
+เสพสังวาส	drop		tltk: เสพ+สังวาส	เสบ-สัง-หฺวาด
+เสม็ดชุน	drop		tltk: เสม็ด+ชุน	สะ-เม็ด-ชุน
+เสริด	read	sɤːt2	wikt: th.wiktionary rev 1364077	สะ-ริด
+เสลดพังพอน	drop		tltk: เสลด+พังพอน	สะ-เล็ด-พัง-พอน
+เสลดหางวัว	drop		tltk: เสลด+หาง+วัว	สะ-เล็ด-หาง-วัว
+เสลี่ยงกง	drop		tltk: เสลี่ยง+กง	สะ-เลี่ยง-กง
+เสวยราชสมบัติ	drop		tltk: เสวย+ราชสมบัติ	สะ-เหฺวย-ราด-ฉะ-สม-บัด
+เสสรวง	drop		tltk: เส+สรวง	เส-ซวง
+เสสรวล	drop		tltk: เส+สรวล	เส-ซวน
+เสาวธาร	drop		tltk: เสาว+ธาร	สะ-วา-ทาน
+เสาวนะ	drop		tltk: เสาว+นะ	สะ-วา-นะ
+เสาวนาการ	drop		tltk: เสาวนา+การ	สะ-วา-นะ(สามัญ)-กาน
+เสาวภา	read	saw5.wa4.pʰaː1	hand: RID lists it without a reading; as เสาวภาคย์	สะ-วา-พา
+เสาวภาคย์	drop		tltk: เสาว+ภาคย์	สะ-วา-พาก
+เสาวภาพ	drop		tltk: เสาว+ภาพ	สะ-วา-พาบ
+เสาวลักษณ์	read	saw5.wa4.lak4	hand: as เสาวภาคย์	สะ-วา-ลัก
+เสียงอุทาน	drop		tltk: เสียง+อุทาน	เสียง-อุ๊-ทาน
+เสียงเกรี้ยว	drop		tltk: เสียง+เกรี้ยว	เสียง-เกฺรี๊ยว
+เสียงเท่าฟ้าหน้าเท่ากลอง	drop		tltk: เสียง+เท่า+ฟ้า+หน้า+เท่า+กลอง	เสียง-เท่า-ฟ่า-น่า-เท่า-กฺลอง
+เสียดฟ้า	drop		tltk: เสียด+ฟ้า	เสียด-ฟ่า
+เสียวสยอง	drop		tltk: เสียว+สยอง	เสียว-สะ-ยอง
+เสือแผ้ว	drop		tltk: เสือ+แผ้ว	เสือ-แพ้ว
+เสือแมลงภู่	drop		tltk: เสือ+แมลงภู่	เสือ-มะ(สามัญ)-แลง-พู่
+เสือแมลงวัน	drop		tltk: เสือ+แมลงวัน	เสือ-มะ(สามัญ)-แลง-วัน
+เสเพล	drop		tltk: เส+เพล	เซ-เพฺล
+เส้นรัศมี	drop		tltk: เส้น+รัศมี	เซ่น-รัด-สะ-มี
+เส้นสมมาตร	drop		tltk: เส้น+สมมาตร	เซ่น-สม-หฺมาด
+เส้นแผลง	drop		tltk: เส้น+แผลง	เซ่น-แพฺลง
+เหติ	drop		tltk: เห+ติ	เห่-ติ
+เหนียวหนืด	drop		tltk: เหนียว+หนืด	เหฺนียว-นืด
+เหมหัตถี	read	heː5.ma4.hat2.tʰiː5	wikt: th.wiktionary rev 1605830	เหม-หัด-ถี
+เหมันตฤดู	drop		wikt: เหมันต+ฤดู, th.wiktionary rev 5760905	เห-มัน-ตะ-ริ-ดู
+เหล็กวิลาด	drop		tltk: เหล็ก+วิลาด	เหฺล็ก-วิ-หฺลาด
+เหล้าองุ่น	drop		tltk: เหล้า+องุ่น	เล่า-อะ-งุ่น
+เหาฉลาม	drop		tltk: เหา+ฉลาม	เหา-ฉะ-ลาม
+เอดิสัน	drop		tltk: เอ+ดิ+สัน	เอ-ดิ๊-สัน
+เอดีเอสแอล	drop		tltk: เอ+ดี+เอส+แอล	เอ-ดี-เอส(สามัญ)-แอล
+เอบีเอส	drop		tltk: เอบี+เอส	เอ-บี-เอส(สามัญ)
+เอสกีโม	drop		tltk: เอส+กี+โม	เอส(สามัญ)-กี-โม
+เอสคูโดโปรตุเกส	drop		tltk: เอส+คู+โด+โปรตุเกส	เอส(สามัญ)-คู-โด-โปฺร-ตุ-เกส
+เอสจีโอที	drop		tltk: เอส+จี+โอ+ที	เอส(สามัญ)-จี-โอ-ที
+เอสซีปาร์ค	drop		tltk: เอส+ซี+ปาร์ค	เอส(สามัญ)-ซี-ปาก
+เอสเคทู	drop		tltk: เอส+เค+ทู	เอส(สามัญ)-เค-ทู
+เอสเทค	drop		tltk: เอส+เทค	เอส(สามัญ)-เท้ก
+เอาต์พุต	read	ʔaw1.pʰut4	letters: tone of ผุด	เอา-ผุด
+เอี้ยง	read	ʔiaŋ3	wikt: th.wiktionary rev 1885454	เอี๊ยง
+เอี้ยงคำ	drop		tltk: เอี้ยง+คำ	เอี๊ยง-คำ
+เอี้ยงหัวสีทอง	drop		tltk: เอี้ยง+หัว+สี+ทอง	เอี๊ยง-หัว-สี-ทอง
+เอื้องครั่ง	drop		tltk: เอื้อง+ครั่ง	เอื๊อง-คฺรั่ง
+เอื้องนางรุ้ง	drop		tltk: เอื้อง+นาง+รุ้ง	เอื๊อง-นาง-รุ้ง
+เอื้องน้ำครั่ง	drop		tltk: เอื้อง+น้ำ+ครั่ง	เอื๊อง-น้ำ-คฺรั่ง
+เอื้อน	read	ʔɯan3	wikt: th.wiktionary rev 5729645	เอื๊อน
+เอื้อนวาจา	drop		tltk: เอื้อน+วาจา	เอื๊อน-วา-จา
+เอเอสทีวี	drop		tltk: เอ+เอส+ทีวี	เอ-เอส(สามัญ)-ที-วี
+เอแคป	drop		tltk: เอ+แคป	เอ-แขบ
+เอ็กซ์พอร์ต	drop		letters: เอ็กซ์+พอร์ต	เอ็ก-ผอด
+เอ็นยึด	drop		tltk: เอ็น+ยึด	เอ็น-ยืด
+เอ็มเอสไอ	drop		tltk: เอ็ม+เอส+ไอ	เอ็ม-เอส(สามัญ)-ไอ
+เฮกเซน	read	heːk3.seːn1	letters: tone of เหก	เหก-เซน
+เฮกโตกรัม	read	heːk3.toː1.kram1	letters: tone of เหก	เหก-โต-กฺรำ
+เฮกโตลิตร	read	heːk3.toː1.lit4	letters: tone of เหก	เหก-โต-ลิด
+เฮือกสุดท้าย	drop		wikt: เฮือก+สุดท้าย, th.wiktionary rev 5686447	เหือก-สุด-ท้าย
+แกร่งกล้า	drop		tltk: แกร่ง+กล้า	แกฺร้ง-กฺล้า
+แกร่ว	read	krɛw2	wikt: th.wiktionary rev 2020909	แกฺร้ว
+แกลน	read	klɛːn1	wikt: th.wiktionary rev 1519168	แกน
+แกล่	read	klɛː2	wikt: th.wiktionary rev 1898686	แก่
+แกล้งดิน	drop		tltk: แกล้ง+ดิน	แกฺล๊ง-ดิน
+แกล้งเกลา	drop		wikt: แกล้ง+เกลา, th.wiktionary rev 5449601	แกฺล๊ง-กะ-เลา
+แกล้ว	read	klɛːw3	wikt: th.wiktionary rev 1390844	แกฺล๊ว
+แกล้วกล้า	drop		tltk: แกล้ว+กล้า	แกฺล๊ว-กฺล้า
+แกว่งกวัด	drop		wikt: แกว่ง+กวัด, th.wiktionary rev 1566479	แกฺว้ง-กฺวัด
+แกว่งไกว	drop		wikt: แกว่ง+ไกว, th.wiktionary rev 1566480	แกฺว้ง-ไกฺว
+แกว่น	read	kwɛːn2	wikt: th.wiktionary rev 5728203	แกฺว้น
+แขม่วท้อง	drop		tltk: แขม่ว+ท้อง	ขะ-ม่วย-ท้อง
+แขยงหนู	drop		tltk: แขยง+หนู	ขะ-ยง-หฺนู
+แคนดิดา	drop		tltk: แคน+ดิ+ดา	แคน-ดิ๊-ดา
+แคนดิเดต	drop		tltk: แคน+ดิ+เดต	แคน-ดิ๊-เด็ด
+แคนดิเดท	drop		tltk: แคน+ดิ+เดท	แคน-ดิ๊-เด๊ด
+แคนตาลูป	drop		tltk: แคน+ตา+ลูป	แคน-ตา-ลู้บ
+แคฝรั่ง	drop		tltk: แค+ฝรั่ง	แค-ฝะ-รั่ง
+แคล้วคลาด	drop		wikt: แคล้ว+คลาด, th.wiktionary rev 1364667	แคฺล้ว-ขฺลาด
+แคโทด	drop		tltk: แค+โทด	แค-โท้ด
+แจ็กพอต	read	tɕɛk2.pʰɔːt3	letters: tone of ผอด	แจ็ก-ผอด
+แจ็คพอต	read	tɕɛk2.pʰɔːt3	letters: tone of ผอด	แจ็ก-ผอด
+แฉลบ	read	tɕʰa2.lɛːp2	wikt: th.wiktionary rev 5627455	ฉะ-หฺลบ
+แฉ่	read	tɕʰɛː2	letters: tone of แช่	แช่
+แฉ่ง	read	tɕʰɛːŋ2	letters: tone of แช่ง	แช่ง
+แซ็กคารินโซเดียม	drop		tltk: แซ็กคาริน+โซเดียม	แซ็ก-คา-ริน-โซ-เดียม
+แตรฝรั่ง	drop		tltk: แตร+ฝรั่ง	แตฺร-ฝะ-รั่ง
+แถง	read	tʰa2.ŋɛː5	wikt: th.wiktionary rev 2021630	แถง
+แทะเล็ม	drop		tltk: แทะ+เล็ม	แทะ-เล้ม
+แท็กซี่มิเตอร์	drop		tltk: แท็กซี่+มิเตอร์	แท็ก-ซี่-มิ-เตอ
+แท็กซี่แบล็คแค็บ	drop		tltk: แท็กซี่+แบล็ค+แค็บ	แท็ก-ซี่-แบ๊ก-แค็บ
+แนบกาย	drop		tltk: แนบ+กาย	แน้บ-กาย
+แนบข้าง	drop		tltk: แนบ+ข้าง	แน้บ-ค่าง
+แนบชิด	drop		tltk: แนบ+ชิด	แน้บ-ชิด
+แนบติด	drop		tltk: แนบ+ติด	แน้บ-ติด
+แนบอก	drop		tltk: แนบ+อก	แน้บ-อก
+แนบเนื้อ	drop		tltk: แนบ+เนื้อ	แน้บ-เนื้อ
+แน่นขนัด	drop		wikt: แน่น+ขนัด, th.wiktionary rev 1520829	แน่น-ขะ-นัด
+แบล็กเมล์	drop		tltk: แบล็ก+เมล์	แบฺล๊ก-เม
+แบ้	read	bɛː3	wikt: th.wiktionary rev 2019800	แบ๊
+แปซิฟิค	read	pɛː1.si4.fik4	letters: tone of ซิ(สามัญ), ฝิก	แป-ซิ(สามัญ)-ฝิก
+แปรญัตติ	drop		tltk: แปร+ญัตติ	แปฺร-หฺยัด-ติ
+แปรพระราชฐาน	read	prɛː1.pʰra4.raːt3.tɕʰa4.tʰaːn5	letters: tone of ฉะ	แปฺร-พฺระ-ราด-ฉะ-ถาน
+แปรรูปรัฐวิสาหกิจ	drop		letters: แปรรูป+รัฐวิสาหกิจ	แปฺร-หฺรูบ-รัด-ทะ-วิ-สา-หะ-กิด
+แปลาน	drop		tltk: แป+ลาน	ปะ-ลาน
+แปล้น้ำ	drop		tltk: แปล้+น้ำ	แปฺล๊-น้าม
+แปะฮวยแปขี่เฉ้า	read	pɛ2.ʔuaj1.pɛː1.kʰiː2.tɕʰaw3	letters: tone of เช้า	แปะ-อวย-แป-ขี่-เช้า
+แผนกผลิต	drop		tltk: แผนก+ผลิต	ผะ-แหฺนก-ผะ-ลิด
+แผละ	read	pʰlɛ2	letters: tone of แพฺละ	แพฺละ
+แผล็บ	read	pʰlɛp2	wikt: th.wiktionary rev 1521311	เผฺล็บ
+แผล็ว	read	pʰlɛw5	wikt: th.wiktionary rev 1521312	เผฺล็ว
+แผ่รัศมี	drop		tltk: แผ่+รัศมี	แผ่-รัด-สะ-มี
+แผ่สองสลึง	drop		tltk: แผ่+สอง+สลึง	แผ่-สอง-สะ-ลึง
+แผ่อิทธิพล	drop		tltk: แผ่+อิทธิพล	แผ่-อิ๊ด-ทิ-พน
+แผ่เมตตาจิต	drop		tltk: แผ่เมตตา+จิต	แผ่-เหฺมด-ตา-จิด
+แผ่แง่	drop		tltk: แผ่+แง่	แผ่-แหฺง่
+แผ้วถาง	drop		tltk: แผ้ว+ถาง	แพ้ว-ถาง
+แผ้วทาง	drop		tltk: แผ้ว+ทาง	แพ้ว-ทาง
+แผ้วพาน	drop		tltk: แผ้ว+พาน	แพ้ว-พาน
+แพทย์แผนโบราณ	drop		tltk: แพทย์+แผนโบราณ	แพ้ด-แผน-โบ-ราน
+แฟชั่นวีก	drop		tltk: แฟชั่น+วีก	แฟ-ชั่น-วี้ก
+แมกนีเซียมซัลเฟต	drop		letters: แมกนีเซียม+ซัลเฟต	แม็ก-นี-เซียม-ซัน-เฝด
+แมนฮัตตัน	read	mɛːn1.hat4.tan1	letters: tone of หัด	แมน-หัด-ตัน
+แมลงช้าง	drop		tltk: แมลง+ช้าง	มะ(สามัญ)-แลง-ช้าง
+แมลงดาขี้ควาย	drop		tltk: แมลงดา+ขี้ควาย	มะ(สามัญ)-แลง-ดา-คี่-คฺวาย
+แมลงดานา	drop		tltk: แมลงดา+นา	มะ(สามัญ)-แลง-ดา-นา
+แมลงดาสวน	drop		tltk: แมลงดา+สวน	มะ(สามัญ)-แลง-ดา-สวน
+แมลงดาโป้งเป้ง	drop		tltk: แมลง+ดาโป้งเป้ง	มะ(สามัญ)-แลง-ดา-โป้ง-เป้ง
+แมลงดำหนาม	drop		tltk: แมลง+ดำ+หนาม	มะ(สามัญ)-แลง-ดำ-หฺนาม
+แมลงทับ	drop		tltk: แมลง+ทับ	มะ(สามัญ)-แลง-ทับ
+แมลงทับเล็ก	drop		tltk: แมลง+ทับ+เล็ก	มะ(สามัญ)-แลง-ทับ-เล็ก
+แมลงนูน	drop		tltk: แมลง+นูน	มะ(สามัญ)-แลง-นูน
+แมลงมุม	drop		tltk: แมลง+มุม	มะ(สามัญ)-แลง-มุม
+แมลงวันทอง	drop		tltk: แมลงวัน+ทอง	มะ(สามัญ)-แลง-วัน-ทอง
+แมลงวันสเปน	drop		tltk: แมลงวัน+สเปน	มะ(สามัญ)-แลง-วัน-สะ-เปน
+แมลงสีเสียด	drop		tltk: แมลง+สีเสียด	มะ(สามัญ)-แลง-สี-เสียด
+แมลงเม่า	drop		tltk: แมลง+เม่า	มะ(สามัญ)-แลง-เม่า
+แมลงแคง	read	ma4.lɛːŋ1.kʰɛːŋ1	letters: tone of มะ(สามัญ)	มะ(สามัญ)-แลง-แคง
+แมลงแดง	drop		tltk: แมลง+แดง	มะ(สามัญ)-แลง-แดง
+แมลงแสง	drop		tltk: แมลง+แสง	มะ(สามัญ)-แลง-แสง
+แมลงไฟ	drop		tltk: แมลง+ไฟ	มะ(สามัญ)-แลง-ไฟ
+แมลบ	read	ma4.lɛːp3	wikt: th.wiktionary rev 5629539	แมบ(สามัญ)
+แมวหง่าว	drop		tltk: แมว+หง่าว	แมว-ง่าว
+แม่หยั่วเมือง	drop		tltk: แม่+หยั่วเมือง	แม่-ยั่ว-เมือง
+แยกเขี้ยว	drop		tltk: แยก+เขี้ยว	แยก-เคี้ยว
+แย่แต้	drop		tltk: แย่+แต้	แย่-แต๊
+แรงผลัก	drop		hand: แรง+ผลัก	แรง-ผะ-หฺลัก
+และเล็ม	drop		tltk: และ+เล็ม	ละ-เล้ม
+แวบวาบ	drop		tltk: แวบ+วาบ	แหฺวบ-หฺวาบ
+แสงขนาน	drop		tltk: แสง+ขนาน	แสง-ขะ-นาน
+แสนยานุภาพ	drop		wikt: แสน+ยา+นุ+ภาพ, th.wiktionary rev 4916821	แสน-ยา-นุ-พ้าบ
+แสนา	drop		tltk: แส+นา	สะ-หฺนา
+แสบก	read	sa2.bɛːk2	wikt: th.wiktionary rev 1643817	สะ-บก
+แสรก	read	sa2.rɛːk2	wikt: th.wiktionary rev 4734103	สะ-หฺรก
+แสอก	read	sa2.ʔɛːk2	wikt: th.wiktionary rev 1643819	สะ-อ็อก
+แหลกเหลว	drop		wikt: แหลก+เหลว, th.wiktionary rev 1391758	แหฺลก-แหฺลว
+แอคคอร์ด	read	ʔɛːk2.kʰɔːt3	letters: tone of คอด(สามัญ)	แอก-คอด(สามัญ)
+แอนติฮิสตามีน	read	ʔɛːn1.ti2.his4.taː1.miːn1	letters: tone of หิส	แอน-ติ-หิส-ตา-มีน
+แอนติเจน	drop		tltk: แอนติ+เจน	แอน-ติ-เจ้น
+แอนตี้ออกซิแดนท์	read	ʔɛːn1.tiː3.ʔɔːk2.si4.dɛːn1	letters: tone of ซิ(สามัญ)	แอน-ตี้-ออก-ซิ(สามัญ)-แดน
+แอนตี้ฮิสตามีน	read	ʔɛːn1.tiː3.his4.taː1.miːn1	letters: tone of หิส	แอน-ตี้-หิส-ตา-มีน
+แอมมิเตอร์	drop		tltk: แอม+มิเตอร์	แอม-มิ-เตอ
+แอริโคสต์	read	ʔɛː1.ri4.kʰoːt3	letters: tone of โขด	แอ-ริ-โขด
+แอลฟา	drop		tltk: แอล+ฟา	แอล-ฟ่า
+แอลฟ่า	read	ʔɛːn1.faː3	letters: tone of ฝ่า	แอน-ฝ่า
+แฮนดิแคป	read	hɛːn1.di2.kʰɛːp3	letters: tone of แขบ	แฮน-ดิ-แขบ
+แฮปปี้เบิร์ธเดย์	read	hɛːp3.piː3.bɤːt3.deː1	letters: tone of แหบ	แหบ-ปี้-เบิ้ด-เด
+แฮปปี้แลนด์	drop		letters: แฮปปี้+แลนด์	แหบ-ปี้-แลน
+แฮร์	read	hɛː1	letters: tone of แห	แห
+โกฐาส	read	koːt2.tʰaːt2	wikt: th.wiktionary rev 1775112	โก่-ถาด
+โกณก	read	koː1.nok4	wikt: th.wiktionary rev 1598887	โก่-นก
+โกณะ	read	koː1.na4	wikt: th.wiktionary rev 1640137	โก่-นะ
+โกร้	read	kroː3	wikt: th.wiktionary rev 5449602	โกฺร๊
+โกศล	read	koː1.son5	wikt: th.wiktionary rev 5769896	โก่-สน
+โกษม	read	ka2.soːm5	wikt: th.wiktionary rev 5769897	โก่-สม
+โกษีย์	read	koː1.siː5	wikt: th.wiktionary rev 1885769	โก-ซี
+โกเมศ	read	koː1.meːt3	wikt: th.wiktionary rev 1391939	โก-เหฺมด
+โกโรโกโรก	read	koː1.roː1.koː1.roːk3	wikt: th.wiktionary rev 1519211	โก-โร-โก-โหฺรก
+โก้หรู	drop		tltk: โก้+หรู	โก้-รู
+โขลก	read	kʰloːk2	hand: RID	ขะ-หฺลก
+โขลน	read	kʰloːn5	hand: RID	ขะ-โหฺลน
+โคนสมอ	drop		tltk: โคน+สมอ	โคน-สะ-มอ
+โคปผกะ	read	kʰoːp3.pʰa2.ka2	letters: tone of โขบ	โขบ-ผะ-กะ
+โครส	drop		wikt: โค+รส, th.wiktionary rev 5769985	โคฺรส
+โควิถี	drop		tltk: โค+วิถี	โค-วิ-ที
+โคอาลา	drop		tltk: โค+อา+ลา	โค-อา-ล่า
+โคโลราโด	drop		tltk: โค+โล+รา+โด	โค-โล-รา-โด้
+โค่นล้มอำนาจ	drop		tltk: โค่นล้ม+อำนาจ	โค่น-ล้ม-อำ-หฺนาด
+โฆรวิส	read	kʰoː1.ra4.wit4	wikt: th.wiktionary rev 1639316	คอ-ระ-วิด
+โฆษณาย่อย	drop		letters: โฆษณา+ย่อย	โขด-สะ-นา-ย่อย
+โง่แกมหยิ่ง	drop		wikt: โง่+แกม+หยิ่ง, th.wiktionary rev 1365372	โง่-แกม-ยิ่ง
+โจทนา	read	tɕoːt2.tʰa4.naː1	letters: tone of ถะ	โจด-ถะ-นา
+โจมจู่	drop		tltk: โจม+จู่	โจม-จู้
+โฉ่	read	tɕʰoː2	wikt: th.wiktionary rev 2189445	โช่
+โฉ่งฉ่าง	read	tɕʰoːŋ2.tɕʰaːŋ2	letters: tone of โช่ง, ช่าง	โช่ง-ช่าง
+โฉ่ฉาว	drop		wikt: โฉ่+ฉาว, th.wiktionary rev 2020223	โช่-ฉาว
+โชควาสนา	drop		tltk: โชค+วาสนา	โชก-ว้าด-สะ-นา
+โซก	read	soːk3	wikt: th.wiktionary rev 1904278	โสก
+โซซัดโซเซ	drop		tltk: โซ+ซัด+โซเซ	โซ-สัด-โซ-เซ
+โซเดียมคาร์บอเนต	drop		wikt: โซเดียม+คาร์บอเนต, th.wiktionary rev 1643748	โซ-เดียม-คา-บอ-เหฺนด
+โซเดียมไฮดรอกไซด์	drop		wikt: โซเดียม+ไฮดรอกไซด์, th.wiktionary rev 2197903	โซ-เดียม-ไฮ-ดฺรอก-ไซ
+โดมินิกัน	drop		tltk: โด+มินิ+กัน	โด-มี-นิ-กัน
+โดมินิกา	drop		tltk: โด+มินิ+กา	โด-มี-นิ-กา
+โถมนาการ	read	tʰoːm5.ma4.naː1.kaːn1	letters: tone of โทม	โทม-มะ-นา-กาน
+โทมาฮอว์ก	read	tʰoː1.maː1.hɔːk3	letters: tone of หอก	โท-มา-หอก
+โทมาฮอว์ค	read	tʰoː1.maː1.hɔːk3	letters: tone of หอก	โท-มา-หอก
+โทรอนโต	drop		tltk: โท+รอนโต	โท-ร็อน-โต้
+โทษตรัย	drop		letters: โทษ+ตรัย	โทด-ไซ
+โทหฬะ	read	tʰoː1.ha2.la4	wikt: th.wiktionary rev 3431050	โท-หะ-หฺละ
+โทหฬินี	read	tʰoː1.ha2.li4.niː1	wikt: th.wiktionary rev 3431058	โท-หะ-ลี-นี
+โน้ตเพลง	drop		tltk: โน้ต+เพลง	โนด-เพฺลง
+โน้มน้าวใจ	drop		tltk: โน้มน้าว+ใจ	โน่ม-น้าว-ไจ
+โน้มเอียง	drop		tltk: โน้ม+เอียง	โน่ม-เอียง
+โบกขร	read	boːk2.kʰɔːn5	letters: tone of คอน	โบก-คอน
+โบกขรณี	read	boːk2.kʰa2.ra4.niː1	wikt: th.wiktionary rev 4615609	โบก-คอ-ระ-นี
+โบกขรพรรษ	drop		letters: โบกขร+พรรษ	โบก-คอ-ระ-พัด
+โบราณกาล	read	boː1.raːn1.na4.kaːn1	hand: th.wiktionary (นะ)	โบ-ราน-นา-กาน
+โปกขร	read	poːk2.kʰɔːn5	letters: tone of คอน	โปก-คอน
+โปกขรณี	read	poːk2.kʰa2.ra4.niː1	wikt: th.wiktionary rev 4615610	โปก-คอ-ระ-นี
+โปปั่น	drop		tltk: โป+ปั่น	โป-ปั้น
+โปรดเกล้าโปรดกระหม่อม	drop		hand: its เกล้า is read กฺล้าว	โปฺรด-กฺล้าว-โปฺรด-กฺระ-หฺม่อม
+โปรแกรมคอมพิวเตอร์	drop		tltk: โปรแกรม+คอมพิวเตอร์	โปฺร-แกฺรม-ค็อม-พิว-เตอ
+โป้งเป้ง	drop		tltk: โป้ง+เป้ง	โป๊ง-เป้ง
+โป้งโล้ง	drop		tltk: โป้ง+โล้ง	โป๊ง-โล้ง
+โป้งโหยง	drop		tltk: โป้ง+โหยง	โป๊ง-โหฺยง
+โผย	read	pʰoːj5	letters: tone of โพย	โพย
+โผละ	read	pʰlo2	hand: RID	โพะ-ละ
+โผะ	read	pʰo2	letters: tone of โพะ	โพะ
+โพชฌงค์	read	pʰoːt3.tɕʰoŋ1	wikt: th.wiktionary rev 1640306	โพ้ด-ชง
+โพยม	read	pʰa4.joːm1	wikt: th.wiktionary rev 1767429	โพ-ยม
+โพยมยาน	drop		tltk: โพยม+ยาน	โพ-ยม-ยาน
+โพรโทพลาสซึม	read	pʰroː1.tʰoː1.pʰlaːt3.sɯm1	letters: tone of ผฺลาด	โพฺร-โท-ผฺลาด-ซึม
+โพลิเทคนิค	drop		tltk: โพ+ลิ+เทคนิค	โพ-ลิ-เท็ก-นิก
+โมกบ้าน	drop		tltk: โมก+บ้าน	โหฺมก-บ้าน
+โมกมัน	drop		tltk: โมก+มัน	โหฺมก-มัน
+โมกราชินี	drop		tltk: โมก+ราชินี	โหฺมก-รา-ชิ-นี
+โมกษะพยาน	drop		tltk: โมกษะ+พยาน	โหฺมก-สะ-พะ-ยาน
+โมกเครือ	drop		tltk: โมก+เครือ	โหฺมก-เคฺรือ
+โมกใหญ่	drop		tltk: โมก+ใหญ่	โหฺมก-ไหฺย่
+โมซาร์ต	read	moː1.saːt3	letters: tone of สาด	โม-สาด
+โมซาร์ท	read	moː1.saːt3	letters: tone of สาด	โม-สาด
+โมรกลาป	read	moː1.ra4.ka2.laːp2	wikt: th.wiktionary rev 5760477	โมน-กะ-หฺลาบ
+โมหันธ์	read	moː1.han5	letters: tone of ฮัน	โม-ฮัน
+โม่ะ	read	mo3	wikt: th.wiktionary rev 2019971	เม่าะ
+โยกคลอน	drop		tltk: โยก+คลอน	โหฺยก-คฺลอน
+โยกโคลง	drop		tltk: โยก+โคลง	โหฺยก-โคฺลง
+โยกโย้	drop		wikt: โยก+โย้, th.wiktionary rev 1521861	โหฺยก-โย้
+โยค	read	joːk3	letters: tone of โหฺยก	โหฺยก
+โยคจักษุ	drop		tltk: โยค+จักษุ	โหฺยก-จัก-สุ
+โยคนิทรา	drop		tltk: โยค+นิทรา	โหฺยก-นิ-ทฺรา
+โยคยะ	drop		tltk: โยค+ยะ	โหฺยก-ยะ
+โยชน์	read	joːt3	wikt: th.wiktionary rev 1643911	โหฺยด
+โยถิกะ	read	joː1.tʰi2.ka2	letters: tone of ทิ	โย-ทิ-กะ
+โยธ	read	joːt3	letters: tone of โหฺยด	โหฺยด
+โยนก	drop		wikt: โย+นก, th.wiktionary rev 2032779	โยน-นก
+โรงปั่นไฟ	drop		tltk: โรง+ปั่นไฟ	โรง-ปั้น-ไฟ
+โลกียะ	drop		tltk: โล+กี+ยะ	โล-กี-หฺยะ
+โลกุตระ	read	loː1.kut2.ta2.ra4	hand: RID	โล-กุด-ตะ-หฺระ
+โลณะ	read	loː1.na4	letters: tone of หฺนะ	โล-หฺนะ
+โลดทนง	drop		tltk: โลด+ทนง	โหฺลด-ทะ-นง
+โลดทะนง	drop		tltk: โลด+ทะนง	โหฺลด-ทะ-นง
+โลท	read	loːt3	letters: tone of โหฺลด	โหฺลด
+โศกา	read	soː5.kaː1	wikt: th.wiktionary rev 1579408	โซ-กา
+โศกาดูร	read	soː5.kaː1.duːn1	letters: tone of โซ	โซ-กา-ดูน
+โศกาลัย	drop		tltk: โศกา+ลัย	โซ-กา-ไล
+โศกาสาไถย	drop		tltk: โศกา+สาไถย	โซ-กา-สา-ไถ
+โศจิ	read	soː5.tɕi2	letters: tone of โซ	โซ-จิ
+โศธนะ	read	soː5.tʰa4.na4	wikt: th.wiktionary rev 1644384	โซ-ทะ-นะ
+โศภน	read	soː5.pʰon1	letters: tone of โซ	โซ-พน
+โศภิน	read	soː5.pʰin1	letters: tone of โซ	โซ-พิน
+โศภิษฐ์	read	soː5.pʰit4	letters: tone of โซ	โซ-พิด
+โศภี	read	soː5.pʰiː1	letters: tone of โซ	โซ-พี
+โศรณิ	read	soː5.ra4.ni4	letters: tone of โซ	โซ-ระ-นิ
+โศรณี	read	soː5.ra4.niː1	letters: tone of โซ	โซ-ระ-นี
+โศรดา	read	soː5.ra4.daː1	letters: tone of โซ	โซ-ระ-ดา
+โษฑศะ	read	soː5.tʰa4.sa2	wikt: th.wiktionary rev 5570830	โสด-สะ-สะ
+โษฑศัน	read	soː5.tʰa4.san5	wikt: th.wiktionary rev 1645171	โสด-สะ-สัน
+โสตทัศนอุปกรณ์	read	soː5.ta2.tʰat4.sa2.na4.ʔu2.pa2.kɔːn1	wikt: th.wiktionary rev 1554046	โสด-ทัด-สะ-นะ-อุ-ปะ-กอน
+โสตนาสิกลาริงซ์วิทยา	drop		tltk: โสต+นาสิก+ลาริงซ์+วิทยา	โสด-นา-ซิก-ลา-ริง-วิด-ทะ-ยา
+โสรจสรง	drop		tltk: โสรจ+สรง	โสด-ซง
+โสร่งแขก	drop		tltk: โสร่ง+แขก	สะ-ร่ง-แขก
+โอคลาโฮมา	drop		tltk: โอ+คลา+โฮ+มา	โอ-คฺลา-โฮ-ม่า
+โอบรัด	read	ʔoːp2.rat4	hand: the parts would be cut โอ+บรัด	โอบ-รัด
+โอภาส	drop		wikt: โอ+ภาส, th.wiktionary rev 2019953	โอ-ผาด
+โอรสาธิราช	read	ʔoː1.ra4.saː5.tʰi4.raːt3	letters: tone of ซา	โอ-ระ-ซา-ทิ-ราด
+โอรสาราม	read	ʔoː1.ra4.saː5.raːm1	letters: tone of ซา	โอ-ระ-ซา-ราม
+โอษฐชะ	read	ʔoːt2.tʰa2.tɕʰa4	letters: tone of ทะ	โอด-ทะ-ชะ
+โอษฐภัย	read	ʔoːt2.tʰa2.pʰaj1	wikt: th.wiktionary rev 1392710	โอด-ทะ-ไพ
+โอห์มมิเตอร์	drop		tltk: โอห์ม+มิเตอร์	โอม-มิ-เตอ
+ใจทมิฬ	drop		tltk: ใจ+ทมิฬ	ไจ-ทอ-มิน
+ใจหายวาบ	drop		tltk: ใจหาย+วาบ	ไจ-หาย-หฺวาบ
+ใต้เท้ากรุณา	drop		tltk: ใต้เท้า+กรุณา	ไต้-เท้า-กะ-หฺรุ-นา
+ใต้เท้ากรุณาเจ้า	drop		tltk: ใต้เท้า+กรุณา+เจ้า	ไต้-เท้า-กะ-หฺรุ-นา-เจ้า
+ในบางกรณี	drop		tltk: ใน+บาง+กรณี	ไน-บาง-กะ-หฺระ-นี
+ใบนาก	drop		tltk: ใบ+นาก	ไบ-น้าก
+ใบมอบฉันทะ	drop		tltk: ใบ+มอบฉันทะ	ไบ-ม้อบ-ฉัน-ทะ
+ใบมอบอำนาจ	drop		tltk: ใบ+มอบอำนาจ	ไบ-ม้อบ-อำ-นาด
+ใบลวด	drop		tltk: ใบ+ลวด	ไบ-ล้วด
+ใบหยก	drop		hand: ใบ+หยก	ไบ-หฺยะ-รก
+ใบเรียกเกณฑ์	drop		tltk: ใบ+เรียก+เกณฑ์	ไบ-เรี้ยก-เกน
+ใบเสี่ยงทาย	drop		tltk: ใบ+เสี่ยงทาย	ไบ-เซี่ยง-ทาย
+ไกรลาส	read	kraj1.laːt3	wikt: th.wiktionary rev 5769901	ไกฺร-หฺลาด
+ไกรศร	drop		wikt: ไกร+ศร, th.wiktionary rev 1885925	ไกฺร-ซอน
+ไกรสิทธิ	read	kraj1.sit2	wikt: th.wiktionary rev 1519232	ไกฺร-ซิด-ทิ
+ไกลาส	read	kaj1.laːt3	wikt: th.wiktionary rev 5769902	ไก-หฺลาด
+ไก่ฟ้าพญาลอ	drop		tltk: ไก่ฟ้า+พญาลอ	ไก่-ฟ้า-พะ(สามัญ)-ยา-ลอ
+ไขว้ขา	drop		tltk: ไขว้+ขา	ไคฺว้-ขา
+ไขว้หลัง	drop		tltk: ไขว้+หลัง	ไคฺว้-หฺลัง
+ไขว้เขว	drop		wikt: ไขว้+เขว, th.wiktionary rev 1758985	ไคฺว้-เขฺว
+ไขว้โรง	drop		wikt: ไขว้+โรง, th.wiktionary rev 1602130	ไคฺว้-โรง
+ไขษย	read	kʰa2.saj5	wikt: th.wiktionary rev 1392923	ไข-สะ-โหฺยด
+ไคโรแพรกติก	drop		tltk: ไคโร+แพรก+ติก	ไค-โร-แพฺร้ก-ติก
+ไดออกไซด์	read	daj1.ʔɔk4.saːj1	wikt: th.wiktionary rev 1649406	ได-ออก-ไซ
+ไตรเพท	read	traj1.pʰeːt3	wikt: th.wiktionary rev 5770599	ไตฺร-เพ้ด
+ไถย	read	tʰaj5	letters: tone of ไท	ไท
+ไถยจิต	drop		letters: ไถย+จิต	ไท-จิด
+ไถยสังวาส	drop		tltk: ไถย+สังวาส	ไท-สัง-หฺวาด
+ไถยเจตนา	drop		letters: ไถย+เจตนา	ไท-เจด-ตะ-นา
+ไถ้	read	tʰaj3	wikt: th.wiktionary rev 1885961	ไท้
+ไทยแลนด์โอเพ่น	drop		tltk: ไทยแลนด์+โอเพ่น	ไท-แลน-โอ-เผ่น
+ไนท์คลับ	drop		tltk: ไนท์+คลับ	ไน้-ขฺลับ
+ไพ่ผ่องไทย	drop		tltk: ไพ่+ผ่อง+ไทย	ไพ่-พ่อง-ไท
+ไภษัชคุรุ	read	pʰaj1.sat2.tɕʰa4.kʰu4.ru4	wikt: th.wiktionary rev 1645029	ไพ-สัด-คุ-รุ
+ไมโครคอมพิวเตอร์	drop		tltk: ไมโคร+คอมพิวเตอร์	ไม-โคฺร-ค็อม-พิว-เตอ
+ไมโครบัส	drop		tltk: ไมโคร+บัส	ไม-โคฺร-บัด
+ไมโครมิเตอร์	drop		tltk: ไมโคร+มิเตอร์	ไม-โคฺร-มิ-เตอ
+ไมโครอิเล็กทรอนิกส์	drop		tltk: ไมโคร+อิเล็กทรอนิกส์	ไม-โคฺร-อิ-เล็ก-ทฺรอ-นิก
+ไมโครเมตร	drop		tltk: ไมโคร+เมตร	ไม-โคฺร-เมด
+ไม่กี่อัฐฬส	drop		tltk: ไม่+กี่+อัฐฬส	ไม่-กี่-อัด-ถะ-หฺลด
+ไม่ขาดไม่เกิน	drop		tltk: ไม่+ขาด+ไม่+เกิน	ไม่-ขาด-ไม่-เกิ่น
+ไม่อินังขังขอบ	drop		tltk: ไม่+อินังขังขอบ	ไม่-อิ(สามัญ)-นัง-ขัง-ขอบ
+ไม้จั่วไพ่	drop		tltk: ไม้+จั่วไพ่	ไม้-จั่ว-ไผ่
+ไม้ทัณฑฆาต	drop		tltk: ไม้+ทัณฑฆาต	ไม้-ทัน-ทะ-ขาด
+ไม้ฝ้า	drop		tltk: ไม้+ฝ้า	ไม้-ฟ้า
+ไม้เมตร	drop		tltk: ไม้+เมตร	ไม้-เมด
+ไร้สมรรถภาพ	drop		letters: ไร้+สมรรถภาพ	ไร้-สะ-หฺมัด-ทะ-พาบ
+ไวรัสคอมพิวเตอร์	drop		tltk: ไวรัส+คอมพิวเตอร์	ไว-รัด-ค็อม-พิว-เตอ
+ไศล	read	sa2.laj5	wikt: th.wiktionary rev 1640280	ไส
+ไสร้	read	saj3	wikt: th.wiktionary rev 1366205	ไซ้
+ไหลหลั่ง	drop		wikt: ไหล+หลั่ง, th.wiktionary rev 5777335	ไหฺล-ลั่ง
+ไหล่ถนน	drop		tltk: ไหล่+ถนน	ไล่-ถะ-หฺนน
+ไหล่รวบ	drop		tltk: ไหล่+รวบ	ไล่-รวบ
+ไหล่ลู่	drop		wikt: ไหล่+ลู่, th.wiktionary rev 1393267	ไล่-ลู่
+ไหล่ห่อ	drop		tltk: ไหล่+ห่อ	ไล่-ห่อ
+ไหล่เขา	drop		wikt: ไหล่+เขา, th.wiktionary rev 1771404	ไล่-เขา
+ไอซ์แลนด์	read	ʔaj4.lɛːn1	wikt: th.wiktionary rev 5690089	[ʔajs4]-แลน
+ไอศูรย์	read	ʔaj1.suːn5	letters: tone of ซูน	ไอ-ซูน
+ไอเอสดีเอ็น	drop		tltk: ไอ+เอส+ดี+เอ็น	ไอ-เอส(สามัญ)-ดี-เอ็น
+ไอเอสบีเอ็น	drop		tltk: ไอ+เอส+บี+เอ็น	ไอ-เอส(สามัญ)-บี-เอ็น
+ไอเอสเอ	drop		tltk: ไอ+เอส+เอ	ไอ-เอส(สามัญ)-เอ
+ไอเอสเอสเอ็น	drop		tltk: ไอ+เอส+เอส+เอ็น	ไอ-เอส(สามัญ)-เอส(สามัญ)-เอ็น
+ไอเอสโอ	drop		tltk: ไอ+เอส+โอ	ไอ-เอส(สามัญ)-โอ
+ไอโซโทป	read	ʔaj1.soː1.tʰoːp3	letters: tone of โถบ	ไอ-โซ-โถบ
+ไอโอวา	drop		tltk: ไอ+โอ+วา	ไอ-โอ-ว่า
+ไฮติ	drop		tltk: ไฮ+ติ	ไฮ-ตี
+ไฮโดรมิเตอร์	drop		tltk: ไฮโดร+มิเตอร์	ไฮ-โดฺร-มิ-เตอ
